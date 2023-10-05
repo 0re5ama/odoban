@@ -9,6 +9,7 @@ import { PageNotFoundComponent } from './pages/page-not-found/page-not-found.com
 import { AppRoutingModule } from './app-routing.module';
 import { BrowserModule } from '@angular/platform-browser';
 import { RouterModule } from '@angular/router';
+import { OdobanUiLibraryModule } from '@odoban-web-experience/odoban-ui-library';
 
 @NgModule({
   declarations: [AppComponent, HomePageComponent, PageNotFoundComponent],
@@ -20,6 +21,7 @@ import { RouterModule } from '@angular/router';
     NgxsLoggerPluginModule.forRoot(),
     NgxsReduxDevtoolsPluginModule.forRoot(),
     NgxsRouterPluginModule.forRoot(),
+    OdobanUiLibraryModule,
   ],
   bootstrap: [AppComponent],
 })
