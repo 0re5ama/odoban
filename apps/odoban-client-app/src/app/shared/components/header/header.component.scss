@@ -1,0 +1,15 @@
+#header {
+  height: 9rem;
+
+  #header-logo {
+    //object-fit: contain;
+    height: 7rem;
+    width: auto;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  #header-logo {
+    display: none
+  }
+}

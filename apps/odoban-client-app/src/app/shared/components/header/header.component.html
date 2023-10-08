@@ -1,0 +1,19 @@
+<div id='header' class='flex flex-row flex-wrap'>
+  <div class='flex align-items-end justify-content-center w-3'>
+    <img id='header-logo' src='./assets/odoban-logo-web.png' alt='OdoBan' class='max-h-full max-w-full'>
+  </div>
+  <div class='flex flex-column flex-grow-1 justify-content-end'>
+    <div class='flex align-items-center justify-content-center'>
+      <div class='flex flex-grow-1 justify-content-evenly'>
+        <div *ngFor='let menuItem of menu'>
+          <owe-button [label]='menuItem' [styleClass]='"p-button-text"'></owe-button>
+        </div>
+      </div>
+    </div>
+    <div class='flex'>
+      <owe-search-bar class='w-full'></owe-search-bar>
+    </div>
+  </div>
+</div>
+
+

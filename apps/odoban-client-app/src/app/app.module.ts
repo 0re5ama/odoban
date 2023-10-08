@@ -10,9 +10,10 @@ import { AppRoutingModule } from './app-routing.module';
 import { BrowserModule } from '@angular/platform-browser';
 import { RouterModule } from '@angular/router';
 import { OdobanUiLibraryModule } from '@odoban-web-experience/odoban-ui-library';
+import { HeaderComponent } from './shared/components/header/header.component';
 
 @NgModule({
-  declarations: [AppComponent, HomePageComponent, PageNotFoundComponent],
+  declarations: [AppComponent, HomePageComponent, PageNotFoundComponent, HeaderComponent],
   imports: [
     BrowserModule,
     RouterModule,
@@ -21,7 +22,7 @@ import { OdobanUiLibraryModule } from '@odoban-web-experience/odoban-ui-library'
     NgxsLoggerPluginModule.forRoot(),
     NgxsReduxDevtoolsPluginModule.forRoot(),
     NgxsRouterPluginModule.forRoot(),
-    OdobanUiLibraryModule,
+    OdobanUiLibraryModule
   ],
   bootstrap: [AppComponent],
 })
