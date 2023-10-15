@@ -1,10 +1,21 @@
+@import 'apps/odoban-client-app/src/styles.scss';
+
 #header {
-  height: 9rem;
+  height: 11rem;
 
   #header-logo {
     //object-fit: contain;
     height: 7rem;
     width: auto;
+  }
+
+  //background-image: linear-gradient(#0B7A35, #37CE7E);
+  &.home-page {
+    background-color: white;
+  }
+
+  &.other-page {
+    background-image: linear-gradient(#0B7A35, #37CE7E);
   }
 }
 
@@ -13,3 +24,4 @@
     display: none
   }
 }
+
