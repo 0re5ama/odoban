@@ -3,25 +3,28 @@
 #header {
   height: 11rem;
 
-  #header-logo {
-    //object-fit: contain;
-    height: 7rem;
-    width: auto;
-  }
-
-  //background-image: linear-gradient(#0B7A35, #37CE7E);
-  &.home-page {
+  &.header--theme-secondary {
     background-color: white;
   }
 
-  &.other-page {
+  &.header--theme-primary {
     background-image: linear-gradient(#0B7A35, #37CE7E);
+  }
+
+  #header-logo-container {
+    height: 100%;
+    width: 11rem;
+    overflow: hidden;
+
+    #header-logo {
+      height: calc(100% - 4rem);
+      width: auto;
+    }
   }
 }
 
 @media only screen and (max-width: 767px) {
-  #header-logo {
-    display: none
+  #header-logo-container {
+    display: none !important;
   }
 }
-

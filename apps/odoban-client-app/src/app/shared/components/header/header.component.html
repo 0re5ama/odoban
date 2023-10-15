@@ -1,17 +1,17 @@
-<div id='header' [ngClass]="{'home-page': isHomePage, 'other-page': !isHomePage}" class='pb-3 flex flex-row flex-wrap'>
-  <div class='flex align-items-end justify-content-center w-3'>
-    <img id='header-logo' src='./assets/odoban-logo-web.png' alt='OdoBan' class=' pl-8 max-h-full max-w-full'>
+<div id="header" [ngClass]="{'header--theme-secondary': isHomePage, 'header--theme-primary': !isHomePage}" class="pb-3 px-3 flex flex-row">
+  <div id="header-logo-container" class="flex align-items-end justify-content-end">
+    <img id="header-logo" src="./assets/odoban-logo-web.png" alt="Odoban Logo Image" class="max-h-full max-w-full">
   </div>
-  <div class='flex flex-column flex-grow-1 justify-content-end'>
-    <div class='flex align-items-center justify-content-center'>
-      <div class='px-8 flex flex-grow-1 justify-content-evenly'>
-        <div *ngFor='let menuItem of menu'>
-          <owe-button [label]='menuItem' [styleClass]='"p-button-text"'></owe-button>
+  <div class="flex flex-column flex-grow-1 justify-content-end">
+    <div id="header-menu-container" class="flex align-items-center justify-content-center px-8">
+      <div id="header-menu" class="flex flex-grow-1 flex-wrap justify-content-evenly">
+        <div *ngFor="let menuItem of menu">
+          <owe-button [label]="menuItem" [styleClass]='"primary-button"'></owe-button>
         </div>
       </div>
     </div>
-    <div class='flex'>
-      <owe-search-bar class='px-7 w-full'></owe-search-bar>
+    <div id="header-search-bar-container" class="flex px-7">
+      <owe-search-bar class="w-full"></owe-search-bar>
     </div>
   </div>
 </div>

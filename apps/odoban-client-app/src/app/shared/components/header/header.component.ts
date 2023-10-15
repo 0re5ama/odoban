@@ -6,14 +6,14 @@ import { Router, NavigationEnd } from '@angular/router';
   templateUrl: './header.component.html',
   styleUrls: ['./header.component.scss'],
 })
-export class HeaderComponent implements OnInit{
+export class HeaderComponent implements OnInit {
   menu: string[] = [
     'Products',
     'Applications',
     'Scents',
     'Learn',
-    'Where to Buy?'
-  ]
+    'Where to Buy?',
+  ];
 
   isHomePage = true;
 
@@ -32,5 +32,4 @@ export class HeaderComponent implements OnInit{
   private updateHeaderBackground(url: string) {
     this.isHomePage = url === '/' || url === '/home'; // Adjust as per your route for the home page
   }
-
 }
