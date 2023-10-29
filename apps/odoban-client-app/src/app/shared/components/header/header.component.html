@@ -2,7 +2,14 @@
   <div id="header-logo-container" class="flex align-items-end justify-content-end">
     <img id="header-logo" src="./assets/odoban-logo-web.png" alt="Odoban Logo Image" class="max-h-full max-w-full">
   </div>
-  <div class="flex flex-column flex-grow-1 justify-content-end">
+
+  <div id= "header-body" class="flex flex-column flex-grow-1 justify-content-end">
+    <div id="header-hamburger-menu" class="flex">
+      <span class='hamburger-menu-bar hamburger-menu-bar--long'></span>
+      <span class='hamburger-menu-bar hamburger-menu-bar--short'></span>
+      <span class='hamburger-menu-bar hamburger-menu-bar--long'></span>
+    </div>
+
     <div id="header-menu-container" class="flex align-items-center justify-content-center px-8">
       <div id="header-menu" class="flex flex-grow-1 flex-wrap justify-content-evenly">
         <div *ngFor="let menuItem of menu">
@@ -10,10 +17,13 @@
         </div>
       </div>
     </div>
+
     <div id="header-search-bar-container" class="flex px-7">
       <owe-search-bar class="w-full"></owe-search-bar>
     </div>
   </div>
 </div>
+
+
 
 
