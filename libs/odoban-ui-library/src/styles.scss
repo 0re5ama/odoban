@@ -2,3 +2,29 @@
 @import url('node_modules/primeng/resources/primeng.min.css');
 @import url('node_modules/primeicons/primeicons.css');
 @import url('node_modules/primeflex/primeflex.css');
+
+$primary: #368D42;
+$primary-light: rgba(54, 141, 66, 0.07);
+
+body {
+  background-color: $primary-light;
+}
+
+.owe-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding-left: 15px;
+  padding-right: 15px;
+
+  @media (max-width: 991px) {
+    max-width: 960px;
+  }
+
+  @media (max-width: 767px) {
+    max-width: 720px;
+  }
+
+  @media (max-width: 575px) {
+    max-width: 540px;
+  }
+}
