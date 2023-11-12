@@ -1,0 +1,14 @@
+<div id='ttc-container' class='flex flex-column' [ngStyle]="{
+  'background-image': bgImageUrl ? 'url(' + bgImageUrl + ')' : '',
+  'background-color': bgColor
+}">
+  <div id='ttc-title-container' class='flex'>
+    <div id='ttc-title' class='text-xl font-bold' [style.color]="fontColor">{{title}}</div>
+  </div>
+  <div id='ttc-text-container' class='flex flex-wrap align-content-start' [style.color]="fontColor">
+    <div id='ttc-text' *ngFor='let paragraph of text' class='flex'>
+      {{paragraph}}
+    </div>
+  </div>
+</div>
+
