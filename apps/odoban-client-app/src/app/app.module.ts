@@ -11,7 +11,8 @@ import { BrowserModule } from '@angular/platform-browser';
 import { RouterModule } from '@angular/router';
 import { OdobanUiLibraryModule } from '@odoban-web-experience/odoban-ui-library';
 import { HeaderComponent } from './shared/components/header/header.component';
-import { NgOptimizedImage } from "@angular/common";
+import { NgOptimizedImage } from '@angular/common';
+import { FooterComponent } from './shared/components/footer/footer.component';
 
 @NgModule({
   declarations: [
@@ -19,6 +20,7 @@ import { NgOptimizedImage } from "@angular/common";
     HomePageComponent,
     PageNotFoundComponent,
     HeaderComponent,
+    FooterComponent,
   ],
   imports: [
     BrowserModule,
