@@ -1,4 +1,4 @@
-import { CUSTOM_ELEMENTS_SCHEMA, NgModule } from '@angular/core';
+import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { ButtonModule } from 'primeng/button';
@@ -6,6 +6,10 @@ import { SearchBarComponent } from './search-bar/search-bar.component';
 import { InputTextModule } from 'primeng/inputtext';
 import { StyleClassModule } from 'primeng/styleclass';
 import { ButtonComponent } from './button/button.component';
+import { ProductCardComponent } from './product-card/product-card.component';
+import { CarouselComponent } from './carousel/carousel.component';
+import { CarouselModule } from 'primeng/carousel';
+import { CardModule } from 'primeng/card';
 
 @NgModule({
   imports: [
@@ -14,8 +18,20 @@ import { ButtonComponent } from './button/button.component';
     ButtonModule,
     InputTextModule,
     StyleClassModule,
+    CarouselModule,
+    CardModule,
   ],
-  declarations: [SearchBarComponent, ButtonComponent],
-  exports: [SearchBarComponent, ButtonComponent],
+  declarations: [
+    SearchBarComponent,
+    ButtonComponent,
+    ProductCardComponent,
+    CarouselComponent,
+  ],
+  exports: [
+    SearchBarComponent,
+    ButtonComponent,
+    ProductCardComponent,
+    CarouselComponent,
+  ],
 })
 export class OdobanUiLibraryModule {}
