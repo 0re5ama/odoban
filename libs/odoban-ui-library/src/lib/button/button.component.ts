@@ -13,4 +13,7 @@ export class ButtonComponent {
 
   @Input()
   label: string = '';
+
+  @Input()
+  text: boolean = false;
 }
