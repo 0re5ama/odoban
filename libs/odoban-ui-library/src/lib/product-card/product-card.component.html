@@ -1,0 +1,15 @@
+<p-card [header]="productCard.title ?? ''"
+        class="product-card"
+        [style]="{ width: '100%' }">
+  <ng-template pTemplate="header">
+    <img alt="Product Card Image" [src]="productCard.imageUrl" class="product-card__image"/>
+  </ng-template>
+  <p *ngIf="productCard.description">
+    {{productCard.description}}
+  </p>
+  <ng-template pTemplate="footer">
+    <p-button *ngIf="productCard.actionButtonLabel"
+              label="{{productCard.actionButtonLabel}}">
+    </p-button>
+  </ng-template>
+</p-card>
