@@ -1,0 +1,25 @@
+@import 'libs/odoban-ui-library/src/styles.scss';
+
+.product-card {
+  .product-card__image {
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .p-carousel-item {
+    padding: 5px !important;
+  }
+
+  .p-card {
+    background: #EAEAEA;
+  }
+
+  .p-card-title {
+    color: $primary;
+    font-size: 1.2rem;
+  }
+
+  .p-card-body {
+    text-align: center;
+  }
+}

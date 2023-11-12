@@ -1,0 +1,41 @@
+import { Component, Input, OnInit } from '@angular/core';
+import { CarouselResponsiveOptions } from 'primeng/carousel';
+import { ProductCardComponent } from '../product-card/product-card.component';
+import {
+  CarouselComponentModel,
+  CarouselOption,
+} from './carousel.component.model';
+
+@Component({
+  selector: 'owe-carousel',
+  templateUrl: './carousel.component.html',
+  styleUrls: ['./carousel.component.scss'],
+})
+export class CarouselComponent implements OnInit {
+  @Input() carouselOptions: CarouselComponentModel =
+    {} as CarouselComponentModel;
+
+  responsiveOptions: CarouselResponsiveOptions[] | undefined;
+
+  ngOnInit(): void {
+    this.responsiveOptions = [
+      {
+        breakpoint: '991px',
+        numVisible: 4,
+        numScroll: 1,
+      },
+      {
+        breakpoint: '767px',
+        numVisible: 3,
+        numScroll: 1,
+      },
+      {
+        breakpoint: '512px',
+        numVisible: 1,
+        numScroll: 1,
+      },
+    ];
+  }
+
+  protected readonly CarouselOption = CarouselOption;
+}
