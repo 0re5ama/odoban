@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
+  TitleTextCardComponentModel
 } from '@odoban-web-experience/odoban-ui-library';
 
 @Component({
@@ -61,4 +62,13 @@ export class HomePageComponent {
       },
     ],
   };
+
+  titleTextCard: TitleTextCardComponentModel = {
+    title: 'Lavender Scents',
+    text: ['The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.',
+      'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus.'],
+    bgImageUrl: 'assets/lavender-card-background.jpeg',
+    bgColor: '#601C87',
+    fontColor: '#ffffff',
+  }
 }
