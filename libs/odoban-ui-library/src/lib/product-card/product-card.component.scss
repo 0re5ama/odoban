@@ -1,25 +1,31 @@
 @import 'libs/odoban-ui-library/src/styles.scss';
 
 .product-card {
-  .product-card__image {
-    height: 200px;
-    object-fit: cover;
-  }
-
-  .p-carousel-item {
-    padding: 5px !important;
-  }
-
   .p-card {
     background: #EAEAEA;
-  }
+    border-radius: 35px;
+    box-shadow: none;
 
-  .p-card-title {
-    color: $primary;
-    font-size: 1.2rem;
-  }
+    .product-card__image-container {
+      height: 200px;
 
-  .p-card-body {
-    text-align: center;
+      .product-card__image {
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .p-card-title {
+      color: $primary;
+      font-size: 1.2rem;
+    }
+
+    .p-card-body {
+      text-align: center;
+
+      .p-card-content {
+        padding: 0;
+      }
+    }
   }
 }

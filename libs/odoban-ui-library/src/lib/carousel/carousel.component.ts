@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { CarouselResponsiveOptions } from 'primeng/carousel';
 import { ProductCardComponent } from '../product-card/product-card.component';
 import {
@@ -10,6 +10,8 @@ import {
   selector: 'owe-carousel',
   templateUrl: './carousel.component.html',
   styleUrls: ['./carousel.component.scss'],
+  // TODO Find a solution to add back encapsulation.
+  encapsulation: ViewEncapsulation.None,
 })
 export class CarouselComponent implements OnInit {
   @Input() carouselOptions: CarouselComponentModel =
