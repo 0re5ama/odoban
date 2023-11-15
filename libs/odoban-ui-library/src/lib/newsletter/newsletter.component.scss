@@ -2,7 +2,7 @@
 
 #newsletter-container {
   height: auto;
-  padding: 0.5em 10%;
+  padding: 0.5rem 10% 3rem;
   background-color: $primary;
   display: flex;
   flex-direction: column;
@@ -10,7 +10,7 @@
 
   #newsletter-title {
     color: white;
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem;
     font-size: 1.5rem;
     text-align: center;
   }
@@ -45,7 +45,7 @@
 
 @media only screen and (max-width: 1024px) {
   #newsletter-container {
-    padding: 0.5em 5%;
+    padding: 0.5em 5% 3rem;
   }
 }
 
