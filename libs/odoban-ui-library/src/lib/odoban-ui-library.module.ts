@@ -11,6 +11,7 @@ import { CarouselComponent } from './carousel/carousel.component';
 import { CarouselModule } from 'primeng/carousel';
 import { CardModule } from 'primeng/card';
 import { InfoCoupleCardsComponent } from './info-couple-cards/info-couple-cards.component';
+import { NewsletterComponent } from './newsletter/newsletter.component';
 
 @NgModule({
   imports: [
@@ -28,6 +29,7 @@ import { InfoCoupleCardsComponent } from './info-couple-cards/info-couple-cards.
     ProductCardComponent,
     CarouselComponent,
     InfoCoupleCardsComponent,
+    NewsletterComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -35,6 +37,7 @@ import { InfoCoupleCardsComponent } from './info-couple-cards/info-couple-cards.
     ProductCardComponent,
     CarouselComponent,
     InfoCoupleCardsComponent,
+    NewsletterComponent,
   ],
 })
 export class OdobanUiLibraryModule {}
