@@ -1,0 +1,26 @@
+@import 'libs/odoban-ui-library/src/styles.scss';
+
+#ttc-container {
+  padding: 2rem 10rem 5rem 4rem;
+  background-size: cover;
+  background-position: top;
+  //height: 30rem;
+  width: 100%;
+  opacity: 1 !important;
+  //background-color: $primary;
+
+  #ttc-title {
+    font-size: 1.5rem !important;
+    padding-bottom: 2rem;
+  }
+
+  #ttc-text-container {
+
+    #ttc-text {
+      font-size: 0.8rem;
+      padding-bottom: 1rem;
+    }
+  }
+
+
+}
