@@ -1,10 +1,9 @@
-@import url('node_modules/primeng/resources/themes/lara-light-blue/theme.css');
+@import url('node_modules/primeng/resources/themes/saga-green/theme.css');
 @import url('node_modules/primeng/resources/primeng.min.css');
 @import url('node_modules/primeicons/primeicons.css');
 @import url('node_modules/primeflex/primeflex.css');
 
-$primary: #368D42;
-$primary-light: rgba(54, 141, 66, 0.07);
+@import "variables";
 
 body {
   background-color: $primary-light;

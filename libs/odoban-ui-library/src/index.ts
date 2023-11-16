@@ -4,5 +4,6 @@ export * from './lib/odoban-ui-library.module';
 
 export * from './lib/carousel/carousel.component.model';
 export * from './lib/product-card/product-card.component.model';
+export * from './lib/title-text-card/title-text-card.component.model';
 
 /** --- Models Ends Here --- **/

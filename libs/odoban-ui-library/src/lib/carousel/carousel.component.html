@@ -1,6 +1,6 @@
-<ng-container *ngIf="carouselOptions.carouselOption === CarouselOption.PRODUCT_CARD">
+<div *ngIf="carouselOptions.carouselOption === CarouselOption.PRODUCT_CARD" class="owe-carousel">
   <p-carousel [value]="carouselOptions.cards ? carouselOptions.cards : []"
-              [numVisible]="6"
+              [numVisible]="5"
               [numScroll]="1"
               [circular]="false"
               [responsiveOptions]="responsiveOptions">
@@ -8,4 +8,4 @@
       <owe-product-card [productCard]="product"></owe-product-card>
     </ng-template>
   </p-carousel>
-</ng-container>
+</div>
