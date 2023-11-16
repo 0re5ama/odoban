@@ -1,15 +1,22 @@
-<p-card [header]="productCard.title ?? ''"
-        class="product-card"
+<p-card [header]="productCard.title"
+        class="owe-product-card"
         [style]="{ width: '100%' }">
   <ng-template pTemplate="header">
-    <img alt="Product Card Image" [src]="productCard.imageUrl" class="product-card__image"/>
+    <div class="product-card__image-container">
+      <img
+        *ngIf="productCard.imageUrl"
+        alt="Product Card Image"
+        [src]="productCard.imageUrl"
+        class="product-card__image"/>
+    </div>
   </ng-template>
-  <p *ngIf="productCard.description">
-    {{productCard.description}}
-  </p>
-  <ng-template pTemplate="footer">
-    <p-button *ngIf="productCard.actionButtonLabel"
-              label="{{productCard.actionButtonLabel}}">
+  <ng-template *ngIf="productCard.description" #contentTemplate>
+    <p>
+      {{productCard.description}}
+    </p>
+  </ng-template>
+  <ng-template *ngIf="productCard.actionButtonLabel" pTemplate="footer">
+    <p-button label="{{productCard.actionButtonLabel}}">
     </p-button>
   </ng-template>
 </p-card>

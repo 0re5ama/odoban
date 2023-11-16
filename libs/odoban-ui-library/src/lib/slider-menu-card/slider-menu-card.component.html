@@ -1,0 +1,30 @@
+<div class="owe-slider-menu-card">
+  <div>
+    <div class="card tab-menu-container">
+      <p-tabMenu [scrollable]="true"
+                 [model]="items"
+                 [activeItem]="activeItem"
+                 (activeItemChange)="menuItemChanged($event)">
+      </p-tabMenu>
+    </div>
+    <div class="tab-menu__content-container">
+      <p *ngFor="let description of activeSlideMenuItem.description">
+        {{description}}
+      </p>
+    </div>
+  </div>
+  <p-divider></p-divider>
+  <div>
+    <div class="flex flex-column">
+      <div>
+        <p class="text-4xl categories-tile">{{sliderMenuCard.productListTitle}}</p>
+      </div>
+      <div class="flex flex-row">
+        <div class="circular-div" *ngFor="let category of activeSlideMenuItem.categories">
+          <img [src]="category.imageUrl" alt="Circular Image">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+

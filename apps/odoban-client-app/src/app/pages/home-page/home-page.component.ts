@@ -16,8 +16,7 @@ export class HomePageComponent {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [
       {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        imageUrl: '',
         title: 'Product A',
       },
       {
