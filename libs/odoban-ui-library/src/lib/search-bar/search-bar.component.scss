@@ -1,22 +1,23 @@
-@import 'libs/odoban-ui-library/src/styles.scss';
+@import '../../variables';
 
-.p-inputgroup input:first-child {
-  border-top-left-radius: 100px;
-  border-bottom-left-radius: 100px;
+.owe-search-bar {
+  .p-inputgroup input:first-child {
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+  }
+
+  .p-inputgroup button:last-child {
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+  }
+
+  .p-button {
+    background: $primary;
+    border: $primary;
+  }
+
+  .p-inputtext {
+    background: #EDE9E9;
+    text-align: center;
+  }
 }
-
-.p-inputgroup button:last-child {
-  border-top-right-radius: 100px;
-  border-bottom-right-radius: 100px;
-}
-
-.p-button {
-  background: $primary;
-  border: $primary;
-}
-
-.p-inputtext {
-  background: #EDE9E9;
-  text-align: center;
-}
-
