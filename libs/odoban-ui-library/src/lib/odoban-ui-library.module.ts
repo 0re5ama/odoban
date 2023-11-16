@@ -15,6 +15,8 @@ import { TitleTextCardComponent } from './title-text-card/title-text-card.compon
 import { SliderMenuCardComponent } from './slider-menu-card/slider-menu-card.component';
 import { TabMenuModule } from 'primeng/tabmenu';
 import { DividerModule } from 'primeng/divider';
+import { NewsletterComponent } from './newsletter/newsletter.component';
+import { PhotoBannerComponent } from './photo-banner/photo-banner.component';
 
 @NgModule({
   imports: [
@@ -36,6 +38,8 @@ import { DividerModule } from 'primeng/divider';
     InfoCoupleCardsComponent,
     TitleTextCardComponent,
     SliderMenuCardComponent,
+    NewsletterComponent,
+    PhotoBannerComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -45,6 +49,8 @@ import { DividerModule } from 'primeng/divider';
     InfoCoupleCardsComponent,
     TitleTextCardComponent,
     SliderMenuCardComponent,
+    NewsletterComponent,
+    PhotoBannerComponent,
   ],
 })
 export class OdobanUiLibraryModule {}

@@ -1,0 +1,33 @@
+#photo-banner-container {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+
+  #photo-banner-image-container {
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 80%;
+    padding: 1rem;
+    border-radius: 0.5rem;
+
+    #photo-banner-image {
+      width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 0.5rem;
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  #photo-banner-container {
+    padding: 1rem;
+  }
+
+  #photo-banner-image-container {
+    max-width: 95%;
+  }
+}
