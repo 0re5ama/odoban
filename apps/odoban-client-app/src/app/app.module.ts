@@ -13,6 +13,7 @@ import { OdobanUiLibraryModule } from '@odoban-web-experience/odoban-ui-library'
 import { HeaderComponent } from './shared/components/header/header.component';
 import { NgOptimizedImage } from '@angular/common';
 import { FooterComponent } from './shared/components/footer/footer.component';
+import { InfoBannerComponent } from './shared/components/info-banner/info-banner.component';
 
 @NgModule({
   declarations: [
@@ -21,6 +22,7 @@ import { FooterComponent } from './shared/components/footer/footer.component';
     PageNotFoundComponent,
     HeaderComponent,
     FooterComponent,
+    InfoBannerComponent,
   ],
   imports: [
     BrowserModule,
