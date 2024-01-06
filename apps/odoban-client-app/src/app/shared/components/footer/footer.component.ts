@@ -34,6 +34,10 @@ export class FooterComponent {
         'Find a Store']}
   ]
 
-
-
+  footerImages: string[] = [
+    'assets/footer-lethal.png',
+    'assets/footer-odoban.png',
+    'assets/footer-nonatz.png',
+    'assets/footer-petrule.png'
+  ];
 }

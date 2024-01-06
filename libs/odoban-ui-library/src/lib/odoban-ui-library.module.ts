@@ -17,6 +17,7 @@ import { TabMenuModule } from 'primeng/tabmenu';
 import { DividerModule } from 'primeng/divider';
 import { NewsletterComponent } from './newsletter/newsletter.component';
 import { PhotoBannerComponent } from './photo-banner/photo-banner.component';
+import { ImageCardComponent } from './image-card/image-card.component';
 
 @NgModule({
   imports: [
@@ -40,6 +41,7 @@ import { PhotoBannerComponent } from './photo-banner/photo-banner.component';
     SliderMenuCardComponent,
     NewsletterComponent,
     PhotoBannerComponent,
+    ImageCardComponent,
   ],
   exports: [
     SearchBarComponent,

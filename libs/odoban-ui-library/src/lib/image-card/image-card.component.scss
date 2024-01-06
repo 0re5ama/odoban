@@ -1,0 +1,16 @@
+#image-card-container {
+  justify-content: space-between;
+  align-items: center;
+
+  img {
+    width: 8rem;
+    height: auto;
+
+    @media only screen and (max-width: 768px) {
+      width: 6rem;
+      height: auto;
+    }
+  }
+}
+
+

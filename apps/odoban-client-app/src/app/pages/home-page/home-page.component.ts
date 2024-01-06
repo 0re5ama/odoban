@@ -63,6 +63,32 @@ export class HomePageComponent {
     ],
   };
 
+  carouselImage: CarouselComponentModel = {
+    carouselOption: CarouselOption.IMAGE_CARD,
+    images: [
+      {
+        image:
+          'assets/walmart.png',
+      },
+      {
+        image:
+          'assets/home-depot.png',
+      },
+      {
+        image:
+          'assets/sams-club.png',
+      },
+      {
+        image:
+          'assets/ace-hardware.png',
+      },
+      {
+        image:
+          'assets/dollar-general.png',
+      },
+    ],
+  };
+
   titleTextCard: TitleTextCardComponentModel = {
     title: 'Lavender Scents',
     text: ['The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.',

@@ -38,3 +38,19 @@
     justify-content: space-around;
   }
 }
+
+#footer-images {
+  height: 5rem;
+  overflow: visible;
+
+  .footer-image-container {
+    justify-content: center;
+    box-shadow: 0.1rem 0.1rem 0.4rem rgba(0, 0, 0, 0.1) inset;
+    width: 25%;
+    height: 100%;
+    .footer-image {
+      width: 35%;
+      height: auto;
+    }
+  }
+}
