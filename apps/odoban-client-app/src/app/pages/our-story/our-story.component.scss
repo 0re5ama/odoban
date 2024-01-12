@@ -1,0 +1,68 @@
+@import 'apps/odoban-client-app/src/styles.scss';
+@import 'libs/odoban-ui-library/src/styles.scss';
+
+.our-story-header-container {
+  height: 25rem;
+  overflow: hidden;
+}
+
+.our-story-header-image {
+  width: 100%;
+  object-fit: cover;
+}
+
+.title-container {
+  background: $primary;
+  height: 6rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.profile-section-container {
+  display: flex;
+  background: #f2f2f2; // The color based on the image provided
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin: 20px; // Adjust margin as needed
+  padding: 20px; // Adjust padding as needed
+
+  .profile-image-container {
+    flex: 0 0 40%; // Adjust the width as needed
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover; // Ensures the image covers the area without stretching
+    }
+  }
+
+  .profile-content-container {
+    flex: 1;
+    padding: 15px; // Adjust padding as needed
+    h3 {
+      color: #333; // Adjust the title color as needed
+      margin-bottom: 15px; // Adjust margin as needed
+    }
+    p {
+      color: #666; // Adjust the text color as needed
+      line-height: 1.6; // Adjust line height for better readability
+    }
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .profile-section-container {
+    flex-direction: column;
+
+    .profile-image-container {
+      width: 100%; // Full width on smaller screens
+    }
+  }
+}

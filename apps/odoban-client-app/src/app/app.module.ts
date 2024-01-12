@@ -14,6 +14,7 @@ import { HeaderComponent } from './shared/components/header/header.component';
 import { NgOptimizedImage } from '@angular/common';
 import { FooterComponent } from './shared/components/footer/footer.component';
 import { InfoBannerComponent } from './shared/components/info-banner/info-banner.component';
+import { OurStoryComponent } from './pages/our-story/our-story.component';
 
 @NgModule({
   declarations: [
@@ -23,6 +24,7 @@ import { InfoBannerComponent } from './shared/components/info-banner/info-banner
     HeaderComponent,
     FooterComponent,
     InfoBannerComponent,
+    OurStoryComponent,
   ],
   imports: [
     BrowserModule,
