@@ -17,6 +17,8 @@ export class HeaderComponent implements OnInit {
 
   isHomePage = true;
 
+  menuTheme = 'primary-button';
+
   constructor(private router: Router) {}
 
   ngOnInit() {
@@ -30,6 +32,7 @@ export class HeaderComponent implements OnInit {
   }
 
   private updateHeaderBackground(url: string) {
-    this.isHomePage = url === '/' || url === '/home'; // Adjust as per your route for the home page
+    this.isHomePage = url === '/' || url === '/home';
+    this.menuTheme = this.isHomePage ? 'primary-button' : 'secondary-inverse-button';
   }
 }

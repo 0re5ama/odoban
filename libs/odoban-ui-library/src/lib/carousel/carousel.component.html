@@ -9,3 +9,15 @@
     </ng-template>
   </p-carousel>
 </div>
+
+<div *ngIf="carouselOptions.carouselOption === CarouselOption.IMAGE_CARD" class="owe-carousel">
+  <p-carousel [value]="carouselOptions.images ? carouselOptions.images : []"
+              [numVisible]="5"
+              [numScroll]="1"
+              [circular]="false"
+              [responsiveOptions]="responsiveOptions">
+    <ng-template let-product pTemplate="item">
+      <owe-image-card [imageCard]="product"></owe-image-card>
+    </ng-template>
+  </p-carousel>
+</div>

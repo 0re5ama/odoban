@@ -4,6 +4,7 @@ import {
   CarouselOption,
   TitleTextCardComponentModel
 } from '@odoban-web-experience/odoban-ui-library';
+import { InfoBannerModel } from '../../shared/components/info-banner/info-banner.model';
 
 @Component({
   standalone: false,
@@ -62,6 +63,32 @@ export class HomePageComponent {
     ],
   };
 
+  carouselImage: CarouselComponentModel = {
+    carouselOption: CarouselOption.IMAGE_CARD,
+    images: [
+      {
+        image:
+          'assets/walmart.png',
+      },
+      {
+        image:
+          'assets/home-depot.png',
+      },
+      {
+        image:
+          'assets/sams-club.png',
+      },
+      {
+        image:
+          'assets/ace-hardware.png',
+      },
+      {
+        image:
+          'assets/dollar-general.png',
+      },
+    ],
+  };
+
   titleTextCard: TitleTextCardComponentModel = {
     title: 'Lavender Scents',
     text: ['The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.',
@@ -70,4 +97,15 @@ export class HomePageComponent {
     bgColor: '#601C87',
     fontColor: '#ffffff',
   }
+
+  infoBannerContent: InfoBannerModel = {
+    title: 'FRESHNESS FOR ALL',
+    description: ['We\'re serious about freshness. That\'s why we make the best, American-made cleaners, disinfectants and odor eliminators on the market.',
+      'As an independently-owned company, we take great pride in what we make. Every OdoBan product is backed by our 100% Satisfaction Guarantee.'],
+    buttonText: 'Our Products',
+    productImageUrl: 'assets/info-banner.png',
+    bgColor: '#4CAF50',
+    titleColor: '#368D42FF',
+    descriptionColor: '#626262'
+  };
 }
