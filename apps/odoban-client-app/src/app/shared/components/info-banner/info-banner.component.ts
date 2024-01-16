@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, OnInit } from '@angular/core';
 import { InfoBannerModel } from './info-banner.model';
 
 @Component({
@@ -6,6 +6,12 @@ import { InfoBannerModel } from './info-banner.model';
   templateUrl: './info-banner.component.html',
   styleUrls: ['./info-banner.component.scss']
 })
-export class InfoBannerComponent {
+export class InfoBannerComponent implements OnInit{
   @Input() infoBanner: InfoBannerModel = {} as InfoBannerModel;
+
+  ngOnInit() {
+    if (!this.infoBanner.mobileDescription) {
+      this.infoBanner.mobileDescription = this.infoBanner.description;
+    }
+  }
 }

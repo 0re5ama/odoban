@@ -106,6 +106,7 @@ export class HomePageComponent {
     productImageUrl: 'assets/info-banner.png',
     bgColor: '#4CAF50',
     titleColor: '#368D42FF',
-    descriptionColor: '#626262'
+    descriptionColor: '#626262',
+    mobileDescription: ['The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting.'],
   };
 }

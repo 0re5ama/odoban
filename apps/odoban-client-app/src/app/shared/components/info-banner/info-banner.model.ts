@@ -6,4 +6,5 @@ export interface InfoBannerModel {
   bgColor?: string;
   descriptionColor?: string;
   titleColor?: string;
+  mobileDescription?:string[];
 }

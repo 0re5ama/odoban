@@ -1,5 +1,6 @@
-<div id='photo-banner-container'>
-  <div id='photo-banner-image-container' (click)="onClick()">
+<div id='photo-banner-container' class='flex'>
+  <div id='photo-banner-image-container' class='flex' (click)="onClick()">
     <img id='photo-banner-image' [src]="imageUrl" alt="Banner Image" />
+    <owe-button id='photo-banner-button' (click)="onClick()" label='{{buttonText}}'></owe-button>
   </div>
 </div>

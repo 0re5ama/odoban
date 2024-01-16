@@ -2,64 +2,95 @@
 
 #info-banner-container {
   align-items: center;
-  height: 40rem;
+  height: auto;
   width: 100%;
-  box-shadow: 20rem 2rem 2rem rgba(0, 0, 0, 0.1) inset;
-  background: $primary;
+  background-image: radial-gradient(circle at 50% 50%, #37CE7E 15%, #0B7A35 90%);
   flex-grow: 1;
   overflow: hidden;
 
   @media (max-width: 768px) {
     flex-direction: column;
-    height: auto;
     padding: 2rem;
     align-items: center;
+    background-image: radial-gradient(circle at 50% 50%, #37CE7E 0%, #0B7A35 0%);
   }
+
+  //@media (max-width: 1024px) {
+  //  height: 33rem;
+  //}
 
   #info-banner-content-container {
     flex-direction: column;
     justify-content: center;
-    width: auto;
-    max-width: 40rem;
-    flex-shrink: 1;
+    width: 45%;
+    padding: 5rem 0 2rem 0;
+    flex-grow: 1;
+
+    @media (max-width: 1024px) {
+      width: 50%;
+    }
 
     @media (max-width: 768px) {
       height: auto;
-      padding: 2rem;
+      padding: 0;
+      width: 100% !important;
     }
-
 
     #info-banner-content {
       flex-direction: column;
       background: #FFFFFF;
-      padding: 0rem 4rem 1rem 6rem;
-      border-radius: 0rem 15rem 0rem 0rem;
+      padding: 0 4rem 1rem 6rem;
+      border-radius: 0 9rem 0 0;
+
+      @media (max-width: 1024px) {
+        border-radius: 0rem 9rem 0rem 0rem;
+        //padding: 0 2rem 1rem 4rem;
+      }
 
       @media (max-width: 768px) {
         flex-direction: column;
         background: transparent;
-        padding: 0rem;
+        padding: 0 !important;
       }
 
       #info-banner-title {
-        font-size: clamp(1.8rem, 5vw, 5rem);
+        font-size: clamp(1.3rem, 5vw, 3rem);
         font-weight: bold;
         margin-bottom: 1rem;
+        margin-top: 1.3rem;
         padding-right: 1rem;
 
+        @media (max-width: 1024px) {
+          font-size: 2rem !important;
+        }
+
         @media (max-width: 768px) {
+          margin-top: 0;
           color: white !important;
         }
+
+
       }
 
       #info-banner-text-container {
         #info-banner-text {
-          font-size: clamp(0.8rem, 2.5vw, 1rem);
+          font-size: clamp(0.5rem, 2.5vw, 1rem);
           margin-bottom: 1rem;
 
           @media (max-width: 768px) {
             color: white;
+            display: none !important;
           }
+        }
+
+        #info-banner-text-mobile {
+          display: none !important;
+          @media (max-width: 768px) {
+            display: flex !important;
+            color: white;
+            font-size: 1.3rem;
+          }
+
         }
       }
     }
@@ -67,7 +98,6 @@
     #info-banner-button-container {
       width: 100%;
       justify-content: center;
-      width: 100%;
       margin-top: 1.5rem;
 
       #info-banner-button {
@@ -80,6 +110,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-grow:1;
 
     @media (max-width: 768px) {
       width: 100%;
