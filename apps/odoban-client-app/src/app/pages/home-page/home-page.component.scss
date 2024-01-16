@@ -1,0 +1,22 @@
+@import 'apps/odoban-client-app/src/styles.scss';
+@import 'libs/odoban-ui-library/src/styles.scss';
+
+
+h3 {
+  font-size: 2rem;
+  color: $primary;
+  padding-left: 3rem;
+
+  @media (max-width: 768px) {
+    padding-left: 0 !important;
+    text-align: center;
+  }
+}
+
+#retailer-carousel {
+  background: #DEDEDE;
+}
+
+.p-carousel-indicators {
+  display: none !important;
+}

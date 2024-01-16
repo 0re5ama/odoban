@@ -1,4 +1,5 @@
 #photo-banner-container {
+  position: relative;
   display: flex;
   justify-content: center;
   padding: 2rem;
@@ -11,6 +12,7 @@
     max-width: 80%;
     padding: 1rem;
     border-radius: 0.5rem;
+    position: relative;
 
     #photo-banner-image {
       width: 100%;
@@ -18,16 +20,26 @@
       object-fit: contain;
       border-radius: 0.5rem;
     }
+
+    #photo-banner-button {
+      position: absolute;
+      bottom: 15%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-weight: bold;
+      cursor: pointer;
+    }
   }
 }
 
 
 @media (max-width: 768px) {
   #photo-banner-container {
-    padding: 1rem;
+    padding: 0;
   }
 
   #photo-banner-image-container {
     max-width: 95%;
+    padding: 0;
   }
 }
