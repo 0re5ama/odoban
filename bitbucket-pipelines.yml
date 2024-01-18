@@ -1,0 +1,21 @@
+image: node:16  # Choose a suitable Node.js version
+
+pipelines:
+  default:
+    - step:
+        name: Build and Test
+        caches:
+          - node
+        script:
+          - npm install
+          - nx build odoban-client-app
+  branches:
+    awsDeploy:
+    - step:
+        name: Deploy to EC2
+        deployment: production
+        script:
+          - apt-get update && apt-get install -y zip
+          - zip -r dist.zip dist/
+          - scp -i Users/sid/Downloads/odobanEC2Key.pem dist.zip ec2-user@ec2-3-17-70-145.us-east-2.compute.amazonaws.com:/home/ec2-user/odoban-app
+          - ssh -i Users/sid/Downloads/odobanEC2Key.pem ec2-user@ec2-3-17-70-145.us-east-2.compute.amazonaws.com "unzip -o /home/ec2-user/odoban-app/dist.zip -d /home/ec2-user/odoban-app"
