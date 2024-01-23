@@ -3,17 +3,7 @@ image: node:16  # Choose a suitable Node.js version
 pipelines:
   default:
     - step:
-        name: Build and Test
-        caches:
-          - node
-        script:
-          - npm install
-          - npm install -g nx
-          - nx build odoban-client-app --prod
-  custom:
-    production:
-    - step:
-        name: Deploy to EC2
+        name: Build application
         script:
           - npm install
           - npm install -g nx
@@ -29,4 +19,4 @@ pipelines:
               AWS_DEFAULT_REGION: $AWS_DEFAULT_REGION
               S3_BUCKET: $S3_BUCKET
               ACL: "public-read"
-              LOCAL_PATH: "build"
+              LOCAL_PATH: $(pwd)
