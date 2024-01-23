@@ -18,9 +18,11 @@ pipelines:
         script:
           - apt-get update && apt-get install -y zip
           - zip -r dist.zip dist/
+          - chmod 400 Users/sid/Downloads/odobanEC2Key.pem
           - scp -i Users/sid/Downloads/odobanEC2Key.pem dist.zip ec2-user@ec2-3-17-70-145.us-east-2.compute.amazonaws.com:/home/ec2-user/odoban-app
           - ssh -i Users/sid/Downloads/odobanEC2Key.pem ec2-user@ec2-3-17-70-145.us-east-2.compute.amazonaws.com "unzip -o /home/ec2-user/odoban-app/dist.zip -d /home/ec2-user/odoban-app"
-           - aws configure set aws_access_key_id Bitbucket-at-127420057386
-           - aws configure set aws_secret_access_key QL4nQBtc4DgZWZXTtlgTCE8UGFvYLFp9aIYpycf/wbM=
+           - echo "Files copied successfully."
+           - aws configure set aws_access_key_id $AWS_ACCESS_KEY_ID
+           - aws configure set aws_secret_access_key $AWS_SECRET_ACCESS_KEY
 
 
