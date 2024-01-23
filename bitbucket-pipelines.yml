@@ -16,6 +16,9 @@ pipelines:
         name: Deploy to EC2
         deployment: production
         script:
+        - npm install
+          - npm install -g nx
+          - nx build odoban-client-app --prod
           - apt-get update && apt-get install -y zip
           - zip -r dist.zip dist/
           - chmod 400 Users/sid/Downloads/odobanEC2Key.pem
