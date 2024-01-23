@@ -10,22 +10,26 @@ pipelines:
           - npm install
           - npm install -g nx
           - nx build odoban-client-app --prod
-  branches:
-    awsDeploy:
+  custom:
+    production:
     - step:
         name: Deploy to EC2
-        deployment: production
         script:
-        - npm install
+          - npm install
           - npm install -g nx
           - nx build odoban-client-app --prod
+    - step:
+         name: Deploying to ec2
+         deployment: production
+         script:
+          - aws configure set aws_access_key_id $AWS_ACCESS_KEY_ID
+          - aws configure set aws_secret_access_key $AWS_SECRET_ACCESS_KEY
           - apt-get update && apt-get install -y zip
           - zip -r dist.zip dist/
           - chmod 400 Users/sid/Downloads/odobanEC2Key.pem
           - scp -i Users/sid/Downloads/odobanEC2Key.pem dist.zip ec2-user@ec2-3-17-70-145.us-east-2.compute.amazonaws.com:/home/ec2-user/odoban-app
           - ssh -i Users/sid/Downloads/odobanEC2Key.pem ec2-user@ec2-3-17-70-145.us-east-2.compute.amazonaws.com "unzip -o /home/ec2-user/odoban-app/dist.zip -d /home/ec2-user/odoban-app"
            - echo "Files copied successfully."
-           - aws configure set aws_access_key_id $AWS_ACCESS_KEY_ID
-           - aws configure set aws_secret_access_key $AWS_SECRET_ACCESS_KEY
+
 
 
