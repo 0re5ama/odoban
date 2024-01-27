@@ -7,7 +7,7 @@ import { Component, Input } from '@angular/core';
 })
 export class PhotoBannerComponent {
   @Input() imageUrl: string = '';
-  @Input() buttonText: string = 'Become an OdoBandits member!';
+  @Input() buttonText: string = '';
 
   onClick() {
     // Handle the click event

@@ -1,0 +1,104 @@
+@import 'libs/odoban-ui-library/src/variables.scss';
+
+.banner {
+  position: relative;
+
+  .odo-bandits-logo-container {
+    width: 35%;
+    height: auto;
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translateX(-50%);
+
+
+    img {
+      width: 100%;
+      height: auto;
+      border: 1rem #FFFFFF;
+    }
+  }
+}
+
+#title {
+  margin-top: 6rem;
+  h3 {
+    font-size: 2rem;
+    color: $primary;
+    text-align: center;
+  }
+}
+
+#text {
+  margin: 3rem 7rem 2rem 7rem;
+}
+
+.odo-bandits-form-button {
+  margin: 0 7rem;
+}
+
+.odo-bandits-feature-container {
+  margin:  3rem 15rem;
+  border-radius: 1rem;
+  background: #EBEBEB;
+
+  .odo-bandits-feature-title {
+    background: $primary;
+    border-radius: 1rem 1rem 0 0;
+
+    h3 {
+      color: #FFFFFF;
+      text-align: center;
+    }
+  }
+
+  .odo-bandits-feature-profile {
+    align-items: center;
+    margin: 2rem 0;
+
+    .profile-image {
+      width: 10rem;
+      height: 10rem;
+      border-radius: 50%;
+      background: black;
+      overflow: hidden;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+    }
+
+    h3 {
+      margin: 1rem 0 0 0;
+      color: $primary;
+    }
+
+    p {
+      margin: 0!important;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  #title {
+    margin-top: 3rem;
+    h3 {
+      font-size: 1.2rem;
+    }
+  }
+
+  #text {
+    margin: 2rem;
+  }
+
+  .odo-bandits-form-button {
+    margin: 0 2rem;
+  }
+
+  .odo-bandits-feature-container {
+    margin: 3rem 2rem;
+  }
+}

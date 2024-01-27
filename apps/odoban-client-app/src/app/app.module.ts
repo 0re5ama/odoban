@@ -17,6 +17,8 @@ import { InfoBannerComponent } from './shared/components/info-banner/info-banner
 import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { HeaderBannerComponent } from './shared/components/header-banner/header-banner.component';
 import { CommunityPageComponent } from './pages/community-page/community-page.component';
+import { OdoBanditsPageComponent } from './pages/odo-bandits-page/odo-bandits-page.component';
+import { FaqPageComponent } from './pages/faq-page/faq-page.component';
 
 @NgModule({
   declarations: [
@@ -29,6 +31,8 @@ import { CommunityPageComponent } from './pages/community-page/community-page.co
     OurStoryComponent,
     HeaderBannerComponent,
     CommunityPageComponent,
+    OdoBanditsPageComponent,
+    FaqPageComponent,
   ],
   imports: [
     BrowserModule,

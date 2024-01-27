@@ -1,0 +1,94 @@
+@import 'libs/odoban-ui-library/src/variables.scss';
+
+.header-banner-container {
+  position: relative;
+
+
+  h3 {
+    position: absolute;
+    top: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: $primary;
+    font-size: 5rem;
+  }
+}
+
+.faq-page-container {
+  background: $primary;
+  margin: -1rem 0 1rem 0;
+  padding: 2.5rem 0 3.5rem 0;
+
+  h3 {
+    text-align: center;
+    font-size: 3rem;
+    margin: 0;
+  }
+
+  p{
+    text-align: center;
+  }
+
+  .search-bar {
+    margin: 3rem 8rem;
+
+    .search-bar-text {
+      column-gap: 2rem;
+      p{
+        color: #FFFFFF;
+      }
+    }
+  }
+
+  .accordion-title {
+    h3 {
+      font-size: 2.2rem;
+      color: #FFFFFF;
+      margin-bottom: 1rem;
+    }
+  }
+
+  .accordion-container {
+    padding: 0 8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-banner-container {
+    h3 {
+      top: -20%;
+      font-size: 2rem;
+    }
+  }
+
+  .faq-page-container {
+    margin: -1rem 0 1rem 0;
+    padding: 2.5rem 0 3.5rem 0;
+
+    h3 {
+      font-size: 2rem;
+    }
+
+    .search-bar {
+      margin: 3rem 2rem;
+
+      .search-bar-text {
+        column-gap: 0.5rem;
+        justify-content: space-between;
+        p{
+          font-size: 0.8rem;
+        }
+      }
+    }
+
+    .accordion-title {
+      h3 {
+        font-size: 1.5rem;
+      }
+    }
+
+    .accordion-container {
+      padding: 0 2rem;
+    }
+  }
+}

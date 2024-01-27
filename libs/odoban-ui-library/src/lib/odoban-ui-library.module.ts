@@ -18,6 +18,8 @@ import { DividerModule } from 'primeng/divider';
 import { NewsletterComponent } from './newsletter/newsletter.component';
 import { PhotoBannerComponent } from './photo-banner/photo-banner.component';
 import { ImageCardComponent } from './image-card/image-card.component';
+import { AccordionComponent } from './accordion/accordion.component';
+import { AccordionModule } from 'primeng/accordion';
 
 @NgModule({
   imports: [
@@ -30,6 +32,7 @@ import { ImageCardComponent } from './image-card/image-card.component';
     CardModule,
     TabMenuModule,
     DividerModule,
+    AccordionModule
   ],
   declarations: [
     SearchBarComponent,
@@ -42,6 +45,7 @@ import { ImageCardComponent } from './image-card/image-card.component';
     NewsletterComponent,
     PhotoBannerComponent,
     ImageCardComponent,
+    AccordionComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -53,6 +57,7 @@ import { ImageCardComponent } from './image-card/image-card.component';
     SliderMenuCardComponent,
     NewsletterComponent,
     PhotoBannerComponent,
-  ],
+    AccordionComponent
+  ]
 })
 export class OdobanUiLibraryModule {}
