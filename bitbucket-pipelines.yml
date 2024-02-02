@@ -12,11 +12,12 @@ pipelines:
          name: Deploying to s3
          deployment: production
          script:
-           - pipe: atlassian/aws-s3-deploy:0.2.4
+           - pipe: atlassian/aws-s3-deploy:1.0.3
              variables:
               AWS_ACCESS_KEY_ID: $AWS_ACCESS_KEY_ID
               AWS_SECRET_ACCESS_KEY: $AWS_SECRET_ACCESS_KEY
               AWS_DEFAULT_REGION: $AWS_DEFAULT_REGION
               S3_BUCKET: $S3_BUCKET
               ACL: "public-read"
-              LOCAL_PATH: $(pwd)
+              LOCAL_PATH: "dist"
+              DELETE_FLAG: "true"
