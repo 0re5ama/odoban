@@ -3,14 +3,22 @@
 .header-banner-container {
   position: relative;
 
-
-  h3 {
+  .overlay {
     position: absolute;
-    top: -20%;
-    left: 50%;
-    transform: translateX(-50%);
-    color: $primary;
-    font-size: 5rem;
+    top: -2px;
+    left: 0;
+    background: rgba(255, 255, 255, 0.6);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    h3 {
+      color: $primary;
+      font-size: 5rem;
+    }
   }
 }
 
@@ -55,7 +63,7 @@
 
 @media (max-width: 768px) {
   .header-banner-container {
-    h3 {
+    .overlay h3 {
       top: -20%;
       font-size: 2rem;
     }
