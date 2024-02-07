@@ -1,0 +1,19 @@
+@import 'libs/odoban-ui-library/src/variables.scss';
+
+.p-accordion .p-accordion-content {
+color: #000000;
+}
+
+.p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link {
+  background: #ffffff;
+  color: $primary;
+  font-weight: bold;
+}
+
+.p-accordion-header-text {
+  color: #000000 !important;
+}
+
+.accordion-tab {
+  margin-top: 1rem;
+}

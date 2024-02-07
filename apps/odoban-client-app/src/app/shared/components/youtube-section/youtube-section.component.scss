@@ -1,0 +1,90 @@
+.video-section-container {
+  background: #EFEFEF;
+  border-radius: 1rem;
+  padding: 2rem;
+  align-items: center;
+
+  .video-section {
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0.5rem;
+    width: 100%;
+
+    .video-container {
+      flex: 0 0 65%;
+      padding: 0.5rem;
+
+      iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        max-height: 20rem;
+      }
+    }
+
+    .playlist-container {
+      display: flex;
+      flex-direction: column;
+
+      .playlist-title {
+        font-size: 1.2rem;
+        margin-bottom: 0.2rem;
+      }
+
+      .playlist-videos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.3rem;
+      }
+
+      .playlist-video-thumbnail {
+        cursor: pointer;
+        overflow: hidden;
+        aspect-ratio: 16 / 10.2;
+        img {
+          width: 100%;
+          height: auto;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+
+  .youtube-link-container {
+    align-self: flex-end;
+
+    a {
+      color: #000000;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: bold;
+
+      p {
+        margin: 1rem 0 0 0;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .video-section-container{
+    padding: 0.5rem 0;
+
+    .video-section {
+      gap: 0.2rem;
+    }
+  }
+
+  .playlist-title{
+    font-size: 0.5rem !important;
+  }
+
+  .youtube-link-container {
+    a {
+      p {
+        font-size: 0.5rem !important;
+        margin-top: 0.5rem !important;
+      }
+    }
+  }
+}

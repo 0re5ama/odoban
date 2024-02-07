@@ -1,0 +1,30 @@
+<odoban-web-experience-header></odoban-web-experience-header>
+<div class='header-banner-container'>
+  <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+  <h3>FAQs</h3>
+</div>
+<div class='faq-page-container'>
+  <h3 style='color: #FFFFFF'>How can we help?</h3>
+  <p style='color: #DCDCFE'>You can search for anything you need help with.</p>
+  <div class='search-bar'>
+    <owe-search-bar></owe-search-bar>
+    <div class='search-bar-text flex'>
+      <p style='color: #DCDCFE'>Popular Searches:</p>
+      <p>Concentrate</p>
+      <p>Tub Cleaning</p>
+      <p>Soap Scum</p>
+    </div>
+  </div>
+  <div class='accordion-title'>
+    <h3>
+      Frequently Asked Questions
+    </h3>
+  </div>
+  <div class='accordion-container'>
+    <owe-accordion [faqs]="faqs"></owe-accordion>
+  </div>
+</div>
+<div class='pt-5'>
+  <owe-newsletter></owe-newsletter>
+</div>
+

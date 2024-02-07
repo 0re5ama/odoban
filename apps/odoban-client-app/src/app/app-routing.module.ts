@@ -4,12 +4,22 @@ import { HomePageComponent } from "./pages/home-page/home-page.component";
 import { PageNotFoundComponent } from "./pages/page-not-found/page-not-found.component";
 import { OurStoryComponent } from './pages/our-story/our-story.component';
 import {WhereToBuyComponent} from "./pages/where-to-buy/where-to-buy.component";
+import { CommunityPageComponent } from './pages/community-page/community-page.component';
+import { OdoBanditsPageComponent } from './pages/odo-bandits-page/odo-bandits-page.component';
+import { FaqPageComponent } from './pages/faq-page/faq-page.component';
+import { OdoShowPageComponent } from './pages/odo-show-page/odo-show-page.component';
+import { ProductPageComponent } from './pages/product-page/product-page.component';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
   { path: 'home', component: HomePageComponent },
   { path: 'our-story', component: OurStoryComponent },
   { path: 'where-to-buy', component: WhereToBuyComponent},
+  { path: 'community', component: CommunityPageComponent },
+  { path: 'odobandits', component: OdoBanditsPageComponent },
+  { path: 'odoshow', component: OdoShowPageComponent },
+  { path: 'products/:id', component: ProductPageComponent },
+  { path: 'faq', component: FaqPageComponent },
   { path: '**', component: PageNotFoundComponent }
 ];
 

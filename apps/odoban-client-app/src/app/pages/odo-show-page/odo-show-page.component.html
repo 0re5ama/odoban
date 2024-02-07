@@ -1,0 +1,28 @@
+<odoban-web-experience-header></odoban-web-experience-header>
+<div class='flex flex-column header-banner-container'>
+  <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+  <div class='flex odo-show-logo-container'>
+    <img src='assets/odo-show-logo.png' alt='OdoShow Logo'>
+  </div>
+</div>
+<div class='title-text'>
+  <h3>Welcome to the OdoShow</h3>
+  <p>
+    Cleaning nerds, unite! The OdoShow is real cleaning talk and tips. It’s fun, helpful, and a little silly. Busting cleaning myths and misconceptions, while offering tips and ideas, witty banter, OdoBan news, and more! Presented by OdoBan, the original odor eliminator since 1980.
+  </p>
+</div>
+<div class='flex odo-show-button'>
+  <owe-button (click)="onWatchOdoShow()"
+              label='Watch The OdoShow'>
+  </owe-button>
+</div>
+<div class='youtube-section'>
+  <odoban-web-experience-youtube-section [videoIds]='videoIds'></odoban-web-experience-youtube-section>
+</div>
+<div class='flex odo-show-button'>
+  <owe-button (click)="onListenOdoShow()"
+              label='Listen The OdoShow'>
+  </owe-button>
+</div>
+
+
