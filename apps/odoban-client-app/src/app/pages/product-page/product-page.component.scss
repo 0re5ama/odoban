@@ -1,0 +1,45 @@
+.aaa {
+    background-image: inear-gradient(#000000, #000000);
+}
+/* styles.css or your component's styles file */
+.container {
+    display: flex;
+  }
+  
+  .left-content {
+    padding: 20px 0;
+    width: 50%;
+  }
+  
+  .right-content {
+    width: 50%; /* Set the width of the right side */
+    padding-left: 5rem;
+  }
+
+  .rounded-image {
+    width: 500px; /* Set your desired width */
+    height: 300px; /* Set your desired height */
+    border-top-right-radius: 170px;
+    border-bottom-left-radius: 170px;
+    overflow: hidden; /* Ensures the rounded corners are visible */
+  }
+
+  .main {
+    background-color: green;
+    color: white;
+    padding: 0 4rem;
+  }
+  .owe-slider-menu-card {
+    background-color: white !important;
+  }
+
+  .card-container {
+    display: flex;
+    overflow-x: auto; /* Enable horizontal scrolling if needed */
+  }
+  .helpful-tips {
+    margin: 5rem 0;
+  }
+  .helpful-tips-heading {
+    margin-top: 5rem;
+  }

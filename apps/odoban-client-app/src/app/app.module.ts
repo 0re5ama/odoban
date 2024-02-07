@@ -17,6 +17,8 @@ import { InfoBannerComponent } from './shared/components/info-banner/info-banner
 import { OurStoryComponent } from './pages/our-story/our-story.component';
 import { WhereToBuyComponent } from './pages/where-to-buy/where-to-buy.component';
 import { SecondaryBannerComponent } from './shared/components/secondary-banner/secondary-banner.component';
+import { ProductPageComponent } from './pages/product-page/product-page.component';
+import { HelpfulTipsAndTricksComponent } from './shared/components/helpful-tips-and-tricks/helpful-tips-and-tricks.component';
 
 @NgModule({
   declarations: [
@@ -29,6 +31,8 @@ import { SecondaryBannerComponent } from './shared/components/secondary-banner/s
     OurStoryComponent,
     WhereToBuyComponent,
     SecondaryBannerComponent,
+    ProductPageComponent,
+    HelpfulTipsAndTricksComponent,
   ],
   imports: [
     BrowserModule,
