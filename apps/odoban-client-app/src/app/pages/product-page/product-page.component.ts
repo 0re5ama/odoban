@@ -1,3 +1,4 @@
+
 import { Component, OnInit } from '@angular/core';
 import { ProductModel } from '../../shared/models/product.model';
 import { ProductService} from '../../services/products.service';
@@ -10,6 +11,7 @@ import { CarouselComponentModel, CarouselOption } from '@odoban-web-experience/o
   templateUrl: './product-page.component.html',
   styleUrls: ['./product-page.component.scss'],
 })
+
 export class ProductPageComponent implements OnInit{
   product: ProductModel | undefined;
   selectedScent: { label: string, image: string, color: string, background: string } | undefined;

@@ -26,6 +26,7 @@ import { YoutubeSectionComponent } from './shared/components/youtube-section/you
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { WhereToBuyComponent } from './pages/where-to-buy/where-to-buy.component';
 import { SecondaryBannerComponent } from './shared/components/secondary-banner/secondary-banner.component';
+import { HelpfulTipsAndTricksComponent } from './shared/components/helpful-tips-and-tricks/helpful-tips-and-tricks.component';
 
 @NgModule({
   declarations: [
@@ -38,6 +39,8 @@ import { SecondaryBannerComponent } from './shared/components/secondary-banner/s
     OurStoryComponent,
     WhereToBuyComponent,
     SecondaryBannerComponent,
+    ProductPageComponent,
+    HelpfulTipsAndTricksComponent,
     HeaderBannerComponent,
     CommunityPageComponent,
     OdoBanditsPageComponent,
