@@ -24,6 +24,8 @@ import { ProductDetailsTabMenuComponent } from './shared/components/product-deta
 import { ProductPageComponent } from './pages/product-page/product-page.component';
 import { YoutubeSectionComponent } from './shared/components/youtube-section/youtube-section.component';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { WhereToBuyComponent } from './pages/where-to-buy/where-to-buy.component';
+import { SecondaryBannerComponent } from './shared/components/secondary-banner/secondary-banner.component';
 
 @NgModule({
   declarations: [
@@ -34,6 +36,8 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
     FooterComponent,
     InfoBannerComponent,
     OurStoryComponent,
+    WhereToBuyComponent,
+    SecondaryBannerComponent,
     HeaderBannerComponent,
     CommunityPageComponent,
     OdoBanditsPageComponent,
