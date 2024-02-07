@@ -27,6 +27,7 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { WhereToBuyComponent } from './pages/where-to-buy/where-to-buy.component';
 import { SecondaryBannerComponent } from './shared/components/secondary-banner/secondary-banner.component';
 import { HelpfulTipsAndTricksComponent } from './shared/components/helpful-tips-and-tricks/helpful-tips-and-tricks.component';
+import { ProductHomePageComponent } from './pages/product-home-page/product-home-page.component';
 
 @NgModule({
   declarations: [
@@ -49,6 +50,7 @@ import { HelpfulTipsAndTricksComponent } from './shared/components/helpful-tips-
     ProductDetailsTabMenuComponent,
     ProductPageComponent,
     YoutubeSectionComponent,
+    ProductHomePageComponent,
   ],
   imports: [
     BrowserModule,

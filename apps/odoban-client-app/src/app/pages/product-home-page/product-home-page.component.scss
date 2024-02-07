@@ -1,0 +1,41 @@
+.product-home {
+    background-image: inear-gradient(#000000, #000000);
+}
+.container {
+    display: flex;
+  }
+  
+  .left-content {
+    padding: 20px 0;
+    width: 50%;
+  }
+  
+  .right-content {
+    width: 50%;
+    padding-left: 5rem;
+  }
+
+  .rounded-image {
+    width: 500px;
+    height: 300px; 
+    border-top-right-radius: 170px;
+    border-bottom-left-radius: 170px;
+    overflow: hidden; 
+  }
+
+  .main {
+    background-color: green;
+    color: white;
+    padding: 0 4rem;
+  }
+  .owe-slider-menu-card {
+    background-color: white !important;
+  }
+
+  .card-container {
+    display: flex;
+    overflow-x: auto; 
+  }
+  .helpful-tips {
+    margin: 0 0 5rem 0;
+  }
