@@ -19,6 +19,11 @@ import { HeaderBannerComponent } from './shared/components/header-banner/header-
 import { CommunityPageComponent } from './pages/community-page/community-page.component';
 import { OdoBanditsPageComponent } from './pages/odo-bandits-page/odo-bandits-page.component';
 import { FaqPageComponent } from './pages/faq-page/faq-page.component';
+import { OdoShowPageComponent } from './pages/odo-show-page/odo-show-page.component';
+import { ProductDetailsTabMenuComponent } from './shared/components/product-details-tab-menu/product-details-tab-menu.component';
+import { ProductPageComponent } from './pages/product-page/product-page.component';
+import { YoutubeSectionComponent } from './shared/components/youtube-section/youtube-section.component';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 @NgModule({
   declarations: [
@@ -33,9 +38,15 @@ import { FaqPageComponent } from './pages/faq-page/faq-page.component';
     CommunityPageComponent,
     OdoBanditsPageComponent,
     FaqPageComponent,
+    OdoShowPageComponent,
+    ProductDetailsTabMenuComponent,
+    ProductPageComponent,
+    YoutubeSectionComponent,
   ],
   imports: [
     BrowserModule,
+    FormsModule,
+    ReactiveFormsModule,
     RouterModule,
     AppRoutingModule,
     NgxsModule.forRoot([]),
@@ -43,7 +54,6 @@ import { FaqPageComponent } from './pages/faq-page/faq-page.component';
     NgxsReduxDevtoolsPluginModule.forRoot(),
     NgxsRouterPluginModule.forRoot(),
     OdobanUiLibraryModule,
-    NgOptimizedImage,
   ],
   bootstrap: [AppComponent],
 })

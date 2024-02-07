@@ -1,0 +1,27 @@
+<div class="video-section-container flex flex-column">
+  <div class='video-section flex'>
+    <div class='video-container'>
+      <iframe [src]="currentVideoId"
+              title="OdoShow Episode"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+      </iframe>
+    </div>
+    <div class="playlist-container flex flex-column">
+      <div class="playlist-title">Playlist</div>
+      <div class='playlist-videos'>
+        <div *ngFor='let videoId of videoIds' class='playlist-video-thumbnail'>
+          <div (click)='selectVideo(videoId)'>
+            <img src="https://img.youtube.com/vi/{{ videoId }}/0.jpg" alt="Video thumbnail">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class='youtube-link-container'>
+    <a href='https://www.youtube.com/@OdoBan' target="_blank">
+      <p>Go to our Youtube Channel for More >>></p>
+    </a>
+  </div>
+</div>

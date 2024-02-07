@@ -20,11 +20,17 @@ import { PhotoBannerComponent } from './photo-banner/photo-banner.component';
 import { ImageCardComponent } from './image-card/image-card.component';
 import { AccordionComponent } from './accordion/accordion.component';
 import { AccordionModule } from 'primeng/accordion';
+import { TabMenuComponent } from './tab-menu/tab-menu.component';
+import { RatingComponent } from './rating/rating.component';
+import { RatingModule } from 'primeng/rating';
+import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 
 @NgModule({
   imports: [
     CommonModule,
     BrowserAnimationsModule,
+    FormsModule,
+    ReactiveFormsModule,
     ButtonModule,
     InputTextModule,
     StyleClassModule,
@@ -32,7 +38,8 @@ import { AccordionModule } from 'primeng/accordion';
     CardModule,
     TabMenuModule,
     DividerModule,
-    AccordionModule
+    AccordionModule,
+    RatingModule,
   ],
   declarations: [
     SearchBarComponent,
@@ -46,6 +53,8 @@ import { AccordionModule } from 'primeng/accordion';
     PhotoBannerComponent,
     ImageCardComponent,
     AccordionComponent,
+    TabMenuComponent,
+    RatingComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -57,7 +66,9 @@ import { AccordionModule } from 'primeng/accordion';
     SliderMenuCardComponent,
     NewsletterComponent,
     PhotoBannerComponent,
-    AccordionComponent
+    AccordionComponent,
+    TabMenuComponent,
+    RatingComponent,
   ]
 })
 export class OdobanUiLibraryModule {}

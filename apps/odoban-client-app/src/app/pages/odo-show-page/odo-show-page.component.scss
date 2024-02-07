@@ -1,0 +1,61 @@
+@import 'libs/odoban-ui-library/src/variables.scss';
+
+.header-banner-container {
+  position: relative;
+  align-items: center;
+
+  .odo-show-logo-container {
+    width: 13rem;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 49%;
+    transform: translateX(-50%);
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+.title-text {
+  padding: 5rem 5rem 3rem 5rem;
+
+  h3 {
+    color: $primary;
+    font-size: 3rem;
+    text-align: center;
+  }
+}
+
+.odo-show-button {
+  justify-content: center;
+}
+
+.youtube-section {
+  margin: 2rem 0;
+  padding: 0 5rem;
+}
+
+@media (max-width: 768px) {
+  .header-banner-container {
+    .odo-show-logo-container {
+      width: 7rem;
+    }
+  }
+
+  .title-text {
+    padding: 4rem 2rem 2rem 2rem;
+
+    h3 {
+      font-size: 1.5rem;
+    }
+  }
+
+  .youtube-section {
+    margin: 2rem 0;
+    padding: 0 2rem;
+  }
+}
+
