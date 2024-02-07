@@ -1,0 +1,11 @@
+<div class="card flex justify-content-center">
+  <p-accordion [activeIndex]="0">
+    <div *ngFor='let faq of faqs' class='accordion-tab'>
+      <p-accordionTab  header="{{faq.header}}">
+        <p>
+          {{faq.content}}
+        </p>
+      </p-accordionTab>
+    </div>
+  </p-accordion>
+</div>

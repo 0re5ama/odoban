@@ -1,0 +1,23 @@
+@import 'libs/odoban-ui-library/src/variables.scss';
+
+.p-tabmenu-nav {
+  justify-content: center;
+}
+
+.p-tabmenu .p-tabmenu-nav .p-tabmenuitem {
+  margin-right: 1rem;
+}
+
+.p-tabmenu .p-tabmenu-nav .p-tabmenuitem .p-menuitem-link {
+  border-width: 0 0 4px 0;
+  border-color: transparent transparent #ffffff transparent;
+  margin: 0;
+}
+
+.p-tabmenu .p-tabmenu-nav .p-tabmenuitem.p-highlight .p-menuitem-link {
+  color: $primary;
+  font-weight: bold;
+  border-color: transparent transparent $primary transparent !important;
+}
+
+
