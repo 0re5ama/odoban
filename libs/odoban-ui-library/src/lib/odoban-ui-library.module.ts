@@ -24,6 +24,9 @@ import { TabMenuComponent } from './tab-menu/tab-menu.component';
 import { RatingComponent } from './rating/rating.component';
 import { RatingModule } from 'primeng/rating';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { IconsComponent } from './icons/icons.component';
+import { DropdownModule } from 'primeng/dropdown';
+import { InputBarComponent } from './input-bar/input-bar.component';
 
 @NgModule({
   imports: [
@@ -40,6 +43,7 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
     DividerModule,
     AccordionModule,
     RatingModule,
+    DropdownModule,
   ],
   declarations: [
     SearchBarComponent,
@@ -55,6 +59,8 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
     AccordionComponent,
     TabMenuComponent,
     RatingComponent,
+    IconsComponent,
+    InputBarComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -69,6 +75,7 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
     AccordionComponent,
     TabMenuComponent,
     RatingComponent,
+    InputBarComponent
   ]
 })
 export class OdobanUiLibraryModule {}

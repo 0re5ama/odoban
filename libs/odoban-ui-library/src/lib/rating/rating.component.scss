@@ -2,4 +2,34 @@
   .p-rating-icon {
     cursor: default;
   }
+
+  @media (max-width: 768px) {
+    .p-rating {
+      gap: 0.3rem;
+      .p-rating-item .p-rating-icon.p-icon {
+        width: 0.7rem;
+        height: 0.7rem;
+      }
+    }
+  }
+}
+
+.product-review {
+  .p-rating {
+    gap: 0.2rem;
+    .p-rating-item .p-rating-icon.p-icon {
+      cursor: default;
+      width: 0.8rem;
+      height: 0.8rem;
+
+      @media (max-width: 768px) {
+        width: 0.5rem;
+        height: 0.5rem;
+      }
+    }
+  }
+
+  .p-rating .p-rating-item.p-rating-item-active .p-rating-icon {
+    color: #368D42;
+  }
 }

@@ -6,18 +6,29 @@
 
 .p-tabmenu .p-tabmenu-nav .p-tabmenuitem {
   margin-right: 1rem;
+
+  @media (max-width: 768px) {
+    margin-right: 0;
+  }
 }
 
 .p-tabmenu .p-tabmenu-nav .p-tabmenuitem .p-menuitem-link {
   border-width: 0 0 4px 0;
   border-color: transparent transparent #ffffff transparent;
   margin: 0;
+  @media (max-width: 768px) {
+    font-size: 0.8rem;
+  }
 }
 
 .p-tabmenu .p-tabmenu-nav .p-tabmenuitem.p-highlight .p-menuitem-link {
   color: $primary;
   font-weight: bold;
   border-color: transparent transparent $primary transparent !important;
+
+  @media (max-width: 768px) {
+    font-size: 0.8rem;
+  }
 }
 
 

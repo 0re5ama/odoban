@@ -1,4 +1,4 @@
-@import './libs/odoban-ui-library/src/variables.scss';
+@import 'libs/odoban-ui-library/src/variables.scss';
 
 h3 {
   font-size: 2rem;
@@ -11,37 +11,50 @@ h3 {
 }
 
 .product-detail-container {
+  box-sizing: border-box;
+  width: 100%;
   background: #EFEFEF;
+  min-height: 30rem;
 
   .product-image-container {
-    width: 100%;
-    max-width: 25rem;
+    box-sizing: border-box;
+    flex: 0 0 40%;
     height: auto;
     position: relative;
     overflow: hidden;
 
     .product-background {
-      width: 100%;
-      object-fit: cover;
+      width: 90%;
+      height: 100%;
       position: absolute;
-      top: -11%;
       z-index: 2;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
     }
 
     .product-image {
-      width: 80%;
-      height: auto;
-      object-fit: contain;
+      width: auto;
+      height: 90%;
       position: absolute;
-      top: 9%;
-      left: 11%;
+      top: 5%;
+      left: 17%;
       z-index: 3;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
     }
   }
 
   .product-detail-body {
-    padding: 7rem 4rem 4rem 4rem;
-    width: 100%;
+    flex-grow: 1;
+    padding: 4rem 2rem 1rem 2rem;
 
     .product-title h2 {
       margin: 0;
@@ -67,39 +80,108 @@ h3 {
         }
       }
     }
+  }
+}
 
-    .available-scents {
-      margin: 1rem 0;
+.available-scents {
+  background: #EFEFEF;
+  padding: 0 10% 2rem 42%;
 
-      h3 {
-        margin: 0 0 2rem 0;
-        font-size: 2rem;
-        color: #676767;
-        padding: 0;
+  h3 {
+    margin: 0 0 2rem 0;
+    font-size: clamp(1.5rem, 2vw, 2rem);
+    color: #676767;
+    padding: 0;
+  }
+
+  .scent-options {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 0 5rem 0 0;
+    .scent-option {
+      width: 4rem;
+      height: 4rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      cursor: pointer;
+      transition: background-color 0.3s;
+
+      &.selected {
       }
 
-      .scent-options {
-        display: flex;
-        gap: 1rem;
-        .scent-option {
-          width: 4rem;
-          height: 4rem;
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          cursor: pointer;
-          transition: background-color 0.3s;
+      img {
+        max-width: 100%;
+        max-height: 100%;
+        border-radius: 50%;
+      }
+    }
+  }
+}
 
-          &.selected {
-          }
+@media (max-width: 768px) {
+  h3 {
+    font-size: 1.5rem;
+    color: $primary;
+    padding-left: 3rem;
+  }
+  .product-detail-container {
+      .product-background {
+        width: 100% !important;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
 
-          img {
-            max-width: 100%;
-            max-height: 100%;
-            border-radius: 50%;
+    .product-detail-body {
+      padding: 2rem 1rem 0 1rem;
+
+      .product-title h2 {
+        margin: 0;
+        font-size: 1rem;
+      }
+
+      .product-rating {
+        margin: 0.3rem 0;
+      }
+
+      .product-description {
+        p {
+          font-size: 0.7rem;
+          margin: 0;
+          color: #696969;
+        }
+
+        ul {
+          color: #696969;
+          list-style-type: disc;
+          font-size: 0.7rem;
+          margin: 0;
+
+          li {
+            margin-bottom: 0.3rem;
           }
         }
       }
     }
   }
+
+  .available-scents {
+    padding: 1rem 2rem;
+
+    h3 {
+      margin: 0.4rem 0;
+      font-size: 1rem;
+    }
+
+    .scent-options {
+      gap: 0.4rem;
+      padding: 0;
+    }
+  }
 }
+

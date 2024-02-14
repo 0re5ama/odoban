@@ -21,12 +21,40 @@
     padding-bottom: 0.5rem !important;
     padding-left: 1rem;
     padding-right: 1rem;
+
+    @media (max-width: 768px) {
+      width: 100%;
+      border-radius: 0.4rem;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
   }
 
   .secondary-inverse-button {
     color: white;
     background-color: transparent;
     background-repeat: no-repeat;
+  }
+
+  .newsletter-mobile {
+    color: white;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+    border: 3px solid #FFFFFF;
+    width: 100%;
+  }
+
+  .gradient-button {
+    background: linear-gradient(90deg, rgba(15,125,57,1) 13%, rgba(0,169,79,1) 78%);
+  }
+
+  .input-bar-button {
+    color: white;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    border-radius: 0 0.4rem 0.4rem 0;
+    border: 2px solid #EDE9E9;
   }
 }
 

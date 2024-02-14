@@ -28,6 +28,8 @@ import { WhereToBuyComponent } from './pages/where-to-buy/where-to-buy.component
 import { SecondaryBannerComponent } from './shared/components/secondary-banner/secondary-banner.component';
 import { HelpfulTipsAndTricksComponent } from './shared/components/helpful-tips-and-tricks/helpful-tips-and-tricks.component';
 import { ProductHomePageComponent } from './pages/product-home-page/product-home-page.component';
+import { ProductDetailsAccordianMenuComponent } from './shared/components/product-details-accordian-menu/product-details-accordian-menu.component';
+import { ProductReviewsComponent } from './shared/components/product-reviews/product-reviews.component';
 
 @NgModule({
   declarations: [
@@ -51,6 +53,8 @@ import { ProductHomePageComponent } from './pages/product-home-page/product-home
     ProductPageComponent,
     YoutubeSectionComponent,
     ProductHomePageComponent,
+    ProductDetailsAccordianMenuComponent,
+    ProductReviewsComponent,
   ],
   imports: [
     BrowserModule,
