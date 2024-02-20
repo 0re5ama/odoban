@@ -15,10 +15,6 @@
     background-image: radial-gradient(circle at 50% 50%, #37CE7E 0%, #0B7A35 0%);
   }
 
-  //@media (max-width: 1024px) {
-  //  height: 33rem;
-  //}
-
   #info-banner-content-container {
     flex-direction: column;
     justify-content: center;
@@ -43,8 +39,7 @@
       border-radius: 0 9rem 0 0;
 
       @media (max-width: 1024px) {
-        border-radius: 0rem 9rem 0rem 0rem;
-        //padding: 0 2rem 1rem 4rem;
+        border-radius: 0 9rem 0 0;
       }
 
       @media (max-width: 768px) {
@@ -68,11 +63,10 @@
           margin-top: 0;
           color: white !important;
         }
-
-
       }
 
       #info-banner-text-container {
+        color: #626262;
         #info-banner-text {
           font-size: clamp(0.5rem, 2.5vw, 1rem);
           margin-bottom: 1rem;
@@ -90,7 +84,6 @@
             color: white;
             font-size: 1.3rem;
           }
-
         }
       }
     }
@@ -126,4 +119,3 @@
     }
   }
 }
-

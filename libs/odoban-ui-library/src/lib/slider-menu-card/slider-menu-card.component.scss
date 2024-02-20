@@ -6,6 +6,7 @@
     .p-tabmenu-nav {
       background: transparent;
       border: none;
+      font-size: 1.25rem;
 
       .p-tabmenuitem {
         background: transparent;
@@ -28,8 +29,25 @@
   }
 
   .tab-menu__content-container {
-    p {
-      color: white;
+    color: white;
+
+    .tab-menu__content-description-container {
+      flex: 0 0 70%;
+      align-self: flex-start;
+
+      .tab-menu__content-description {
+        white-space: pre-line;
+        min-height: 160px;
+      }
+    }
+
+    .slide-menu-categories-container-row {
+      border-top: 3px solid white;
+
+      .slide-menu-categories-container {
+        flex: 0 0 70%;
+        align-self: flex-start;
+      }
     }
   }
 
@@ -38,11 +56,15 @@
   }
 
   .circular-div {
-    width: 150px;
-    height: 150px;
+    width: 100px;
+    height: 100px;
     border-radius: 50%;
     overflow: hidden;
     border: 2px solid #ccc;
+  }
+
+  .circular-div + .circular-div {
+    margin: 5px;
   }
 
   .circular-div img {
