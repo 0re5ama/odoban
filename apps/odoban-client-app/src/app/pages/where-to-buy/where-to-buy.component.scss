@@ -1,12 +1,33 @@
+.where-to-buy {
+  background-color: white;
+}
 #imageGrid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 10px;
+  margin: 2rem;
 }
-
+img {
+  height: 200px;
+  width: 200px;
+}
 .gridItem {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  background-color: #f0f0f0;
 }
 
+/* styles.css (or your component-specific CSS file) */
+.green-background {
+  margin: 5rem 0;
+  background-color: green; /* Green background color */
+  height: 27rem; /* Height of the element */
+  border-top-right-radius: 450px; /* Adjust the radius as needed for top-right rounded corners */
+  position: relative; /* Add position: relative to ensure rounded corners are visible */
+}
+.text-content {
+  color: white;
+  padding: 6rem 2rem;
+  font-size: 48px;
+}
