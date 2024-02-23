@@ -1,4 +1,24 @@
 <odoban-web-experience-header></odoban-web-experience-header>
+ <div>
+    <img class="secondary-header-image" src='assets/secondary-header-image.png' alt='OdoBandits Logo'>
+ </div>
+
+
+<h3 class="application-header">Applications</h3>
+<div class="application-container">
+    <div class="application-section-1">
+        <div class="application-buttons">
+            <a *ngFor="let application of applications" href="{{application.link}}" class="image-link">
+                <img src="{{application.imageUrl}}" alt="Clickable Image">
+                <p class="image-link-text">{{application.title}}</p>
+              </a>
+        </div>
+      
+    </div>
+    <div class="application-section-2">
+        <img src="assets/application-girl.png" alt="Clickable Image" class="application-section-2-image">
+    </div>
+</div>
 
 <div class="main">
     <div class="left-content">
@@ -12,10 +32,10 @@
     </div>
 <div class="container">
     <div class="left-content">
-        <img class="rounded-image" src='assets/our-story-header.png' alt='our-story-header'>
+        <img class="rounded-image" src='assets/product--home-image.png' alt='our-story-header'>
     </div>
     <div class="right-content">
-        <h2>What is the use</h2>
+        <h2>What is the use?</h2>
         <p>TThe aaroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus.
             It is a well-known fragrance that is often associated with promoting wellness and clarity.',
             'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in
@@ -26,7 +46,7 @@
 <div>
     <h3>Scents</h3>
     <div>
-        <owe-slider-menu-card></owe-slider-menu-card>
+      <owe-slider-menu-card></owe-slider-menu-card>
     </div>
 </div>
 </div>

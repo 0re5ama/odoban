@@ -1,12 +1,14 @@
+import { SafeHtml } from '@angular/platform-browser';
+
 export interface SliderMenuCardComponentModel {
   menuItems: SliderMenuItem[];
-  productListTitle: string;
+  productListTitle?: string;
 }
 
 export interface SliderMenuItem {
   id: string;
   label: string;
-  description: string[];
+  description: SafeHtml;
   categories: Category[];
   /**
    * This image needs to be transparent.
