@@ -1,0 +1,11 @@
+@import '../../variables';
+
+.p-inputgroup input:first-child {
+  border-top-left-radius: 0.4rem;
+  border-bottom-left-radius: 0.4rem;
+}
+
+.p-inputgroup .p-inputtext {
+  font-size: 0.8rem;
+  color: #D4D4D4;
+}

@@ -1,0 +1,128 @@
+@import 'libs/odoban-ui-library/src/variables';
+
+.reviews-container {
+  width: 100%;
+  background-color: #FFFFFF;
+  padding: 3rem 0;
+
+  .review-header {
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 3rem 2rem 3rem;
+
+    .review-title-summary {
+      .review-summary {
+        p {
+          margin: 0;
+          color: $primary;
+        }
+        .icon {
+          color: $primary;
+          font-size: 1.5rem;
+          padding: 0 0.25rem 0 1rem;
+        }
+      }
+    }
+  }
+
+  .review-list-container {
+    background: #F6F6F6;
+    padding: 0 3rem;
+
+    .review-list {
+      align-items: center;
+      padding: 2rem 0.5rem;
+
+      .review {
+        margin-bottom: 10px;
+
+        .reviewer {
+          font-size: 1rem;
+          color: #9D9898;
+        }
+
+        b,p {
+          color: #696969;
+        }
+      }
+
+      .view-more-btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 2rem;
+      }
+    }
+  }
+
+  h2 {
+    color: $primary;
+    margin-bottom: 1rem;
+  }
+
+  .no-reviews {
+    text-align: center;
+    padding: 50px;
+    color: #999;
+  }
+}
+
+@media (max-width: 768px) {
+  .reviews-container {
+
+    .review-header {
+      margin: 0 1.5rem 2rem 1.5rem;
+
+      .review-title-summary {
+        .review-summary {
+          align-items: center;
+          p {
+            font-size: 0.7rem;
+          }
+          .icon {
+            color: $primary;
+            font-size: 1rem;
+            padding: 0 0.25rem;
+          }
+        }
+      }
+    }
+
+    .review-list-container {
+      padding: 0 1.5rem;
+
+      .review-list {
+        align-items: center;
+        padding: 1.5rem 0;
+
+        .review {
+          margin-bottom: 10px;
+
+          .reviewer {
+            margin: 0.8rem 0 0.6rem 0;
+            font-size: 0.8rem;
+            color: #9D9898;
+          }
+
+          b,p {
+            font-size: 0.8rem;
+          }
+        }
+
+        .view-more-btn {
+          margin-top: 1rem;
+        }
+      }
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      margin: 0 0 0.5rem 0;
+    }
+
+    .no-reviews {
+      text-align: center;
+      padding: 50px;
+      color: #999;
+    }
+  }
+}

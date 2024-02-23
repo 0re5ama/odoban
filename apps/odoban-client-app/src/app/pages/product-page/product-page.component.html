@@ -1,37 +1,41 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <div class='product-page-container'>
   <div class='product-detail-container flex'>
-    <div class='product-image-container'>
-      <img [src]="selectedScent?.image" alt="{{ product?.title }}" class='product-image'/>
-      <img [src]='selectedScent?.background' alt='scent-background' class='product-background'>
+    <div class='product-image-container flex'>
+      <div class='flex product-background'>
+        <img [src]='selectedScent?.background' alt='scent-background'>
+      </div>
+      <div class='flex product-image'>
+        <img [src]="selectedScent?.image" alt="{{ product?.title }}">
+      </div>
     </div>
-
     <div class='product-detail-body flex flex-column'>
-      <div class='product-title'>
+      <div class='product-title flex flex-column'>
         <h2>OdoBan®</h2>
         <h2>{{ product?.title }}</h2>
       </div>
       <div class='product-rating'>
         <owe-rating [value]='product?.rating ?? 0'
-                    [readonly]='true' [styleClass]='"product-detail"'></owe-rating>
+                    [readonly]='true' [styleClass]='"product-detail"'>
+        </owe-rating>
       </div>
-      <div class="product-description flex flex-column flex-wrap">
+      <div class="product-description flex flex-column">
         <p *ngFor="let text of product?.descriptionText">{{ text }}</p>
         <ul *ngIf="product?.descriptionBullets">
           <li *ngFor="let bullet of product?.descriptionBullets">{{ bullet }}</li>
         </ul>
       </div>
-      <div class="available-scents">
-        <h3>Available Selections</h3>
-        <div class="scent-options">
-          <div *ngFor="let scent of product?.scents"
-               class="scent-option"
-               [ngClass]="{'selected': scent.label === selectedScent?.label}"
-               [ngStyle]="{'background-color': scent.label === selectedScent?.label ? scent.color : '#D9D9D9'}"
-               (click)="selectScent(scent)">
-            <img [src]="scent.image" [alt]="scent.label">
-          </div>
-        </div>
+    </div>
+  </div>
+  <div *ngIf='!(product) || product.scents.length > 1' class="available-scents flex flex-column">
+    <h3>Available Scents</h3>
+    <div class="scent-options">
+      <div *ngFor="let scent of product?.scents"
+           class="scent-option"
+           [ngClass]="{'selected': scent.label === selectedScent?.label}"
+           [ngStyle]="{'background-color': scent.label === selectedScent?.label ? scent.color : '#D9D9D9'}"
+           (click)="selectScent(scent)">
+        <img [src]="scent.image" [alt]="scent.label">
       </div>
     </div>
   </div>
@@ -43,4 +47,6 @@
     <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
   </div>
 </div>
+<odoban-web-experience-product-reviews [productId]='product?.id'></odoban-web-experience-product-reviews>
+<!--<odoban-web-experience-helpful-tips-and-tricks [cardData]='{imageUrl: "assets/odo-bandits-feature.png"}'></odoban-web-experience-helpful-tips-and-tricks>-->
 <odoban-web-experience-footer></odoban-web-experience-footer>

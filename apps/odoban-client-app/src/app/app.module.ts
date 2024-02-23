@@ -31,6 +31,8 @@ import { AppState } from './store/app.state';
 import { environment } from '../environments/environment';
 import { FragranceState } from './store/fragrance/fragrance.state';
 import { HttpClientModule } from '@angular/common/http';
+import { ProductDetailsAccordianMenuComponent } from './shared/components/product-details-accordian-menu/product-details-accordian-menu.component';
+import { ProductReviewsComponent } from './shared/components/product-reviews/product-reviews.component';
 
 @NgModule({
   declarations: [
@@ -54,6 +56,8 @@ import { HttpClientModule } from '@angular/common/http';
     ProductPageComponent,
     YoutubeSectionComponent,
     ProductHomePageComponent,
+    ProductDetailsAccordianMenuComponent,
+    ProductReviewsComponent,
   ],
   imports: [
     BrowserModule,

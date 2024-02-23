@@ -12,8 +12,18 @@ color: #000000;
 
 .p-accordion-header-text {
   color: #000000 !important;
+
+  @media (max-width: 768px) {
+    font-size: 0.9rem;
+  }
 }
 
 .accordion-tab {
   margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  p {
+    font-size: 0.8rem;
+  }
 }
