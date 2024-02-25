@@ -15,12 +15,33 @@
   }
 
   #ttc-text-container {
-
     #ttc-text {
       font-size: 0.8rem;
       padding-bottom: 1rem;
     }
   }
+}
 
+// Override on previous css
 
+#ttc-container {
+  padding: 4rem 10rem 5rem 4rem;
+  background-size: cover;
+  background-position: top;
+
+  #ttc-title {
+    padding-bottom: 60px;
+    font-size: 3rem !important;
+    font-weight: 600 !important;
+    line-height: 3rem;
+  }
+
+  #ttc-text-container {
+    #ttc-text {
+      padding-bottom: 1.25rem;
+      font-size: 1.5rem;
+      line-height: 1.75rem;
+      font-weight: 600;
+    }
+  }
 }

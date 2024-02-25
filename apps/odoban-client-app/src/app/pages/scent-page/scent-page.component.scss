@@ -1,0 +1,65 @@
+.scent-page {
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: '';
+    position: absolute;
+    right: -50%;
+    top: 45%;
+    transform: translateY(-50%);
+    width: 1400px;
+    height: 800px;
+    background-color: rgba(7, 149, 73, 0.3);
+    border-top-left-radius: 300px;
+    z-index: -9;
+    transform: rotate(-45deg);
+  }
+  &::after {
+    content: '';
+    position: absolute;
+    right: -50%;
+    top: 45%;
+    transform: translateY(-50%);
+    width: 1400px;
+    height: 800px;
+    background-color: rgba(7, 149, 73, 0.3);
+    border-top-left-radius: 300px;
+    z-index: -9;
+    transform: rotate(-40deg);
+  }
+  .flex {
+    img {
+      width: 100% !important;
+    }
+  }
+}
+.scent-container {
+  display: flex;
+  margin-bottom: 300px;
+  .product-list {
+    width: 100%;
+    padding: 60px 0 60px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+  }
+}
+.scent-cta {
+  margin-bottom: 150px !important;
+}
+.cta-banner {
+  max-width: 100%;
+  width: 100%;
+  margin-top: 100px;
+  border-top-right-radius: 358px;
+  border-bottom-left-radius: 358px;
+}
+.section-title {
+  font-size: 2rem;
+  padding-left: 3rem;
+
+  @media (max-width: 768px) {
+    padding-left: 0 !important;
+    text-align: center;
+  }
+}

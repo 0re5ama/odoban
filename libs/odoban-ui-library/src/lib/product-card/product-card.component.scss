@@ -2,7 +2,7 @@
 
 .owe-product-card {
   .p-card {
-    background: #EAEAEA;
+    background: #eaeaea;
     border-radius: 35px;
     box-shadow: none;
 
@@ -25,6 +25,27 @@
 
       .p-card-content {
         padding: 0;
+      }
+    }
+  }
+  &--has-button {
+    .p-card {
+      background: #ececec;
+      border-radius: 0;
+      line-height: 1.188rem;
+
+      .p-card-title {
+        font-size: 1rem;
+      }
+      .p-card-footer {
+        .p-button {
+          background-color: $primary;
+          font-size: 0.875rem;
+          font-weight: 500;
+          border-radius: 5px;
+          padding: 0.5rem 1.5rem;
+          line-height: 1.125;
+        }
       }
     }
   }

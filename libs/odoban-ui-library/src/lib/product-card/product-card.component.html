@@ -1,13 +1,9 @@
-<p-card [header]="productCard.title"
-        class="owe-product-card"
-        [style]="{ width: '100%' }">
+<p-card [header]="productCard.title" class="owe-product-card"
+  [ngClass]="{'owe-product-card--has-button': productCard.actionButtonLabel}" [style]="{ width: '100%' }">
   <ng-template pTemplate="header">
     <div class="product-card__image-container">
-      <img
-        *ngIf="productCard.imageUrl"
-        alt="Product Card Image"
-        [src]="productCard.imageUrl"
-        class="product-card__image"/>
+      <img *ngIf="productCard.imageUrl" alt="Product Card Image" [src]="productCard.imageUrl"
+        class="product-card__image" />
     </div>
   </ng-template>
   <ng-template *ngIf="productCard.description" #contentTemplate>

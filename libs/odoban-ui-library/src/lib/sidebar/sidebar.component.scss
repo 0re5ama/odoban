@@ -1,0 +1,40 @@
+.sidebar {
+  width: 436px;
+  margin-bottom: 80px;
+  padding: 60px;
+  background: linear-gradient(
+    to bottom,
+    rgba(243, 243, 243, 1) 0%,
+    rgba(249, 249, 249, 0) 100%
+  );
+
+  &_title {
+    margin: 0 0 24px;
+    padding-bottom: 14px;
+    color: #000;
+    font-size: 1.5rem;
+    font-weight: 500;
+    border-bottom: 3px solid #838383;
+    text-align: right;
+  }
+  &_links {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    row-gap: 1.5rem;
+    a {
+      flex: 1 0 100%;
+      color: #000;
+      font-size: 1.5rem;
+      font-weight: 400;
+      text-decoration: none;
+      cursor: pointer;
+      transition: 400ms ease;
+      &.active,
+      &:hover {
+        color: #368d42;
+        font-weight: 600;
+      }
+    }
+  }
+}

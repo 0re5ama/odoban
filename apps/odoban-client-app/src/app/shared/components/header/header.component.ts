@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Router, NavigationEnd } from '@angular/router';
+import { MenuItem } from 'primeng/api';
 
 @Component({
   selector: 'odoban-web-experience-header',
@@ -7,12 +8,12 @@ import { Router, NavigationEnd } from '@angular/router';
   styleUrls: ['./header.component.scss'],
 })
 export class HeaderComponent implements OnInit {
-  menu: string[] = [
-    'Products',
-    'Applications',
-    'Scents',
-    'Learn',
-    'Where to Buy?',
+  menu: MenuItem[] = [
+    { label: 'Products', url: '/home' },
+    { label: 'Applications', url: '/home' },
+    { label: 'Scents', url: '/scents' },
+    { label: 'Learn', url: '/home' },
+    { label: 'Where to Buy?', url: '/where-to-buy' },
   ];
 
   isHomePage = true;
@@ -33,6 +34,8 @@ export class HeaderComponent implements OnInit {
 
   private updateHeaderBackground(url: string) {
     this.isHomePage = url === '/' || url === '/home';
-    this.menuTheme = this.isHomePage ? 'primary-button' : 'secondary-inverse-button';
+    this.menuTheme = this.isHomePage
+      ? 'primary-button'
+      : 'secondary-inverse-button';
   }
 }

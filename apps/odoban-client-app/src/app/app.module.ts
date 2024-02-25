@@ -33,6 +33,7 @@ import { FragranceState } from './store/fragrance/fragrance.state';
 import { HttpClientModule } from '@angular/common/http';
 import { ProductDetailsAccordianMenuComponent } from './shared/components/product-details-accordian-menu/product-details-accordian-menu.component';
 import { ProductReviewsComponent } from './shared/components/product-reviews/product-reviews.component';
+import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 
 @NgModule({
   declarations: [
@@ -54,6 +55,7 @@ import { ProductReviewsComponent } from './shared/components/product-reviews/pro
     OdoShowPageComponent,
     ProductDetailsTabMenuComponent,
     ProductPageComponent,
+    ScentPageComponent,
     YoutubeSectionComponent,
     ProductHomePageComponent,
     ProductDetailsAccordianMenuComponent,
