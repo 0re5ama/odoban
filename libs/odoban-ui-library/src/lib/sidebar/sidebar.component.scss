@@ -1,12 +1,18 @@
 .sidebar {
-  width: 436px;
+  width: 300px;
   margin-bottom: 80px;
-  padding: 60px;
+  padding: 50px 30px;
   background: linear-gradient(
     to bottom,
     rgba(243, 243, 243, 1) 0%,
     rgba(249, 249, 249, 0) 100%
   );
+
+  @media (max-width: 767px) {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+  }
 
   &_title {
     margin: 0 0 24px;
@@ -22,14 +28,24 @@
     flex-direction: column;
     align-items: end;
     row-gap: 1.5rem;
+    @media (max-width: 767px) {
+      flex-direction: row;
+      align-items: start;
+      column-gap: 20px;
+      overflow-x: scroll;
+    }
     a {
       flex: 1 0 100%;
       color: #000;
-      font-size: 1.5rem;
+      font-size: 1.25rem;
       font-weight: 400;
       text-decoration: none;
+      text-transform: capitalize;
       cursor: pointer;
       transition: 400ms ease;
+      @media (max-width: 767px) {
+        flex: 1 0 auto;
+      }
       &.active,
       &:hover {
         color: #368d42;

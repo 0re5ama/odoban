@@ -12,6 +12,7 @@
   #ttc-title {
     font-size: 1.5rem !important;
     padding-bottom: 2rem;
+    text-transform: capitalize;
   }
 
   #ttc-text-container {
@@ -28,12 +29,22 @@
   padding: 4rem 10rem 5rem 4rem;
   background-size: cover;
   background-position: top;
+  @media (max-width: 767px) {
+    padding: 4rem;
+  }
+  @media (max-width: 560px) {
+    padding: 24px;
+  }
 
   #ttc-title {
     padding-bottom: 60px;
     font-size: 3rem !important;
     font-weight: 600 !important;
     line-height: 3rem;
+    @media (max-width: 560px) {
+      padding-bottom: 10px;
+      font-size: 1.5rem !important;
+    }
   }
 
   #ttc-text-container {
@@ -42,6 +53,12 @@
       font-size: 1.5rem;
       line-height: 1.75rem;
       font-weight: 600;
+      @media (max-width: 560px) {
+        padding-bottom: 1rem;
+        font-size: 1rem;
+        line-height: 1.75rem;
+        font-weight: 400;
+      }
     }
   }
 }
