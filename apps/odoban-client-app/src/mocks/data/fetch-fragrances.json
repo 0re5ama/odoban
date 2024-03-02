@@ -1,0 +1,287 @@
+{
+  "data": [
+    {
+      "id": 126,
+      "attributes": {
+        "name": "Cherryz",
+        "fragranceId": "4909736",
+        "color": "#FFFFFF",
+        "description": "The aroma of eucalyptus is described as fresh, clean, and refreshing, with hints of mint and citrus. It is a well-known fragrance often associated with promoting wellness and clarity.\n\nWhen used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus. Okay!",
+        "createdAt": "2024-02-19T23:57:33.818Z",
+        "updatedAt": "2024-02-20T04:45:55.362Z"
+      }
+    },
+    {
+      "id": 127,
+      "attributes": {
+        "name": "Citrus",
+        "fragranceId": "4909733",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.839Z",
+        "updatedAt": "2024-02-19T23:57:33.839Z"
+      }
+    },
+    {
+      "id": 128,
+      "attributes": {
+        "name": "Clean Fresh",
+        "fragranceId": "4910948",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.849Z",
+        "updatedAt": "2024-02-19T23:57:33.849Z"
+      }
+    },
+    {
+      "id": 129,
+      "attributes": {
+        "name": "Cotton Breeze",
+        "fragranceId": "4909737",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.859Z",
+        "updatedAt": "2024-02-19T23:57:33.859Z"
+      }
+    },
+    {
+      "id": 130,
+      "attributes": {
+        "name": "Cucumber Melon",
+        "fragranceId": "4915173",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.867Z",
+        "updatedAt": "2024-02-19T23:57:33.867Z"
+      }
+    },
+    {
+      "id": 131,
+      "attributes": {
+        "name": "Eucalyptus",
+        "fragranceId": "4909734",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.874Z",
+        "updatedAt": "2024-02-19T23:57:33.874Z"
+      }
+    },
+    {
+      "id": 132,
+      "attributes": {
+        "name": "Fresh Air",
+        "fragranceId": "4910949",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.880Z",
+        "updatedAt": "2024-02-19T23:57:33.880Z"
+      }
+    },
+    {
+      "id": 133,
+      "attributes": {
+        "name": "Fresh Linen",
+        "fragranceId": "4909743",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.887Z",
+        "updatedAt": "2024-02-19T23:57:33.887Z"
+      }
+    },
+    {
+      "id": 134,
+      "attributes": {
+        "name": "Fresh Scent",
+        "fragranceId": "4933039",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.895Z",
+        "updatedAt": "2024-02-19T23:57:33.895Z"
+      }
+    },
+    {
+      "id": 135,
+      "attributes": {
+        "name": "Island Citrus",
+        "fragranceId": "5049651",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.901Z",
+        "updatedAt": "2024-02-19T23:57:33.901Z"
+      }
+    },
+    {
+      "id": 136,
+      "attributes": {
+        "name": "Lavender",
+        "fragranceId": "4909735",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.907Z",
+        "updatedAt": "2024-02-19T23:57:33.907Z"
+      }
+    },
+    {
+      "id": 137,
+      "attributes": {
+        "name": "Lemon",
+        "fragranceId": "4909742",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.913Z",
+        "updatedAt": "2024-02-19T23:57:33.913Z"
+      }
+    },
+    {
+      "id": 138,
+      "attributes": {
+        "name": "Lemongrass",
+        "fragranceId": "6770139",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.920Z",
+        "updatedAt": "2024-02-19T23:57:33.920Z"
+      }
+    },
+    {
+      "id": 139,
+      "attributes": {
+        "name": "Mild",
+        "fragranceId": "5920014",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.926Z",
+        "updatedAt": "2024-02-19T23:57:33.926Z"
+      }
+    },
+    {
+      "id": 140,
+      "attributes": {
+        "name": "Night Ice",
+        "fragranceId": "5903073",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.932Z",
+        "updatedAt": "2024-02-19T23:57:33.932Z"
+      }
+    },
+    {
+      "id": 141,
+      "attributes": {
+        "name": "No Added Fragrance",
+        "fragranceId": "9251009",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.938Z",
+        "updatedAt": "2024-02-19T23:57:33.938Z"
+      }
+    },
+    {
+      "id": 142,
+      "attributes": {
+        "name": "Ocean Breeze",
+        "fragranceId": "8137373",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.944Z",
+        "updatedAt": "2024-02-19T23:57:33.944Z"
+      }
+    },
+    {
+      "id": 143,
+      "attributes": {
+        "name": "Orange",
+        "fragranceId": "4909741",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.951Z",
+        "updatedAt": "2024-02-19T23:57:33.951Z"
+      }
+    },
+    {
+      "id": 144,
+      "attributes": {
+        "name": "Scent Free",
+        "fragranceId": "4909732",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.957Z",
+        "updatedAt": "2024-02-19T23:57:33.957Z"
+      }
+    },
+    {
+      "id": 145,
+      "attributes": {
+        "name": "Splash O' Citrus",
+        "fragranceId": "5089814",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.963Z",
+        "updatedAt": "2024-02-19T23:57:33.963Z"
+      }
+    },
+    {
+      "id": 146,
+      "attributes": {
+        "name": "Spring Fresh",
+        "fragranceId": "4909740",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.970Z",
+        "updatedAt": "2024-02-19T23:57:33.970Z"
+      }
+    },
+    {
+      "id": 147,
+      "attributes": {
+        "name": "Tropical",
+        "fragranceId": "5049652",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.976Z",
+        "updatedAt": "2024-02-19T23:57:33.976Z"
+      }
+    },
+    {
+      "id": 148,
+      "attributes": {
+        "name": "Tropical Breeze",
+        "fragranceId": "4909739",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.982Z",
+        "updatedAt": "2024-02-19T23:57:33.982Z"
+      }
+    },
+    {
+      "id": 149,
+      "attributes": {
+        "name": "Vanilla",
+        "fragranceId": "4909738",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.989Z",
+        "updatedAt": "2024-02-19T23:57:33.989Z"
+      }
+    },
+    {
+      "id": 150,
+      "attributes": {
+        "name": "Wet Dirt",
+        "fragranceId": "5057507",
+        "color": "#FFFFFF",
+        "description": null,
+        "createdAt": "2024-02-19T23:57:33.997Z",
+        "updatedAt": "2024-02-19T23:57:33.997Z"
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 25,
+      "pageCount": 1,
+      "total": 25
+    }
+  }
+}
