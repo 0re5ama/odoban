@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Router, NavigationEnd } from '@angular/router';
-import { MenuItem } from 'primeng/api';
+import { MegaMenuItem } from '@odoban-web-experience/odoban-ui-library';
 
 @Component({
   selector: 'odoban-web-experience-header',
@@ -8,12 +8,92 @@ import { MenuItem } from 'primeng/api';
   styleUrls: ['./header.component.scss'],
 })
 export class HeaderComponent implements OnInit {
-  menu: MenuItem[] = [
-    { label: 'Products', url: '/home' },
-    { label: 'Applications', url: '/home' },
-    { label: 'Scents', url: '/scents' },
-    { label: 'Learn', url: '/home' },
-    { label: 'Where to Buy?', url: '/where-to-buy' },
+  sidebarVisible = false;
+  megaMenu: MegaMenuItem[] = [
+    {
+      label: 'Products',
+      items: [
+        {
+          label: 'Pet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Bathroom',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Carpet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+      ],
+    },
+    {
+      label: 'Applications',
+      items: [
+        {
+          label: 'Pet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Bathroom',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Carpet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Hard Floor',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+      ],
+    },
+    {
+      label: 'Scents',
+      items: [
+        {
+          label: 'Pet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Bathroom',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Carpet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Hard Floor',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+      ],
+    },
+    {
+      label: 'Learn',
+      items: [
+        {
+          label: 'Pet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Bathroom',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Carpet',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+        {
+          label: 'Hard Floor',
+          img: 'http://localhost:4200/assets/products/all-products.png',
+        },
+      ],
+    },
+    {
+      label: 'Where to Buy?',
+      items: [],
+    },
   ];
 
   isHomePage = true;

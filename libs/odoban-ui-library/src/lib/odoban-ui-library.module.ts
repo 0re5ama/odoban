@@ -21,6 +21,9 @@ import { ImageCardComponent } from './image-card/image-card.component';
 import { AccordionComponent } from './accordion/accordion.component';
 import { AccordionModule } from 'primeng/accordion';
 import { TabMenuComponent } from './tab-menu/tab-menu.component';
+import { MegaMenuModule } from 'primeng/megamenu';
+import { SidebarModule } from 'primeng/sidebar';
+import { MegaMenuComponent } from './mega-menu/mega-menu.component';
 import { RatingComponent } from './rating/rating.component';
 import { RatingModule } from 'primeng/rating';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
@@ -45,6 +48,8 @@ import { SidebarComponent } from './sidebar/sidebar.component';
     AccordionModule,
     RatingModule,
     DropdownModule,
+    MegaMenuModule,
+    SidebarModule,
   ],
   declarations: [
     SearchBarComponent,
@@ -59,6 +64,7 @@ import { SidebarComponent } from './sidebar/sidebar.component';
     ImageCardComponent,
     AccordionComponent,
     TabMenuComponent,
+    MegaMenuComponent,
     RatingComponent,
     IconsComponent,
     InputBarComponent,
@@ -76,10 +82,13 @@ import { SidebarComponent } from './sidebar/sidebar.component';
     PhotoBannerComponent,
     AccordionComponent,
     TabMenuComponent,
+    MegaMenuComponent,
     RatingComponent,
     InputBarComponent,
     SidebarComponent,
     ImageCardComponent,
-  ]
+    SidebarModule,
+    MegaMenuModule,
+  ],
 })
 export class OdobanUiLibraryModule {}
