@@ -1,12 +1,16 @@
-<div class="flex flex-wrap justify-content-center main-navigation">
-    <div class="flex" [ngClass]="{'has-sub-menu': item.items && (item.items.length || 0) > 0}"
+<div class="flex flex-wrap flex-column md:flex-row justify-content-center main-navigation">
+    <div class="flex flex-wrap" [ngClass]="{'has-sub-menu': item.items && (item.items.length || 0) > 0}"
         *ngFor='let item of items'>
         <a class="main-navigation__link" [href]="item.url || '#'">{{item.label}}</a>
-        <div class="sub-menu" *ngIf="item.items && (item.items.length || 0) > 0">
-            <a href="#" class="pt-3 sub-menu__link" *ngFor='let subItem of item.items'>
-                <img [src]='subItem.img' alt='{{subItem.label}}'>
-                <h4 class="mt-0 mb-3">{{subItem.label}}</h4>
-            </a>
+        <div class="sub-menu w-12" *ngIf="item.items && (item.items.length || 0) > 0">
+            <div class="sub-menu-wrap">
+                <div class="owe-container flex">
+                    <a href="#" class="pt-3 sub-menu__link" *ngFor='let subItem of item.items'>
+                        <img [src]='subItem.img' alt='{{subItem.label}}'>
+                        <h4 class="mt-0 mb-3">{{subItem.label}}</h4>
+                    </a>
+                </div>
+            </div>
         </div>
     </div>
 </div>
