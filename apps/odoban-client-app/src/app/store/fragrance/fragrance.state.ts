@@ -1,6 +1,6 @@
 import { Action, Selector, State, StateContext, StateToken } from '@ngxs/store';
 import { Injectable } from '@angular/core';
-import * as FragranceActions from '../fragrance.actions';
+import * as FragranceActions from './fragrance.actions';
 import { Fragrance } from '../../model/fragrance.model';
 import { FragranceService } from '../../services/fragrance.service';
 import { tap } from 'rxjs';

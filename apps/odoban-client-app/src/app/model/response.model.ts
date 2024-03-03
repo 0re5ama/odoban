@@ -1,6 +1,6 @@
 export interface ResponseModel<T> {
   data: T;
-  metadata: ResponseMetadata;
+  meta: ResponseMetadata;
 }
 
 export interface ResponseMetadata {

@@ -8,7 +8,7 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { InfoBannerModel } from '../../shared/components/info-banner/info-banner.model';
 import { Select, Store } from '@ngxs/store';
-import * as FragranceActions from '../../store/fragrance.actions';
+import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { Observable } from 'rxjs';
 import { Fragrance } from '../../model/fragrance.model';

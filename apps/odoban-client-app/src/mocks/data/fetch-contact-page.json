@@ -1,0 +1,20 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "title": "Let's talk with Us",
+      "formTitle": "Get In Touch",
+      "description": "<p>Give us a call Monday<br>Friday 9:00AM to 4:00PM EST<br><a href=\"tel:8008413904\">(800) 841-3904</a> or <a href=\"tel:4789225340\">(478) 922-5340</a></p>",
+      "nameLabel": "Full Name",
+      "emailAddressLabel": "Email Address",
+      "phoneNumberLabel": "Phone Number",
+      "messagesLabel": "Message",
+      "buttonLabel": "Send Message",
+      "socialLinksLabel": "Follow Us On",
+      "createdAt": "2024-03-03T20:19:12.106Z",
+      "updatedAt": "2024-03-03T21:14:57.063Z",
+      "publishedAt": "2024-03-03T20:19:38.768Z"
+    }
+  },
+  "meta": {}
+}
