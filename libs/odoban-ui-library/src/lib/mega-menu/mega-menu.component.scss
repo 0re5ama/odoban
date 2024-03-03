@@ -102,3 +102,16 @@
   width: 1.5rem;
   height: 1.5rem;
 }
+
+.header--theme-brand {
+  .main-navigation__link {
+    color: var(--white);
+  }
+  .main-navigation__link {
+    @media (min-width: 768px) {
+      &:before {
+        background-image: url('../../../../../apps/odoban-client-app/src/assets/dropdown-light.svg');
+      }
+    }
+  }
+}
