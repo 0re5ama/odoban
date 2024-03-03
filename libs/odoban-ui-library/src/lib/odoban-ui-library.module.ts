@@ -75,7 +75,7 @@ import { InputBarComponent } from './input-bar/input-bar.component';
     AccordionComponent,
     TabMenuComponent,
     RatingComponent,
-    InputBarComponent
+    InputBarComponent,
   ]
 })
 export class OdobanUiLibraryModule {}
