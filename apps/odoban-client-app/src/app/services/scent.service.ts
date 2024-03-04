@@ -91,8 +91,7 @@ export class ScentService {
     {
       id: 'product-1',
       title: '360° Continuous Spray',
-      image:
-        'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+      image: 'assets/scent-11.png',
       rating: 4,
       descriptionText: [
         'OdoBan® Ready-to-Use Continuous Spray is our original multi-purpose formula. OdoBan® disinfects, sanitizes, freshens, and eliminates odors. Beloved by fans everywhere, this convenient and versatile spray is ready to tackle your biggest messes and odors! Leaves no residue. Features 360° Pure Air Continuous Spray technology to spray at any angle- even upside down! Made in USA.',
@@ -121,8 +120,7 @@ export class ScentService {
       id: 'product-2',
       title: 'OdoMagnet',
       rating: 4,
-      image:
-        'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+      image: 'assets/scent-22.png',
       descriptionText: [
         'OdoBan Gel Crystals freshen and eliminate odors in odor prone areas, such as bathrooms, closets, lockers, litter boxes and more. Continuously traps unwanted airborne odors in the odor absorbing gel. Simply twist off lid, remove the protective seal, reapply lid and place upright in the desired area to start eliminating odors. Absorbs odors in rooms up to 400 sq. ft. for approximately 60-days. For best results, place near airflows such as air conditioning vents. Use as directed on label.',
       ],
@@ -133,15 +131,20 @@ export class ScentService {
         'Freshens your space with a light, long-lasting fragrance',
         'Lasts up to 60-days',
       ],
-      scents: ['lavender', 'tropical', 'fresh-air', 'night-ice'].map(
+      scents: [
+        'eucalyptus',
+        'lavender',
+        'tropical',
+        'fresh-air',
+        'night-ice',
+      ].map(
         (label) => this.scents.find((sc) => sc.label == label) as ScentModel
       ),
     },
     {
       id: 'product-3',
       title: 'Ready-to-Use Spray',
-      image:
-        'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+      image: 'assets/scent-33.png',
       rating: 4,
       descriptionText: ['Very good.'],
       descriptionBullets: [
@@ -153,6 +156,51 @@ export class ScentService {
       ],
       scents: ['eucalyptus'].map(
         (label) => this.scents.find((sc) => sc.label === label) as ScentModel
+      ),
+    },
+    {
+      id: 'product-4',
+      title: 'Spray 40oz Spray',
+      image: 'assets/scent-33.png',
+      rating: 4,
+      descriptionText: ['Very good.'],
+      descriptionBullets: [
+        // 'Eliminates even the toughest odors in the air from smoke, pets, bathroom and odor causing bacteria',
+        // 'Great for smoke, mildew, or musty odors',
+        // 'Easy to use, simply twist off lid, remove the protective seal, reapply lid and place upright in the desired area',
+        // 'Freshens your space with a light, long-lasting fragrance',
+        // 'Lasts up to 60-days',
+      ],
+      scents: ['eucalyptus'].map(
+        (label) => this.scents.find((sc) => sc.label === label) as ScentModel
+      ),
+    },
+    {
+      id: 'product-5',
+      title: '360° Continuous Spray',
+      image: 'assets/scent-11.png',
+      rating: 4,
+      descriptionText: [
+        'OdoBan® Ready-to-Use Continuous Spray is our original multi-purpose formula. OdoBan® disinfects, sanitizes, freshens, and eliminates odors. Beloved by fans everywhere, this convenient and versatile spray is ready to tackle your biggest messes and odors! Leaves no residue. Features 360° Pure Air Continuous Spray technology to spray at any angle- even upside down! Made in USA.',
+        'Use OdoBan® as:',
+      ],
+      descriptionBullets: [
+        'Disinfectant§ and sanitizer§',
+        'Kills§ the Human Coronavirus (Search for Odo-Ban on EPA’s List N for use against SARS-CoV-2 (COVID-19))',
+        'Kills 99.99% of germs† and viruses* in 60 seconds',
+        'Air freshener',
+        'Fabric refresher',
+      ],
+      scents: [
+        'eucalyptus',
+        'fresh-linen',
+        'lavender',
+        'citrus',
+        'cotton-breeze',
+        'lemon',
+        'night-ice',
+      ].map(
+        (label) => this.scents.find((sc) => sc.label == label) as ScentModel
       ),
     },
   ];

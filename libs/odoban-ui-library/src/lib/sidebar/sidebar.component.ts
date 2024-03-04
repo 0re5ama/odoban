@@ -14,11 +14,17 @@ import {
 export class SidebarComponent {
   @Input() sidebar: SidebarComponentModel = {} as SidebarComponentModel;
 
+  dropdownVisible = false;
   selectOption(id: number) {
     console.log('sidebar', this.onSelect.toString());
     this.sidebar.activeOption = id;
     this.onSelect(id);
+    this.dropdownVisible = false;
   }
 
   @Input() onSelect: SidebarClickHandler = (_) => {};
+
+  toggleShowDropdown() {
+    this.dropdownVisible = !this.dropdownVisible;
+  }
 }

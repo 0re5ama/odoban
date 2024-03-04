@@ -1,8 +1,8 @@
 <div class="sidebar">
-    <h2 class="sidebar__title--mobile md:hidden">
+    <h2 class="sidebar__title--mobile md:hidden" (click)="toggleShowDropdown()">
         Scents
     </h2>
-    <div class="sidebar__box">
+    <div class="sidebar__box" [ngClass]="{'visible': dropdownVisible}">
         <h2 class="sidebar__title">
             {{sidebar.title}}
         </h2>
