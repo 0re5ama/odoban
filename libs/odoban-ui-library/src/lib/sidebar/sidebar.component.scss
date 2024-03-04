@@ -1,38 +1,71 @@
 .sidebar {
   width: 300px;
-  margin-bottom: 80px;
-  padding: 50px 30px;
-  background: linear-gradient(
-    to bottom,
-    rgba(243, 243, 243, 1) 0%,
-    rgba(249, 249, 249, 0) 100%
-  );
-
+  position: relative;
   @media (max-width: 767px) {
     width: 100%;
-    padding: 15px;
-    margin-bottom: 10px;
   }
 
-  &_title {
-    margin: 0 0 24px;
-    padding-bottom: 14px;
+  &__title {
+    margin: 0 60px 24px;
+    padding: 15px;
     color: #000;
     font-size: 1.5rem;
     font-weight: 500;
     border-bottom: 3px solid #838383;
-    text-align: right;
+    text-align: center;
+    @media (min-width: 768px) {
+      text-align: right;
+      padding: 0 0 14px;
+      margin: 0 0 24px;
+    }
+    &--mobile {
+      position: relative;
+      padding: 15px 20px;
+      margin: 0;
+      background-color: var(--brand);
+      color: var(--white);
+      cursor: pointer;
+      &:before {
+        content: '';
+        width: 30px;
+        height: 30px;
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        background-image: url('../../../../../apps/odoban-client-app/src/assets/dropdown-light.svg');
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+    }
   }
-  &_links {
+  &__box {
+    margin-bottom: 80px;
+    padding: 50px 30px;
+    background: linear-gradient(
+      to bottom,
+      rgba(243, 243, 243, 1) 0%,
+      rgba(249, 249, 249, 0) 100%
+    );
+    @media (max-width: 767px) {
+      width: 100%;
+      padding: 0 0 20px;
+      margin-bottom: 10px;
+      position: absolute;
+      left: 0;
+      top: 100%;
+      background-color: var(--white);
+      z-index: 999;
+    }
+  }
+  &__links {
     display: flex;
     flex-direction: column;
     align-items: end;
     row-gap: 1.5rem;
     @media (max-width: 767px) {
-      flex-direction: row;
-      align-items: start;
+      align-items: center;
       column-gap: 20px;
-      overflow-x: scroll;
     }
     a {
       flex: 1 0 100%;

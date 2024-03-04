@@ -8,16 +8,16 @@
       <owe-product-card *ngFor="let product of productOptions" [productCard]="product"></owe-product-card>
     </div>
   </div>
-
   <div class="scent-cta">
     <owe-title-text-card [titleTextCard]="titleTextCard"></owe-title-text-card>
   </div>
-
-  <h3 class="section-title">Our Products</h3>
-  <div class="pt-1">
-    <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+  <div class="owe-container">
+    <h3 class="section-title">Our Products</h3>
+    <div class="pt-1">
+      <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+    </div>
+    <img src="assets/cta-banner.jpg" class="cta-banner" />
   </div>
-  <img src="assets/cta-banner.jpg" class="cta-banner" />
 </div>
 <div class="pt-6">
   <odoban-web-experience-footer></odoban-web-experience-footer>

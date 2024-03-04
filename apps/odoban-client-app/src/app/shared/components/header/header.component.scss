@@ -38,3 +38,10 @@
     }
   }
 }
+.header--theme-brand {
+  .hamburger-menu {
+    &__bar {
+      background-color: var(--white);
+    }
+  }
+}
