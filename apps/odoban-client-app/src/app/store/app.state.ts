@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core';
 import { State, StateToken } from '@ngxs/store';
 import { FragranceState } from './fragrance/fragrance.state';
+import { ContactState } from './contact/contact.state';
 
 interface AppStateModel {
   loading: boolean;
@@ -13,7 +14,7 @@ const APP_STATE_TOKEN = new StateToken<AppStateModel>('app');
   defaults: {
     loading: true,
   },
-  children: [FragranceState],
+  children: [FragranceState, ContactState],
 })
 @Injectable()
 export class AppState {}

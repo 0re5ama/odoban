@@ -7,7 +7,7 @@ export const handlers = [
   http.get('*/api/catsy/fragrances', () => {
     return HttpResponse.json(fetchFragrances);
   }),
-  http.get('*/api/contact-page', () => {
+  http.get('*/api/catsy/contact-page', () => {
     return HttpResponse.json(fetchContactPage);
   }),
 ];

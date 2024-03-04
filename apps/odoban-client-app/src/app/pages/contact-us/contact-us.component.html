@@ -1,9 +1,45 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
-<div class='title'>
-  <h2>Let's talk with Us</h2>
-</div>
-<div class='flex contact-form-container'>
-
+<div class="contact-page-container">
+  <div class="contact-header">
+    <h2>{{ contact.title }}</h2>
+  </div>
+  <form class="contact-form flex flex-column">
+    <div class='contact-container flex flex-column align-items-center'>
+      <div class='contact-details'>
+        <h3>{{contact.formTitle}}</h3>
+        <span class='contact-description' [innerHTML]='contact.description'></span>
+      </div>
+      <div class="form-group flex flex-column">
+        <label for="fullName">Full Name</label>
+        <owe-input-text
+          id="fullName"
+          controlName='fullName'
+          placeholder='{{contact.nameLabel}}'></owe-input-text>
+      </div>
+      <div class="form-group flex flex-column">
+        <label for="email">Email Address</label>
+        <owe-input-text
+          id="email"
+          controlName='email'
+          placeholder='{{contact.emailAddressLabel}}'></owe-input-text>
+      </div>
+      <div class="form-group flex flex-column">
+        <label for="phone">Phone Number</label>
+        <owe-input-text
+          id="phone"
+          controlName='phone'
+          placeholder='{{contact.phoneNumberLabel}}'></owe-input-text>
+      </div>
+      <div class="form-group flex flex-column">
+        <label for="message">Messages</label>
+        <owe-input-text-area
+          id='message'
+          controlName='message'
+          placeholder='Write your message in here'></owe-input-text-area>
+      </div>
+    </div>
+    <owe-button (click)="onSubmit()" label='{{contact.buttonLabel}}'></owe-button>
+  </form>
 </div>
 <odoban-web-experience-footer></odoban-web-experience-footer>
