@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import { ContactState } from '../../store/contact/contact.state';
 import { Select, Store } from '@ngxs/store';
 import { DomSanitizer } from '@angular/platform-browser';
@@ -12,7 +12,7 @@ import { FormBuilder, FormGroup, Validators } from '@angular/forms';
   styleUrl: './contact-us.component.scss',
   encapsulation: ViewEncapsulation.None,
 })
-export class ContactUsComponent {
+export class ContactUsComponent implements OnInit{
   contactForm: FormGroup;
 
   // @ts-ignore
@@ -47,6 +47,10 @@ export class ContactUsComponent {
       console.log(this.contactForm.value);
       // Here you would typically send the form data to a server
     }
+  }
+
+  ngOnInit() {
+    this.setData();
   }
 
 }
