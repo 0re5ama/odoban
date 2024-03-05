@@ -87,7 +87,7 @@ export class ScentPageComponent {
     ],
   };
 
-  titleTextCard: TitleTextCardComponentModel = {
+  scentProductCard: TitleTextCardComponentModel = {
     title: 'Lavender Scents',
     text: [
       'The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.',
@@ -172,7 +172,8 @@ export class ScentPageComponent {
       title: prod.title,
       actionButtonLabel: 'Learn More',
     }));
-    this.titleTextCard = {
+
+    this.scentProductCard = {
       title: scent.label,
       text: [
         'The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.',

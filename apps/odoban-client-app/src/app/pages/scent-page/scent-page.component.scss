@@ -67,6 +67,7 @@
     }
     &__title {
       color: var(--brand);
+      text-transform: capitalize;
     }
   }
   @media (max-width: 767px) {

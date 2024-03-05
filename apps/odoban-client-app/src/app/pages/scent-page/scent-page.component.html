@@ -4,13 +4,13 @@
 <div class="scent-page">
   <div class="scent-container">
     <owe-sidebar [sidebar]="sidebar" [onSelect]="onSelect"></owe-sidebar>
-    <h2 class="md:hidden text-center product-list__title">Selected Title Here</h2>
+    <h2 class="md:hidden text-center product-list__title">{{scentProductCard.title}}</h2>
     <div class="product-list">
       <owe-product-card *ngFor="let product of productOptions" [productCard]="product"></owe-product-card>
     </div>
   </div>
   <div class="scent-cta hidden md:block">
-    <owe-title-text-card [titleTextCard]="titleTextCard"></owe-title-text-card>
+    <owe-title-text-card [titleTextCard]="scentProductCard"></owe-title-text-card>
   </div>
   <div class="owe-container">
     <h3 class="section-title">Suggested Products</h3>
