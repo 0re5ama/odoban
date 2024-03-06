@@ -1,0 +1,7 @@
+<!--<input type="text" pInputText [formControlName]="controlName" [placeholder]='placeholder'/>-->
+<input
+  type="text"
+  pInputText
+  [value]="value"
+  (input)="updateValue($event)"
+  [placeholder]="placeholder"/>

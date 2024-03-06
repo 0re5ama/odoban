@@ -27,6 +27,9 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { IconsComponent } from './icons/icons.component';
 import { DropdownModule } from 'primeng/dropdown';
 import { InputBarComponent } from './input-bar/input-bar.component';
+import { InputTextComponent } from './form/input-text/input-text.component';
+import { InputTextAreaComponent } from './form/input-text-area/input-text-area.component';
+import { InputTextareaModule } from 'primeng/inputtextarea';
 
 @NgModule({
   imports: [
@@ -44,6 +47,8 @@ import { InputBarComponent } from './input-bar/input-bar.component';
     AccordionModule,
     RatingModule,
     DropdownModule,
+    InputTextModule,
+    InputTextareaModule,
   ],
   declarations: [
     SearchBarComponent,
@@ -61,6 +66,8 @@ import { InputBarComponent } from './input-bar/input-bar.component';
     RatingComponent,
     IconsComponent,
     InputBarComponent,
+    InputTextComponent,
+    InputTextAreaComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -75,7 +82,9 @@ import { InputBarComponent } from './input-bar/input-bar.component';
     AccordionComponent,
     TabMenuComponent,
     RatingComponent,
-    InputBarComponent
+    InputBarComponent,
+    InputTextComponent,
+    InputTextAreaComponent,
   ]
 })
 export class OdobanUiLibraryModule {}

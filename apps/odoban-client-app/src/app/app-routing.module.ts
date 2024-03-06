@@ -10,6 +10,7 @@ import { OdoBanditsPageComponent } from './pages/odo-bandits-page/odo-bandits-pa
 import { FaqPageComponent } from './pages/faq-page/faq-page.component';
 import { OdoShowPageComponent } from './pages/odo-show-page/odo-show-page.component';
 import { ProductHomePageComponent } from "./pages/product-home-page/product-home-page.component";
+import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
@@ -23,6 +24,7 @@ const routes: Routes = [
   { path: 'products/:id', component: ProductPageComponent },
   { path: 'product-home', component: ProductHomePageComponent },
   { path: 'faq', component: FaqPageComponent },
+  { path: 'contact-us', component: ContactUsComponent },
   { path: '**', component: PageNotFoundComponent }
 ];
 
