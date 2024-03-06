@@ -21,12 +21,17 @@ import { ImageCardComponent } from './image-card/image-card.component';
 import { AccordionComponent } from './accordion/accordion.component';
 import { AccordionModule } from 'primeng/accordion';
 import { TabMenuComponent } from './tab-menu/tab-menu.component';
+import { MegaMenuModule } from 'primeng/megamenu';
+import { SidebarModule } from 'primeng/sidebar';
+import { MegaMenuComponent } from './mega-menu/mega-menu.component';
 import { RatingComponent } from './rating/rating.component';
 import { RatingModule } from 'primeng/rating';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { IconsComponent } from './icons/icons.component';
 import { DropdownModule } from 'primeng/dropdown';
 import { InputBarComponent } from './input-bar/input-bar.component';
+import { SidebarComponent } from './sidebar/sidebar.component';
+import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.component';
 import { InputTextComponent } from './form/input-text/input-text.component';
 import { InputTextAreaComponent } from './form/input-text-area/input-text-area.component';
 import { InputTextareaModule } from 'primeng/inputtextarea';
@@ -47,6 +52,8 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     AccordionModule,
     RatingModule,
     DropdownModule,
+    MegaMenuModule,
+    SidebarModule,
     InputTextModule,
     InputTextareaModule,
   ],
@@ -63,9 +70,12 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     ImageCardComponent,
     AccordionComponent,
     TabMenuComponent,
+    MegaMenuComponent,
     RatingComponent,
     IconsComponent,
     InputBarComponent,
+    SidebarComponent,
+    FilterSidebarComponent,
     InputTextComponent,
     InputTextAreaComponent,
   ],
@@ -81,10 +91,16 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     PhotoBannerComponent,
     AccordionComponent,
     TabMenuComponent,
+    MegaMenuComponent,
     RatingComponent,
     InputBarComponent,
+    SidebarComponent,
+    FilterSidebarComponent,
+    ImageCardComponent,
+    SidebarModule,
+    MegaMenuModule,
     InputTextComponent,
     InputTextAreaComponent,
-  ]
+  ],
 })
 export class OdobanUiLibraryModule {}

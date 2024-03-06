@@ -2,7 +2,9 @@
   "name": "@odoban-web-experience/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "dev": "nx serve odoban-client-app"
+  },
   "private": true,
   "dependencies": {
     "@angular/animations": "17.1.3",

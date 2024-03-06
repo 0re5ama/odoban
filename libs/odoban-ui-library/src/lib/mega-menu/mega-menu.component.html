@@ -1,0 +1,23 @@
+<div class="flex flex-wrap flex-column md:flex-row justify-content-center main-navigation">
+    <div class="flex flex-wrap main-navigation__wrap"
+        [ngClass]="{'has-sub-menu': item.items && (item.items.length || 0) > 0}" *ngFor='let item of items'>
+        <a class="main-navigation__link" [href]="item.url || '#'">{{item.label}}</a>
+        <div class="sub-menu w-12" *ngIf="item.items && (item.items.length || 0) > 0">
+            <div class="sub-menu-wrap">
+                <div class="owe-container justify-content-start md:justify-content-center flex">
+                    <a href="#" class="md:pt-3 sub-menu__link" *ngFor='let subItem of item.items'>
+                        <img [src]='subItem.img' alt='{{subItem.label}}'>
+                        <h4 class="mt-0 mb-3">{{subItem.label}}</h4>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="owe-container md:hidden">
+            <a href="#" class="flex justify-content-end flex-grow-1 see-more-btn">See More</a>
+        </div>
+    </div>
+</div>
+<div class="px-5 owe-container flex justify-content-between mobile-menu-footer mt-3 md:hidden">
+    <a href=" #" class="justify-content-center text-center">Learn</a>
+    <a href="#" class="justify-content-center text-center">Where to Buy</a>
+</div>

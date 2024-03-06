@@ -9,3 +9,43 @@
   flex-direction: row;
   align-items: center;
 }
+
+.p-carousel {
+  position: relative;
+  .p-carousel-content {
+    .p-carousel-prev {
+      width: 54px;
+      height: 93px;
+      position: absolute;
+      left: -38px;
+      z-index: 999;
+      background-image: url('../../../../../apps/odoban-client-app/src/assets/nav-left.png');
+
+      .p-icon {
+        display: none;
+      }
+      &:hover {
+        background-color: transparent;
+      }
+    }
+    .p-carousel-next {
+      width: 54px;
+      height: 93px;
+      position: absolute;
+      right: -38px;
+      z-index: 999;
+      background-image: url('../../../../../apps/odoban-client-app/src/assets/nav-right.png');
+      .p-icon {
+        display: none;
+      }
+      &:hover {
+        background-color: transparent;
+      }
+    }
+  }
+  .p-carousel-indicators {
+    display: none;
+  }
+}
+
+

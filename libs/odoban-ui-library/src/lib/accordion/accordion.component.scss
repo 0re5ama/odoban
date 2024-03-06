@@ -1,10 +1,12 @@
 @import 'libs/odoban-ui-library/src/variables.scss';
 
 .p-accordion .p-accordion-content {
-color: #000000;
+  color: #000000;
 }
 
-.p-accordion .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link {
+.p-accordion
+  .p-accordion-header:not(.p-disabled).p-highlight
+  .p-accordion-header-link {
   background: #ffffff;
   color: $primary;
   font-weight: bold;
@@ -25,5 +27,45 @@ color: #000000;
 @media (max-width: 768px) {
   p {
     font-size: 0.8rem;
+  }
+}
+
+.faq-accordion {
+  .p-accordion .p-accordion-header .p-accordion-header-link {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .p-accordion
+    .p-accordion-header
+    .p-accordion-header-link
+    .p-accordion-toggle-icon {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+  }
+  .p-accordion .p-accordion-content {
+    padding: 0;
+  }
+  .accordion-tab {
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    margin-top: -1px;
+  }
+  .p-accordion .p-accordion-header-link,
+  .p-accordion
+    .p-accordion-header:not(.p-disabled).p-highlight
+    .p-accordion-header-link {
+    background: transparent;
+    border: none;
+  }
+  .p-accordion .p-accordion-content {
+    background: transparent;
+    border: none;
+    padding: 10px 0;
+    p {
+      margin: 0;
+    }
   }
 }

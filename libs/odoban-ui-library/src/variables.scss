@@ -1,2 +1,46 @@
 $primary: #079549;
 $primary-light: rgba(54, 141, 66, 0.07);
+$white: #ffffff;
+$black: #000000;
+
+:root {
+  --white: hsl(0, 0%, 100%);
+  --black: hsl(0, 0%, 0%);
+  --text: #525252;
+  --text-dark: #444444;
+  --text-light: #7c7c7c;
+
+  //Brand
+  --brand: #0b8b40;
+
+  // accent colors
+  --accent-green: #158c45;
+  --accent-blue: #0ea3e1;
+  --accent-purple: #6d438d;
+  --accent-red: #dd5c3a;
+  --accent-orange: #f37c20;
+
+  /*!  ==============================================================
+      Spacing variables
+      ============================================================== **/
+  --spacing-2: 0.125rem; //2px
+  --spacing-4: 0.25rem; //4px
+  --spacing-8: 0.5rem; //8px
+  --spacing-12: 0.75rem; //12px
+  --spacing-16: 1rem; //16px
+  --spacing-20: 1.25rem; //20px
+  --spacing-24: 1.5rem; //24px
+  --spacing-32: 2rem; //32px
+  --spacing-40: 2.5rem; //40px
+  --spacing-48: 3rem; //48px
+  --spacing-56: 3.5rem; //56px
+  --spacing-64: 4rem; //64px
+  --spacing-72: 4.5rem; //72px
+  --spacing-80: 5rem; //80px
+  --spacing-96: 6rem; //96px
+  --spacing-112: 7rem; //112px
+  --spacing-128: 8rem; //128px
+  --spacing-136: 8.5rem; //136px
+  --spacing-144: 9rem; //144px
+  --spacing-240: 15rem; //240px
+}

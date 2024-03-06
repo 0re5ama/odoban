@@ -22,6 +22,16 @@ export class CarouselComponent implements OnInit {
   ngOnInit(): void {
     this.responsiveOptions = [
       {
+        breakpoint: '1600px',
+        numVisible: 6,
+        numScroll: 1,
+      },
+      {
+        breakpoint: '1400px',
+        numVisible: 4,
+        numScroll: 1,
+      },
+      {
         breakpoint: '991px',
         numVisible: 4,
         numScroll: 1,
@@ -33,7 +43,7 @@ export class CarouselComponent implements OnInit {
       },
       {
         breakpoint: '512px',
-        numVisible: 1,
+        numVisible: 2,
         numScroll: 1,
       },
     ];
