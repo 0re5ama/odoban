@@ -1,0 +1,16 @@
+<odoban-web-experience-header></odoban-web-experience-header>
+<odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+<div class="inner-page">
+    <h2 class="hero-section flex justify-content-center">
+        All Products
+    </h2>
+    <div class="scent-container">
+        <owe-filter-sidebar></owe-filter-sidebar>
+        <div class="product-list">
+            <owe-product-card *ngFor="let product of productOptions" [productCard]="product"></owe-product-card>
+        </div>
+    </div>
+</div>
+<div class="pt-6">
+    <odoban-web-experience-footer></odoban-web-experience-footer>
+</div>

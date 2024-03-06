@@ -1,16 +1,17 @@
-import { NgModule } from "@angular/core";
-import { RouterModule, Routes } from "@angular/router";
-import { HomePageComponent } from "./pages/home-page/home-page.component";
-import { PageNotFoundComponent } from "./pages/page-not-found/page-not-found.component";
+import { NgModule } from '@angular/core';
+import { RouterModule, Routes } from '@angular/router';
+import { HomePageComponent } from './pages/home-page/home-page.component';
+import { PageNotFoundComponent } from './pages/page-not-found/page-not-found.component';
 import { OurStoryComponent } from './pages/our-story/our-story.component';
-import { WhereToBuyComponent } from "./pages/where-to-buy/where-to-buy.component";
-import { ProductPageComponent } from "./pages/product-page/product-page.component";
+import { WhereToBuyComponent } from './pages/where-to-buy/where-to-buy.component';
+import { ProductPageComponent } from './pages/product-page/product-page.component';
 import { CommunityPageComponent } from './pages/community-page/community-page.component';
 import { OdoBanditsPageComponent } from './pages/odo-bandits-page/odo-bandits-page.component';
 import { FaqPageComponent } from './pages/faq-page/faq-page.component';
 import { OdoShowPageComponent } from './pages/odo-show-page/odo-show-page.component';
-import { ProductHomePageComponent } from "./pages/product-home-page/product-home-page.component";
-import { ScentPageComponent } from "./pages/scent-page/scent-page.component";
+import { ProductHomePageComponent } from './pages/product-home-page/product-home-page.component';
+import { ScentPageComponent } from './pages/scent-page/scent-page.component';
+import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
@@ -18,6 +19,7 @@ const routes: Routes = [
   { path: 'our-story', component: OurStoryComponent },
   { path: 'where-to-buy', component: WhereToBuyComponent },
   { path: 'product-page', component: ProductPageComponent },
+  { path: 'all-products', component: AllProductsPageComponent },
   { path: 'community', component: CommunityPageComponent },
   { path: 'odobandits', component: OdoBanditsPageComponent },
   { path: 'odoshow', component: OdoShowPageComponent },
@@ -25,12 +27,11 @@ const routes: Routes = [
   { path: 'product-home', component: ProductHomePageComponent },
   { path: 'faq', component: FaqPageComponent },
   { path: 'scents', component: ScentPageComponent },
-  { path: '**', component: PageNotFoundComponent }
+  { path: '**', component: PageNotFoundComponent },
 ];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule]
+  exports: [RouterModule],
 })
-export class AppRoutingModule {
-}
+export class AppRoutingModule {}

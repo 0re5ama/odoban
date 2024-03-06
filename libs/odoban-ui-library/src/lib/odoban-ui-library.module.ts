@@ -31,6 +31,7 @@ import { IconsComponent } from './icons/icons.component';
 import { DropdownModule } from 'primeng/dropdown';
 import { InputBarComponent } from './input-bar/input-bar.component';
 import { SidebarComponent } from './sidebar/sidebar.component';
+import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.component';
 
 @NgModule({
   imports: [
@@ -69,6 +70,7 @@ import { SidebarComponent } from './sidebar/sidebar.component';
     IconsComponent,
     InputBarComponent,
     SidebarComponent,
+    FilterSidebarComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -86,6 +88,7 @@ import { SidebarComponent } from './sidebar/sidebar.component';
     RatingComponent,
     InputBarComponent,
     SidebarComponent,
+    FilterSidebarComponent,
     ImageCardComponent,
     SidebarModule,
     MegaMenuModule,
