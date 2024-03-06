@@ -47,7 +47,8 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     AccordionModule,
     RatingModule,
     DropdownModule,
-    InputTextareaModule
+    InputTextModule,
+    InputTextareaModule,
   ],
   declarations: [
     SearchBarComponent,

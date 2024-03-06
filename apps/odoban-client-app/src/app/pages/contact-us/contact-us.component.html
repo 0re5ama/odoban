@@ -4,7 +4,7 @@
   <div class="contact-header">
     <h2>{{ contact.title }}</h2>
   </div>
-  <form class="contact-form flex flex-column">
+  <form class="contact-form flex flex-column" [formGroup]='contactForm'>
     <div class='contact-container flex flex-column align-items-center'>
       <div class='contact-details'>
         <h3>{{contact.formTitle}}</h3>
@@ -14,32 +14,57 @@
         <label for="fullName">Full Name</label>
         <owe-input-text
           id="fullName"
-          controlName='fullName'
+          formControlName='fullName'
+          [isTouched]="contactForm.controls['fullName'].touched"
+          [isInvalid]="contactForm.controls['fullName'].invalid"
           placeholder='{{contact.nameLabel}}'></owe-input-text>
       </div>
       <div class="form-group">
         <label for="email">Email Address</label>
         <owe-input-text
           id="email"
-          controlName='email'
+          formControlName='email'
+          [isTouched]="contactForm.controls['email'].touched"
+          [isInvalid]="contactForm.controls['email'].invalid"
           placeholder='{{contact.emailAddressLabel}}'></owe-input-text>
       </div>
       <div class="form-group">
         <label for="phone">Phone Number</label>
         <owe-input-text
           id="phone"
-          controlName='phone'
+          formControlName='phone'
+          [isTouched]="contactForm.controls['phone'].touched"
+          [isInvalid]="contactForm.controls['phone'].invalid"
           placeholder='{{contact.phoneNumberLabel}}'></owe-input-text>
       </div>
       <div class="form-group">
-        <label for="message">Messages</label>
+        <label for="message">Message</label>
         <owe-input-text-area
           id='message'
-          controlName='message'
+          formControlName='message'
+          [isTouched]="contactForm.controls['message'].touched"
+          [isInvalid]="contactForm.controls['message'].invalid"
           placeholder='Write your message in here'></owe-input-text-area>
       </div>
     </div>
-    <owe-button (click)="onSubmit()" label='Send Message'></owe-button>
+    <div class='form-button'>
+      <owe-button (click)="onSubmit()" label='Send Message'></owe-button>
+    </div>
   </form>
+  <div class='social-media-container'>
+    <h3>Follow Us On</h3>
+    <div class='flex social-media-icons'>
+      <i class='pi pi-facebook social-media-icon'></i>
+      <i class='pi pi-discord social-media-icon'></i>
+      <i class='pi pi-instagram social-media-icon'></i>
+      <i class='pi pi-youtube social-media-icon'></i>
+      <i class='pi pi-reddit social-media-icon'></i>
+      <i class='pi pi-twitter social-media-icon'></i>
+      <i class='pi pi-linkedin social-media-icon'></i>
+    </div>
+  </div>
+  <div class='bg-image-container'>
+    <img src="assets/background_vector.png" alt='Background Vector'>
+  </div>
 </div>
 <odoban-web-experience-footer></odoban-web-experience-footer>

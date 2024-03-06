@@ -1,5 +1,5 @@
-import { Component, forwardRef, Input } from '@angular/core';
-import { NG_VALUE_ACCESSOR, ControlValueAccessor } from '@angular/forms';
+import { Component, forwardRef, HostBinding, Input } from '@angular/core';
+import { NG_VALUE_ACCESSOR } from '@angular/forms';
 
 
 @Component({
@@ -14,15 +14,34 @@ import { NG_VALUE_ACCESSOR, ControlValueAccessor } from '@angular/forms';
     }
   ]
 })
-export class InputTextAreaComponent implements ControlValueAccessor {
-  @Input() controlName!: string;
-  @Input() placeholder = ''
+export class InputTextAreaComponent {
+  @Input() isTouched: boolean = false;
+  @Input() isInvalid: boolean = false;
+  @Input() placeholder!: string;
+
+  private _value: string = '';
+
+  @HostBinding('class.ng-invalid') get invalid() {
+    return this.isTouched && this.isInvalid;
+  }
+
+  set value(val: string) {
+    this._value = val;
+    this.onChange(val);
+    this.onTouch(val);
+  }
+
+  get value(): string {
+    return this._value;
+  }
 
   onChange: any = () => {};
   onTouch: any = () => {};
 
-  writeValue(val: any): void {
-    // Handle value change
+  writeValue(value: any): void {
+    if (value !== undefined && value !== null) {
+      this._value = value;
+    }
   }
 
   registerOnChange(fn: any): void {
@@ -31,5 +50,10 @@ export class InputTextAreaComponent implements ControlValueAccessor {
 
   registerOnTouched(fn: any): void {
     this.onTouch = fn;
+  }
+
+  // Ensure to call this method when the textarea value changes
+  onInput(event: Event): void {
+    this.value = (event.target as HTMLTextAreaElement).value;
   }
 }

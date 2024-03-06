@@ -1,7 +1,6 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import { ContactState } from '../../store/contact/contact.state';
 import { Select, Store } from '@ngxs/store';
-import { DomSanitizer } from '@angular/platform-browser';
 import * as ContactActions from '../../store/contact/contact.actions';
 import { Contact } from '../../model/contact.model';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
@@ -12,7 +11,7 @@ import { FormBuilder, FormGroup, Validators } from '@angular/forms';
   styleUrl: './contact-us.component.scss',
   encapsulation: ViewEncapsulation.None,
 })
-export class ContactUsComponent implements OnInit{
+export class ContactUsComponent{
   contactForm: FormGroup;
 
   // @ts-ignore
@@ -20,16 +19,15 @@ export class ContactUsComponent implements OnInit{
 
   contact = {} as Contact;
   constructor(private store: Store,
-              private sanitizer: DomSanitizer,
               private fb: FormBuilder) {
+    this.initData();
+    this.setData();
     this.contactForm = this.fb.group({
       fullName: ['', [Validators.required]],
       email: ['', [Validators.required, Validators.email]],
       phone: ['', [Validators.required]],
       message: ['', [Validators.required]]
     });
-    this.initData();
-    this.setData();
   }
 
   initData() {
@@ -43,14 +41,15 @@ export class ContactUsComponent implements OnInit{
   }
 
   onSubmit() {
-    if (this.contactForm.valid) {
+    if (this.contactForm.invalid) {
+      Object.keys(this.contactForm.controls).forEach(field => {
+        const control = this.contactForm.get(field);
+        control?.markAsTouched({ onlySelf: true });
+      });
+      return;
+    }
+    else {
       console.log(this.contactForm.value);
-      // Here you would typically send the form data to a server
     }
   }
-
-  ngOnInit() {
-    this.setData();
-  }
-
 }

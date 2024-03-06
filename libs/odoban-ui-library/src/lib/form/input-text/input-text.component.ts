@@ -1,5 +1,5 @@
-import { Component, forwardRef, Input } from '@angular/core';
-import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
+import { Component, forwardRef, HostBinding, Input } from '@angular/core';
+import { ControlValueAccessor, FormControl, NG_VALUE_ACCESSOR } from '@angular/forms';
 
 @Component({
   selector: 'owe-input-text',
@@ -14,14 +14,22 @@ import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
   ]
 })
 export class InputTextComponent implements ControlValueAccessor {
-  @Input() controlName!: string;
-  @Input() placeholder = ''
+  @Input() isTouched: boolean = false;
+  @Input() isInvalid: boolean = false;
+  @Input() placeholder!: string;
+  value: string ='';
+
+  @HostBinding('class.ng-invalid') get invalid() {
+    return this.isTouched && this.isInvalid;
+  }
 
   onChange: any = () => {};
   onTouch: any = () => {};
 
-  writeValue(val: any): void {
-    // Handle value change
+  writeValue(value: any): void {
+    if (value !== undefined) {
+      this.value = value;
+    }
   }
 
   registerOnChange(fn: any): void {
@@ -31,4 +39,12 @@ export class InputTextComponent implements ControlValueAccessor {
   registerOnTouched(fn: any): void {
     this.onTouch = fn;
   }
+
+  updateValue(event: Event) {
+    const value = (event.target as HTMLInputElement).value;
+    this.value = value;
+    this.onChange(value);
+    this.onTouch();
+  }
+
 }

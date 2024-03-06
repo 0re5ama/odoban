@@ -1,7 +1,32 @@
 @import 'libs/odoban-ui-library/src/variables';
 
 .contact-page-container {
-  padding: 5rem;
+  padding: 5rem 5rem 2rem 5rem;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+
+  .bg-image-container {
+    width: 65%;
+    height: 100%;
+    position: absolute;
+    top: -1%;
+    right: 0;
+    z-index: 0;
+    overflow: hidden;
+
+    img{
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: fill;
+      opacity: 0.7;
+    }
+  }
+
+  .contact-container {
+    z-index:1;
+  }
 }
 
 .contact-header h2{
@@ -48,23 +73,123 @@
   .form-group {
     display: flex;
     flex-direction: column;
+    width:80%;
+    margin-bottom: 1.5rem;
 
     label {
       color: white;
       margin-bottom: 0.7rem;
     }
   }
+
+  .form-button {
+    z-index: 1;
+    padding: 0.75rem;
+  }
+
+  owe-input-text{
+    margin-top: 0.5rem;
+  }
+
+  owe-input-text.ng-touched.ng-invalid {
+    border: 2px solid red;
+    border-radius: 4px;
+  }
+
+  owe-input-text-area.ng-touched.ng-invalid {
+    border: 2px solid red;
+    border-radius: 4px;
+  }
 }
 
-.form-group {
-  width:80%;
-  margin-bottom: 1.5rem;
+
+
+.social-media-container {
+  z-index: 1;
+  margin: 3rem 0 5rem 0;
+  h3 {
+    color: $primary;
+    font-size: 1.8rem;
+    text-align: center;
+    margin: 0;
+  }
+
+  .social-media-icons {
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+
+    .social-media-icon {
+      color: $primary;
+      font-size: 2rem;
+    }
+  }
 }
 
-owe-button {
-  padding: 0.75rem;
+@media (max-width: 768px) {
+  .contact-page-container {
+    padding: 2rem 1rem;
+
+    .bg-image-container {
+      width: 100%;
+      height: 100%;
+      top: -5%;
+      left: 50%;
+
+      img {
+        object-fit: cover;
+      }
+    }
+  }
+
+  .contact-header h2{
+    font-size: 1.6rem;
+  }
+
+  .contact-container {
+    margin-top: 2rem;
+    padding-bottom: 2rem;
+  }
+
+  .contact-details {
+    padding: 1rem;
+
+    h3 {
+      font-size: 1.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-description {
+      p {
+        font-size: 1rem;
+      }
+    }
+  }
+
+  .contact-form {
+    .form-group {
+      width:40%;
+    }
+  }
+
+
+  .social-media-container {
+    margin: 2rem 0;
+    h3 {
+      font-size: 1.5rem;
+    }
+
+    .social-media-icons {
+      gap: 0.8rem;
+
+      .social-media-icon {
+        font-size: 1.5rem;
+      }
+    }
+  }
 }
 
-owe-input-text-area {
-  display: flex;
-}
+
+
+
+
