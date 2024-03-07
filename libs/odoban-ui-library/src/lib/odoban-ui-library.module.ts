@@ -32,6 +32,7 @@ import { DropdownModule } from 'primeng/dropdown';
 import { InputBarComponent } from './input-bar/input-bar.component';
 import { SidebarComponent } from './sidebar/sidebar.component';
 import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.component';
+import { PaginatorModule } from 'primeng/paginator';
 
 @NgModule({
   imports: [
@@ -51,6 +52,7 @@ import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.componen
     DropdownModule,
     MegaMenuModule,
     SidebarModule,
+    PaginatorModule,
   ],
   declarations: [
     SearchBarComponent,
@@ -92,6 +94,7 @@ import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.componen
     ImageCardComponent,
     SidebarModule,
     MegaMenuModule,
+    PaginatorModule,
   ],
 })
 export class OdobanUiLibraryModule {}

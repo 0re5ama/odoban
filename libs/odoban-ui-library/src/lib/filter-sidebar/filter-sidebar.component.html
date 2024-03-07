@@ -1,6 +1,6 @@
 <div class="filter-sidebar">
     <div class="filter-sidebar__box" [ngClass]="{'visible': dropdownVisible}">
-        <div class="faq-accordion">
+        <div class="filter-accordion">
             <p-accordion [multiple]="true" [activeIndex]="activeGroups">
                 <div *ngFor='let group of filterGroups' class='accordion-tab'>
                     <p-accordionTab header="{{group.title}}">

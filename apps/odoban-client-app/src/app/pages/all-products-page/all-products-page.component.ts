@@ -1,13 +1,22 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ProductCardComponentModel } from '@odoban-web-experience/odoban-ui-library';
+
+interface PageEvent {
+  first: number;
+  rows: number;
+  page: number;
+  pageCount: number;
+}
 
 @Component({
   selector: 'odoban-web-experience-all-products-page',
   templateUrl: './all-products-page.component.html',
   styleUrl: './all-products-page.component.scss',
+  encapsulation: ViewEncapsulation.None,
 })
 export class AllProductsPageComponent {
+  sidebarVisible = false;
   productOptions: ProductCardComponentModel[] = [
     {
       imageUrl: 'assets/scent-11.png',
@@ -50,4 +59,13 @@ export class AllProductsPageComponent {
       actionButtonLabel: 'Learn More',
     },
   ];
+
+  first = 0;
+
+  rows = 10;
+
+  onPageChange(event: PageEvent) {
+    this.first = event.first;
+    this.rows = event.rows;
+  }
 }
