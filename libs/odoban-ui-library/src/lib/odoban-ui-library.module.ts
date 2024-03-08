@@ -33,6 +33,8 @@ import { InputBarComponent } from './input-bar/input-bar.component';
 import { SidebarComponent } from './sidebar/sidebar.component';
 import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.component';
 import { PaginatorModule } from 'primeng/paginator';
+import { FilterHeroComponent } from './filter-hero/filter-hero.component';
+import { ProductImageCardComponent } from './product-image-card/product-image-card.component';
 
 @NgModule({
   imports: [
@@ -58,6 +60,7 @@ import { PaginatorModule } from 'primeng/paginator';
     SearchBarComponent,
     ButtonComponent,
     ProductCardComponent,
+    ProductImageCardComponent,
     CarouselComponent,
     InfoCoupleCardsComponent,
     TitleTextCardComponent,
@@ -73,11 +76,13 @@ import { PaginatorModule } from 'primeng/paginator';
     InputBarComponent,
     SidebarComponent,
     FilterSidebarComponent,
+    FilterHeroComponent,
   ],
   exports: [
     SearchBarComponent,
     ButtonComponent,
     ProductCardComponent,
+    ProductImageCardComponent,
     CarouselComponent,
     InfoCoupleCardsComponent,
     TitleTextCardComponent,
@@ -91,6 +96,7 @@ import { PaginatorModule } from 'primeng/paginator';
     InputBarComponent,
     SidebarComponent,
     FilterSidebarComponent,
+    FilterHeroComponent,
     ImageCardComponent,
     SidebarModule,
     MegaMenuModule,

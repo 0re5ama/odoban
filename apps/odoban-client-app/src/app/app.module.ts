@@ -35,6 +35,7 @@ import { ProductDetailsAccordianMenuComponent } from './shared/components/produc
 import { ProductReviewsComponent } from './shared/components/product-reviews/product-reviews.component';
 import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
+import { SprayPageComponent } from './pages/spray-page/spray-page.component';
 
 @NgModule({
   declarations: [
@@ -57,6 +58,7 @@ import { AllProductsPageComponent } from './pages/all-products-page/all-products
     ProductDetailsTabMenuComponent,
     ProductPageComponent,
     ScentPageComponent,
+    SprayPageComponent,
     AllProductsPageComponent,
     YoutubeSectionComponent,
     ProductHomePageComponent,
