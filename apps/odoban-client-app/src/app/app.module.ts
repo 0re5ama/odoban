@@ -36,6 +36,7 @@ import { ProductReviewsComponent } from './shared/components/product-reviews/pro
 import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
 import { SprayPageComponent } from './pages/spray-page/spray-page.component';
+import { ScentLandingPageComponent } from './pages/  scent-landing-page/  scent-landing-page.component';
 
 @NgModule({
   declarations: [
@@ -58,6 +59,7 @@ import { SprayPageComponent } from './pages/spray-page/spray-page.component';
     ProductDetailsTabMenuComponent,
     ProductPageComponent,
     ScentPageComponent,
+    ScentLandingPageComponent,
     SprayPageComponent,
     AllProductsPageComponent,
     YoutubeSectionComponent,

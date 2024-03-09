@@ -1,0 +1,112 @@
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import {
+  CarouselComponentModel,
+  CarouselOption,
+} from '@odoban-web-experience/odoban-ui-library';
+
+@Component({
+  selector: 'odoban-web-experience---scent-landing-page',
+  templateUrl: './  scent-landing-page.component.html',
+  styleUrl: './  scent-landing-page.component.scss',
+})
+export class ScentLandingPageComponent {
+  applications = [
+    { imageUrl: 'assets/scent-1.png', title: 'Pet', link: 'www.google.com' },
+    {
+      imageUrl: 'assets/scent-2.png',
+      title: 'Bathroom',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-3.png',
+      title: 'Fire/Flood',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-4.png',
+      title: 'Fabrics',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-5.png',
+      title: 'Carpet',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-4.png',
+      title: 'Hard Floor',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-3.png',
+      title: 'Laundry',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-2.png',
+      title: 'Mold',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-1.png',
+      title: 'Urine Odor',
+      link: 'www.google.com',
+    },
+    {
+      imageUrl: 'assets/scent-3.png',
+      title: 'Waste',
+      link: 'www.google.com',
+    },
+  ];
+
+  carouselOptions: CarouselComponentModel = {
+    carouselOption: CarouselOption.PRODUCT_CARD,
+    cards: [
+      {
+        imageUrl: '',
+        title: 'Product A',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product B',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product C',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product D',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product E',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product F',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product G',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product H',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product I',
+      },
+    ],
+  };
+}
