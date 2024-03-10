@@ -153,6 +153,7 @@ export class ScentPageComponent {
     title: 'Available Scents',
     activeOption: 0,
     options: [],
+    bgColor: '',
   };
 
   ngOnInit(): void {
@@ -171,6 +172,7 @@ export class ScentPageComponent {
       imageUrl: prod.image,
       title: prod.title,
       actionButtonLabel: 'Learn More',
+      bgColor: scent.color,
     }));
 
     this.scentProductCard = {
@@ -183,5 +185,6 @@ export class ScentPageComponent {
       bgColor: scent.color,
       fontColor: '#ffffff',
     };
+    this.sidebar.bgColor = scent.color;
   };
 }

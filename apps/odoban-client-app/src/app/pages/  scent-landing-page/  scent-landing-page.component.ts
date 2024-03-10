@@ -12,50 +12,51 @@ import {
 })
 export class ScentLandingPageComponent {
   applications = [
-    { imageUrl: 'assets/scent-1.png', title: 'Pet', link: 'www.google.com' },
+    {
+      imageUrl: 'assets/scent-1.png',
+      title: 'Pet Stuff',
+      link: 'www.google.com',
+    },
     {
       imageUrl: 'assets/scent-2.png',
       title: 'Bathroom',
       link: 'www.google.com',
+      bgColor: 'rgb(0, 110, 177)',
     },
     {
       imageUrl: 'assets/scent-3.png',
       title: 'Fire/Flood',
       link: 'www.google.com',
+      bgColor: 'rgb(144, 53, 171)',
     },
     {
       imageUrl: 'assets/scent-4.png',
       title: 'Fabrics',
       link: 'www.google.com',
+      bgColor: 'rgb(0, 137, 135)',
     },
     {
       imageUrl: 'assets/scent-5.png',
       title: 'Carpet',
       link: 'www.google.com',
+      bgColor: 'rgb(0, 122, 158)',
     },
+
     {
-      imageUrl: 'assets/scent-4.png',
-      title: 'Hard Floor',
+      imageUrl: 'assets/scent-2.png',
+      title: 'Bathroom',
       link: 'www.google.com',
+      bgColor: 'rgb(0, 110, 177)',
     },
     {
       imageUrl: 'assets/scent-3.png',
-      title: 'Laundry',
+      title: 'Fire/Flood',
       link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/scent-2.png',
-      title: 'Mold',
-      link: 'www.google.com',
+      bgColor: 'rgb(144, 53, 171)',
     },
     {
       imageUrl: 'assets/scent-1.png',
-      title: 'Urine Odor',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/scent-3.png',
-      title: 'Waste',
+      title: 'Pet Stuff',
       link: 'www.google.com',
     },
   ];

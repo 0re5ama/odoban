@@ -1,4 +1,4 @@
-<p-card [header]="productCard.title" class="owe-product-card"
+<p-card [header]="productCard.title" [ngStyle]="{'color': productCard.bgColor || '#079549'}" class="owe-product-card"
   [ngClass]="{'owe-product-card--has-button': productCard.actionButtonLabel}" [style]="{ width: '100%' }">
   <ng-template pTemplate="header">
     <div class="product-card__image-container">
@@ -12,7 +12,8 @@
     </p>
   </ng-template>
   <ng-template *ngIf="productCard.actionButtonLabel" pTemplate="footer">
-    <p-button label="{{productCard.actionButtonLabel}}">
+    <p-button [ngStyle]="{'background-color': productCard.bgColor || '#079549'}"
+      label="{{productCard.actionButtonLabel}}">
     </p-button>
   </ng-template>
 </p-card>

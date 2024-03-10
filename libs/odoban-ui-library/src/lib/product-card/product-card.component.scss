@@ -33,6 +33,7 @@
       background: #ececec;
       border-radius: 0;
       line-height: 1.188rem;
+      color: inherit;
 
       .product-card__image-container {
         height: auto;
@@ -52,6 +53,7 @@
 
       .p-card-title {
         font-size: 1rem;
+        color: inherit;
         @media (max-width: 767px) {
           font-size: 0.75rem;
           padding: 0 5px;
@@ -69,13 +71,18 @@
         @media (max-width: 767px) {
           padding-top: 0.25rem;
         }
+        p-button {
+          display: inline-block;
+          border-radius: 5px;
+        }
         .p-button {
-          background-color: $primary;
+          background-color: transparent;
           font-size: 0.875rem;
           font-weight: 500;
           border-radius: 5px;
           padding: 0.5rem 1.5rem;
           line-height: 1.125;
+          border: none;
           @media (max-width: 767px) {
             border-radius: 0;
             font-size: 0.75rem;

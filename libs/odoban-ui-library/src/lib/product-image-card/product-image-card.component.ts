@@ -7,4 +7,9 @@ import { CommonModule } from '@angular/common';
   styleUrl: './product-image-card.component.scss',
   encapsulation: ViewEncapsulation.None,
 })
-export class ProductImageCardComponent {}
+export class ProductImageCardComponent {
+  setActiveClass = false;
+  setactive() {
+    this.setActiveClass = true;
+  }
+}
