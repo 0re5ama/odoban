@@ -35,6 +35,10 @@ import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.componen
 import { PaginatorModule } from 'primeng/paginator';
 import { FilterHeroComponent } from './filter-hero/filter-hero.component';
 import { ProductImageCardComponent } from './product-image-card/product-image-card.component';
+import { FormWizardComponent } from './form-wizard/form-wizard.component';
+import { StepsModule } from 'primeng/steps';
+import { ToastModule } from 'primeng/toast';
+import { DialogModule } from 'primeng/dialog';
 
 @NgModule({
   imports: [
@@ -55,6 +59,8 @@ import { ProductImageCardComponent } from './product-image-card/product-image-ca
     MegaMenuModule,
     SidebarModule,
     PaginatorModule,
+    StepsModule,
+    ToastModule,
   ],
   declarations: [
     SearchBarComponent,
@@ -77,6 +83,7 @@ import { ProductImageCardComponent } from './product-image-card/product-image-ca
     SidebarComponent,
     FilterSidebarComponent,
     FilterHeroComponent,
+    FormWizardComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -101,6 +108,8 @@ import { ProductImageCardComponent } from './product-image-card/product-image-ca
     SidebarModule,
     MegaMenuModule,
     PaginatorModule,
+    FormWizardComponent,
+    DialogModule,
   ],
 })
 export class OdobanUiLibraryModule {}

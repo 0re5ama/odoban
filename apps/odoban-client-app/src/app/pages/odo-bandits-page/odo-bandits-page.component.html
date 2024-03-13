@@ -9,12 +9,19 @@
   <h3>Fans Who Love OdoBan</h3>
 </div>
 <div id='text'>
-  <p>Welcome! We are happy you are here and want to thank you for being loyal customers. The OdoBandits is a group for OdoBan® enthusiasts and ambassadors to share success stories, pictures, tips & tricks, and just chat about all things clean. You will also have the opportunity to receive early notifications about new products and promotions. We would love your help to spread the word by tagging or hashtagging us in all your OdoBan worthy moments. Most importantly we want you to know we are big fans of YOU! Stay Fresh.</p>
+  <p>Welcome! We are happy you are here and want to thank you for being loyal customers. The OdoBandits is a group for
+    OdoBan® enthusiasts and ambassadors to share success stories, pictures, tips & tricks, and just chat about all
+    things clean. You will also have the opportunity to receive early notifications about new products and promotions.
+    We would love your help to spread the word by tagging or hashtagging us in all your OdoBan worthy moments. Most
+    importantly we want you to know we are big fans of YOU! Stay Fresh.</p>
 </div>
-<owe-button (click)="onOdoBanditsClick()"
-            label='Become An OdoBandits!'
-            class='odo-bandits-form-button'
-            [styleClass]='"gradient-button"'>
+<div class="card flex justify-content-center">
+  <p-dialog [(visible)]="visible" [modal]="true" [style]="{ width: '80vw' }" [draggable]="false" [resizable]="false">
+    <owe-form-wizard></owe-form-wizard>
+  </p-dialog>
+</div>
+<owe-button (click)="showDialog()" label='Become An OdoBandits!' class='odo-bandits-form-button'
+  [styleClass]='"gradient-button"'>
 </owe-button>
 <div class='flex flex-column odo-bandits-feature-container'>
   <div class='odo-bandits-feature-title'>
@@ -29,3 +36,7 @@
   </div>
 </div>
 <owe-newsletter></owe-newsletter>
+
+<div class="pt-6">
+  <odoban-web-experience-footer></odoban-web-experience-footer>
+</div>
