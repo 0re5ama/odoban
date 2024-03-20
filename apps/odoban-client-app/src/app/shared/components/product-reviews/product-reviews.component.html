@@ -1,20 +1,19 @@
+<p-dialog [(visible)]="visible" [modal]="true" [style]="{ width: '80vw' }" [draggable]="false" [resizable]="false">
+  <owe-review-form></owe-review-form>
+</p-dialog>
 <div class="reviews-container flex flex-column">
   <div class='review-header flex'>
     <div class='review-title-summary flex flex-column'>
       <h2>Reviews</h2>
       <div *ngIf='hasReviews' class='flex review-summary'>
-        <owe-rating [value]='averageRating'
-                    [readonly]='true'
-                    [styleClass]='"product-review"'>
+        <owe-rating [value]='averageRating' [readonly]='true' [styleClass]='"product-review"'>
         </owe-rating>
         <i class='pi pi-pause icon'></i>
         <p>{{ reviews.length }} Reviews</p>
       </div>
     </div>
-    <owe-button (click)="writeReview()"
-                label='Write a review'
-                class='write-review-btn'
-                [styleClass]='"gradient-button"'>
+    <owe-button (click)="writeReview()" label='Write a review' class='write-review-btn'
+      [styleClass]='"gradient-button"'>
     </owe-button>
   </div>
   <div class='review-list-container'>
@@ -22,17 +21,13 @@
       <div class="review flex flex-column" *ngFor="let review of displayedReviews">
         <div class='flex align-items-center gap-3'>
           <p class='reviewer'>{{ review.reviewer }}</p>
-          <owe-rating [value]='review.rating'
-                      [readonly]='true' [styleClass]='"product-review"'></owe-rating>
+          <owe-rating [value]='review.rating' [readonly]='true' [styleClass]='"product-review"'></owe-rating>
         </div>
         <b>Scent: {{ review.scent | titlecase}}</b>
         <p>{{ review.comment }}</p>
       </div>
-      <owe-button *ngIf="canViewMore()"
-                  (click)="viewMoreReviews()"
-                  label='View More'
-                  class='view-more-btn'
-                  [styleClass]='"gradient-button"'>
+      <owe-button *ngIf="canViewMore()" (click)="viewMoreReviews()" label='View More' class='view-more-btn'
+        [styleClass]='"gradient-button"'>
       </owe-button>
     </div>
     <ng-template #noReviewsTemplate>

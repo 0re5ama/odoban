@@ -15,6 +15,7 @@ import { AllProductsPageComponent } from './pages/all-products-page/all-products
 import { SprayPageComponent } from './pages/spray-page/spray-page.component';
 import { ScentLandingPageComponent } from './pages/  scent-landing-page/  scent-landing-page.component';
 import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
+import { BlogPageComponent } from './pages/blog-page/blog-page.component';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
@@ -32,6 +33,7 @@ const routes: Routes = [
   { path: 'scents', component: ScentPageComponent },
   { path: 'scent-landing', component: ScentLandingPageComponent },
   { path: 'application-landing', component: ApplicationLandingComponent },
+  { path: 'blog', component: BlogPageComponent },
   { path: 'spray', component: SprayPageComponent },
   { path: '**', component: PageNotFoundComponent },
 ];

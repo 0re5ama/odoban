@@ -36,6 +36,7 @@ import { PaginatorModule } from 'primeng/paginator';
 import { FilterHeroComponent } from './filter-hero/filter-hero.component';
 import { ProductImageCardComponent } from './product-image-card/product-image-card.component';
 import { FormWizardComponent } from './form-wizard/form-wizard.component';
+import { ReviewFormComponent } from './review-form/review-form.component';
 import { StepsModule } from 'primeng/steps';
 import { ToastModule } from 'primeng/toast';
 import { DialogModule } from 'primeng/dialog';
@@ -84,6 +85,7 @@ import { DialogModule } from 'primeng/dialog';
     FilterSidebarComponent,
     FilterHeroComponent,
     FormWizardComponent,
+    ReviewFormComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -109,6 +111,7 @@ import { DialogModule } from 'primeng/dialog';
     MegaMenuModule,
     PaginatorModule,
     FormWizardComponent,
+    ReviewFormComponent,
     DialogModule,
   ],
 })
