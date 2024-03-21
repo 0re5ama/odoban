@@ -1,7 +1,7 @@
 <odoban-web-experience-header></odoban-web-experience-header>
- <div>
+<div>
     <img class="secondary-header-image" src='assets/secondary-header-image.png' alt='OdoBandits Logo'>
- </div>
+</div>
 
 
 <h3 class="application-header">Applications</h3>
@@ -11,9 +11,9 @@
             <a *ngFor="let application of applications" href="{{application.link}}" class="image-link">
                 <img src="{{application.imageUrl}}" alt="Clickable Image">
                 <p class="image-link-text">{{application.title}}</p>
-              </a>
+            </a>
         </div>
-      
+
     </div>
     <div class="application-section-2">
         <img src="assets/application-girl.png" alt="Clickable Image" class="application-section-2-image">
@@ -30,28 +30,33 @@
             surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting
             respiratory health, relieving stress, and improving mental focus.</p>
     </div>
-<div class="container">
-    <div class="left-content">
-        <img class="rounded-image" src='assets/product--home-image.png' alt='our-story-header'>
+    <div class="container">
+        <div class="left-content  text-right">
+            <img class="rounded-image" src='assets/product--home-image.png' alt='our-story-header'>
+        </div>
+        <div class="right-content">
+            <h2>What is the use?</h2>
+            <p>TThe aaroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus.
+                It is a well-known fragrance that is often associated with promoting wellness and clarity.',
+                'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in
+                the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including
+                promoting respiratory health, relieving stress, and improving mental focus.</p>
+        </div>
     </div>
-    <div class="right-content">
-        <h2>What is the use?</h2>
-        <p>TThe aaroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus.
-            It is a well-known fragrance that is often associated with promoting wellness and clarity.',
-            'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in
-            the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including
-            promoting respiratory health, relieving stress, and improving mental focus.</p>
-    </div>
-</div>
-<div>
-    <h3>Scents</h3>
     <div>
-      <owe-slider-menu-card></owe-slider-menu-card>
+        <h3>Scents</h3>
+        <div>
+            <owe-slider-menu-card></owe-slider-menu-card>
+        </div>
     </div>
 </div>
-</div>
-<h1>Helpful Tips & Tricks</h1>
-<div class="card-container">
-<odoban-web-experience-helpful-tips-and-tricks *ngFor="let card of cardDataList" [cardData]="card" class="helpful-tips"></odoban-web-experience-helpful-tips-and-tricks>
+<div class="owe-container my-3 md:my-8">
+
+    <h1>Helpful Tips & Tricks</h1>
+    <div class="card-list pt-3">
+        <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+        <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+        <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+    </div>
 </div>
 <odoban-web-experience-footer></odoban-web-experience-footer>

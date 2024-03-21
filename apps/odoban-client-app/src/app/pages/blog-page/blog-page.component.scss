@@ -14,6 +14,17 @@
     grid-template-columns: 1fr 1fr 1fr 1fr;
   }
 }
+.blog-heading-wrap {
+  max-width: 550px;
+  margin: 0 auto;
+}
+.blog-title {
+  font-size: 2rem;
+  color: #383838;
+  @media (max-width: 767px) {
+    font-size: 1.25rem;
+  }
+}
 
 @layer primeng {
   .p-paginator {

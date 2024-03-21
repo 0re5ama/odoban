@@ -1,112 +1,131 @@
 .product-home {
-    background-image: inear-gradient(#000000, #000000);
+  background-image: inear-gradient(#000000, #000000);
 }
 .secondary-header-image {
+  width: 100%;
+  height: auto;
+
+  img {
     width: 100%;
-    height: auto;
-  
-    img {
-      width: 100%;
-      object-fit: cover;
-    }
-}
-  
-.container {
-    display: flex;
-  }
-.application-header {
-    color: #079549;
-    font-size: 34px;
-    padding-left: 70px;
-    margin-bottom: 10px;
-}
-  
-  .left-content {
-    padding: 55px 0 0;
-    width: 50%;
-  }
-  
-  .right-content {
-    width: 50%;
-    padding: 3rem 0 0 5rem;
-    text-align: right;
-  }
-
-  .rounded-image {
-    width: 500px;
-    height: 300px; 
-    border-top-right-radius: 170px;
-    border-bottom-left-radius: 170px;
-    overflow: hidden; 
-  }
-
-  .main {
-    background-color: #079549;
-    color: white;
-    padding: 0 4rem;
-    top: -50px;
-    z-index: -1;
-    position: relative;
-  }
-  .owe-slider-menu-card {
-    background-color: white !important;
-  }
-
-  .card-container {
-    display: flex;
-    overflow-x: auto; 
-  }
-  .helpful-tips {
-    margin: 0 0 5rem 0;
-  }
- .application-container {
-    display: flex;
-    }
-
-  .application-section-1 {
-    background-color: #22b466;
-    height: 370px;
-    border-top-left-radius: 70px;
-    border-bottom-right-radius: 70px;
-    width: 70%;
-    display: inline-block;
-  }
-
-  .application-section-2-image {
-    height: 370px;
-    border-bottom-left-radius: 70px;
-    margin-left: 14px;
-
-  }
-
-  .application-section-2 {
-    width: 30%;
-    display: inline-block;
-  }
-
-  .application-buttons {
-    padding-left: 50px;
-    padding-top: 30px;
-  }
-
-  .image-link {
-    display: inline-block;
-    overflow: hidden;
-    border-radius: 10px;
-    text-decoration: none;
-  }
-  
-  .image-link img {
-    width: 100px;
-    height: 100px;
     object-fit: cover;
-    border-radius: 50%;
-    margin: 11px;
   }
-  .image-link-text {
-    padding-left: 0;
-    margin-top: 0;
-    text-align: center;
-    color: white;
-    
+}
+
+.container {
+  display: flex;
+}
+.application-header {
+  color: #079549;
+  font-size: 34px;
+  padding-left: 70px;
+  margin-bottom: 10px;
+}
+
+.left-content {
+  padding: 55px 0 0;
+  width: 50%;
+}
+
+.right-content {
+  width: 50%;
+  padding: 3rem 0 0 5rem;
+  text-align: right;
+}
+
+.rounded-image {
+  width: 500px;
+  height: 300px;
+  border-top-right-radius: 170px;
+  border-bottom-left-radius: 170px;
+  overflow: hidden;
+}
+
+.main {
+  background-color: #079549;
+  color: white;
+  padding: 0 4rem;
+  top: -50px;
+  z-index: -1;
+  position: relative;
+}
+.owe-slider-menu-card {
+  background-color: white !important;
+}
+
+.card-container {
+  display: flex;
+  overflow-x: auto;
+}
+
+.card-list {
+  width: 100%;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 1fr 1fr;
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr 1fr;
   }
+  @media (min-width: 992px) {
+    gap: 30px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  @media (min-width: 1600px) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+.helpful-tips {
+  margin: 0 0 5rem 0;
+}
+.application-container {
+  display: flex;
+  overflow: hidden;
+}
+
+.application-section-1 {
+  background-color: #22b466;
+  height: 370px;
+  border-top-left-radius: 70px;
+  border-bottom-right-radius: 70px;
+  width: 70%;
+  display: inline-block;
+}
+
+.application-section-2-image {
+  height: 370px;
+  border-bottom-left-radius: 70px;
+  margin-left: 14px;
+  width: 100%;
+  object-fit: cover;
+  object-position: -10px 0;
+}
+
+.application-section-2 {
+  width: 30%;
+  display: inline-block;
+}
+
+.application-buttons {
+  padding-left: 50px;
+  padding-top: 30px;
+}
+
+.image-link {
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.image-link img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 11px;
+}
+.image-link-text {
+  padding-left: 0;
+  margin-top: 0;
+  text-align: center;
+  color: white;
+}

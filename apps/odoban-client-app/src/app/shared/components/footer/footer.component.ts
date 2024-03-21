@@ -58,7 +58,7 @@ export class FooterComponent {
         },
         {
           title: 'Tips & Tricks',
-          url: '#',
+          url: '/blog',
         },
         {
           title: 'Press Release',
