@@ -34,8 +34,8 @@ const routes: Routes = [
   { path: 'scents', component: ScentPageComponent },
   { path: 'scent-landing', component: ScentLandingPageComponent },
   { path: 'application-landing', component: ApplicationLandingComponent },
-  { path: 'blog', component: BlogPageComponent },
   { path: 'spray', component: SprayPageComponent },
+  { path: 'blog', component: BlogPageComponent },
   { path: 'contact-us', component: ContactUsComponent },
   { path: '**', component: PageNotFoundComponent },
 ];

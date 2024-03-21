@@ -12,6 +12,7 @@ export class HeaderComponent implements OnInit {
   megaMenu: MegaMenuItem[] = [
     {
       label: 'Products',
+      url: '/product-home',
       items: [
         {
           label: 'All Products',
@@ -109,10 +110,12 @@ export class HeaderComponent implements OnInit {
     },
     {
       label: 'Learn',
+      url: '/blog',
       items: [
         {
           label: 'Tips & Tricks',
           img: 'http://localhost:4200/assets/learn-1.png',
+          url: '/blog',
         },
         {
           label: 'Community',
