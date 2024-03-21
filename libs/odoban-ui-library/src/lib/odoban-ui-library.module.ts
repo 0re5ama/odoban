@@ -32,6 +32,14 @@ import { DropdownModule } from 'primeng/dropdown';
 import { InputBarComponent } from './input-bar/input-bar.component';
 import { SidebarComponent } from './sidebar/sidebar.component';
 import { FilterSidebarComponent } from './filter-sidebar/filter-sidebar.component';
+import { PaginatorModule } from 'primeng/paginator';
+import { FilterHeroComponent } from './filter-hero/filter-hero.component';
+import { ProductImageCardComponent } from './product-image-card/product-image-card.component';
+import { FormWizardComponent } from './form-wizard/form-wizard.component';
+import { ReviewFormComponent } from './review-form/review-form.component';
+import { StepsModule } from 'primeng/steps';
+import { ToastModule } from 'primeng/toast';
+import { DialogModule } from 'primeng/dialog';
 import { InputTextComponent } from './form/input-text/input-text.component';
 import { InputTextAreaComponent } from './form/input-text-area/input-text-area.component';
 import { InputTextareaModule } from 'primeng/inputtextarea';
@@ -54,6 +62,9 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     DropdownModule,
     MegaMenuModule,
     SidebarModule,
+    PaginatorModule,
+    StepsModule,
+    ToastModule,
     InputTextModule,
     InputTextareaModule,
   ],
@@ -61,6 +72,7 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     SearchBarComponent,
     ButtonComponent,
     ProductCardComponent,
+    ProductImageCardComponent,
     CarouselComponent,
     InfoCoupleCardsComponent,
     TitleTextCardComponent,
@@ -76,6 +88,9 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     InputBarComponent,
     SidebarComponent,
     FilterSidebarComponent,
+    FilterHeroComponent,
+    FormWizardComponent,
+    ReviewFormComponent,
     InputTextComponent,
     InputTextAreaComponent,
   ],
@@ -83,6 +98,7 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     SearchBarComponent,
     ButtonComponent,
     ProductCardComponent,
+    ProductImageCardComponent,
     CarouselComponent,
     InfoCoupleCardsComponent,
     TitleTextCardComponent,
@@ -96,9 +112,14 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     InputBarComponent,
     SidebarComponent,
     FilterSidebarComponent,
+    FilterHeroComponent,
     ImageCardComponent,
     SidebarModule,
     MegaMenuModule,
+    PaginatorModule,
+    FormWizardComponent,
+    ReviewFormComponent,
+    DialogModule,
     InputTextComponent,
     InputTextAreaComponent,
   ],

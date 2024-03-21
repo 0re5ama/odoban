@@ -40,7 +40,7 @@
     }
   }
 }
-.scent-container {
+.inner-container {
   display: flex;
   margin-bottom: 100px;
   align-items: start;
@@ -82,25 +82,33 @@
     flex-direction: column;
   }
 }
-.scent-cta {
-  margin-bottom: 150px !important;
-  @media (max-width: 560px) {
-    margin-bottom: 50px !important;
-  }
-}
-.cta-banner {
-  max-width: 100%;
-  width: 100%;
-  margin-top: 100px;
-  border-top-right-radius: 358px;
-  border-bottom-left-radius: 358px;
-  @media (max-width: 560px) {
-    margin-top: 50px;
-  }
-}
-.section-title {
-  font-size: 2rem;
+.filter-button {
+  position: relative;
+  padding: 0 20px 15px;
+  margin: 0;
   color: var(--brand);
-  @media (max-width: 768px) {
+  cursor: pointer;
+}
+@layer primeng {
+  .p-paginator {
+    background: transparent;
+    @media (max-width: 767px) {
+      padding: 0.5rem 0;
+    }
+    .p-dropdown {
+      display: none;
+    }
+    .p-paginator-pages .p-paginator-page.p-highlight {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: var(--white);
+    }
+    .p-paginator-pages .p-paginator-page {
+      background-color: transparent;
+      border: 0 none;
+      color: var(--text-dark);
+      min-width: 1.75rem;
+      height: 1.75rem;
+    }
   }
 }

@@ -16,10 +16,12 @@ export class HeaderComponent implements OnInit {
         {
           label: 'All Products',
           img: 'http://localhost:4200/assets/product-1.png',
+          url: '/all-products',
         },
         {
           label: 'Sprays',
           img: 'http://localhost:4200/assets/product-3.png',
+          url: '/spray',
         },
         {
           label: 'Gallons',
@@ -41,6 +43,7 @@ export class HeaderComponent implements OnInit {
     },
     {
       label: 'Applications',
+      url: '/application-landing',
       items: [
         {
           label: 'Pet',
@@ -70,30 +73,37 @@ export class HeaderComponent implements OnInit {
     },
     {
       label: 'Scents',
+      url: '/scent-landing',
       items: [
         {
           label: 'Eucalyptus',
           img: 'http://localhost:4200/assets/scent-1.png',
+          url: '/scents',
         },
         {
           label: 'Fresh Linen',
           img: 'http://localhost:4200/assets/scent-2.png',
+          url: '/scents',
         },
         {
           label: 'Lavendar',
           img: 'http://localhost:4200/assets/scent-3.png',
+          url: '/scents',
         },
         {
           label: 'Citrus',
           img: 'http://localhost:4200/assets/scent-4.png',
+          url: '/scents',
         },
         {
           label: 'Cotton Breeze',
           img: 'http://localhost:4200/assets/scent-5.png',
+          url: '/scents',
         },
         {
           label: 'More Scents',
           img: 'http://localhost:4200/assets/scent-6.png',
+          url: '/scents',
         },
       ],
     },
@@ -105,16 +115,19 @@ export class HeaderComponent implements OnInit {
           img: 'http://localhost:4200/assets/learn-1.png',
         },
         {
-          label: 'Comunity',
+          label: 'Community',
           img: 'http://localhost:4200/assets/learn-2.png',
+          url: '/community',
         },
         {
           label: 'Our Story',
           img: 'http://localhost:4200/assets/learn-3.png',
+          url: '/our-story',
         },
         {
           label: 'FAQs',
           img: 'http://localhost:4200/assets/learn-4.png',
+          url: '/faq',
         },
         {
           label: 'Contact Us',
@@ -125,6 +138,7 @@ export class HeaderComponent implements OnInit {
     {
       label: 'Where to Buy?',
       items: [],
+      url: '/where-to-buy',
     },
   ];
 

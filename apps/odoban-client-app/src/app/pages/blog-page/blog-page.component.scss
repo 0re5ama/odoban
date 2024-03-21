@@ -1,0 +1,40 @@
+.blog-list {
+  width: 100%;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 1fr 1fr;
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  @media (min-width: 992px) {
+    gap: 30px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  @media (min-width: 1600px) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
+@layer primeng {
+  .p-paginator {
+    background: transparent;
+    @media (max-width: 767px) {
+      padding: 0.5rem 0;
+    }
+    .p-dropdown {
+      display: none;
+    }
+    .p-paginator-pages .p-paginator-page.p-highlight {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: var(--white);
+    }
+    .p-paginator-pages .p-paginator-page {
+      background-color: transparent;
+      border: 0 none;
+      color: var(--text-dark);
+      min-width: 1.75rem;
+      height: 1.75rem;
+    }
+  }
+}

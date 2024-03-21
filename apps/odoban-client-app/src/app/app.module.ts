@@ -35,6 +35,11 @@ import { ProductDetailsAccordianMenuComponent } from './shared/components/produc
 import { ProductReviewsComponent } from './shared/components/product-reviews/product-reviews.component';
 import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
+import { SprayPageComponent } from './pages/spray-page/spray-page.component';
+import { ScentLandingPageComponent } from './pages/  scent-landing-page/  scent-landing-page.component';
+import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
+import { BlogPageComponent } from './pages/blog-page/blog-page.component';
+import { HelpfulTipsComponent } from './shared/components/helpful-tips/helpful-tips.component';
 import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ContactState } from './store/contact/contact.state';
 
@@ -51,6 +56,7 @@ import { ContactState } from './store/contact/contact.state';
     SecondaryBannerComponent,
     ProductPageComponent,
     HelpfulTipsAndTricksComponent,
+    HelpfulTipsComponent,
     HeaderBannerComponent,
     CommunityPageComponent,
     OdoBanditsPageComponent,
@@ -59,11 +65,15 @@ import { ContactState } from './store/contact/contact.state';
     ProductDetailsTabMenuComponent,
     ProductPageComponent,
     ScentPageComponent,
+    ScentLandingPageComponent,
+    ApplicationLandingComponent,
+    SprayPageComponent,
     AllProductsPageComponent,
     YoutubeSectionComponent,
     ProductHomePageComponent,
     ProductDetailsAccordianMenuComponent,
     ProductReviewsComponent,
+    BlogPageComponent,
     ContactUsComponent,
   ],
   imports: [

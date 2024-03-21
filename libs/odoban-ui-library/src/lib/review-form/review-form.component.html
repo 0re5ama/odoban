@@ -1,0 +1,29 @@
+<div class="review">
+    <div class="review__container px-4 py-4 md:py-8">
+        <div class="review__img">
+            <img src="/assets/products/product-3--eucalyptus.png" />
+        </div>
+        <div class="review__header">
+            <h2 class="mt-0 mr-6 md:mr-0">Review: Ready-To-Use-Spray, Eucalyptus Scents</h2>
+        </div>
+        <div class="review__star pb-6 mb-5">
+            <h3>Click to Rate!</h3>
+            <p-rating [(ngModel)]="value" [cancel]="false"></p-rating>
+        </div>
+        <div class="field">
+            <label for="title">Title</label>
+            <input id="title" class="w-12" type="text" required pInputText />
+        </div>
+        <div class="field">
+            <label for="fullname">Full Name *</label>
+            <input id="fullname" class="w-12" type="text" required pInputText />
+        </div>
+        <div class="field">
+            <label for="review">Review</label>
+            <textarea id="review" class="w-12" required pInputText></textarea>
+        </div>
+        <div class="text-right">
+            <p-button label="Submit"></p-button>
+        </div>
+    </div>
+</div>

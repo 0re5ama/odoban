@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { ProductReviewModel } from '../../models/product-review-model';
 import { ProductService } from '../../../services/products.service';
 
@@ -6,9 +6,10 @@ import { ProductService } from '../../../services/products.service';
   selector: 'odoban-web-experience-product-reviews',
   templateUrl: './product-reviews.component.html',
   styleUrls: ['./product-reviews.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
-export class ProductReviewsComponent implements OnInit{
-  @Input() productId?:string = '';
+export class ProductReviewsComponent implements OnInit {
+  @Input() productId?: string = '';
   reviews: ProductReviewModel[] = [];
   displayedReviews: ProductReviewModel[] = [];
   averageRating = 0;
@@ -24,7 +25,8 @@ export class ProductReviewsComponent implements OnInit{
 
   loadReviews(): void {
     if (this.productId) {
-      const productReviews = this.productService.getProductReviewById(this.productId) || [];
+      const productReviews =
+        this.productService.getProductReviewById(this.productId) || [];
       this.reviews = productReviews;
       this.hasReviews = productReviews.length > 0;
       this.displayedReviews = productReviews.slice(0, this.reviewPageSize);
@@ -51,8 +53,9 @@ export class ProductReviewsComponent implements OnInit{
   canViewMore(): boolean {
     return this.reviewPageIndex + this.reviewPageSize < this.reviews.length;
   }
-
+  visible = false;
   writeReview(): void {
     //logic to write more reviews
+    this.visible = true;
   }
 }
