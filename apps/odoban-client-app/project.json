@@ -17,8 +17,7 @@
         "tsConfig": "apps/odoban-client-app/tsconfig.app.json",
         "assets": [
           "apps/odoban-client-app/src/favicon.ico",
-          "apps/odoban-client-app/src/assets",
-          "apps/odoban-client-app/src/mockServiceWorker.js"
+          "apps/odoban-client-app/src/assets"
         ],
         "styles": ["apps/odoban-client-app/src/styles.scss"],
         "scripts": []
@@ -51,7 +50,14 @@
           "vendorChunk": true,
           "extractLicenses": false,
           "sourceMap": true,
-          "namedChunks": true
+          "namedChunks": true,
+          "assets": [
+            "apps/odoban-client-app/src/favicon.ico",
+            "apps/odoban-client-app/src/assets",
+            "apps/odoban-client-app/src/mockServiceWorker.js",
+            "apps/odoban-client-app/src/mocks/images",
+            "apps/odoban-client-app/src/mocks/data"
+          ]
         }
       },
       "defaultConfiguration": "production"
