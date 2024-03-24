@@ -1,4 +1,11 @@
 import { Component } from '@angular/core';
+import { Select, Store } from '@ngxs/store';
+import { FragranceState } from '../../store/fragrance/fragrance.state';
+import { Observable } from 'rxjs';
+import { Fragrance } from '../../model/fragrance.model';
+import { SliderMenuCardComponentModel, SliderMenuItem } from '@odoban-web-experience/odoban-ui-library';
+import { DomSanitizer } from '@angular/platform-browser';
+import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 
 @Component({
   selector: 'odoban-web-experience-product-home-page',
@@ -27,4 +34,61 @@ export class ProductHomePageComponent {
     { imageUrl: 'assets/waste-button.png', title: 'Waste', link: 'www.google.com' },
 
   ]
+
+  // @ts-ignore
+  @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
+
+  sliderMenu: SliderMenuCardComponentModel = {
+    menuItems: [],
+  };
+
+  constructor(private store: Store, private sanitizer: DomSanitizer) {
+    this.initData();
+    this.setData();
+  }
+
+  initData() {
+    this.store.dispatch(new FragranceActions.FetchAll());
+  }
+
+  setData() {
+    this.fragrances$.subscribe((fragrances: Fragrance[]) => {
+      this.setDataForFragrancesCard(fragrances);
+    });
+  }
+
+  setDataForFragrancesCard(fragrances: Fragrance[]) {
+    const sliderMenuItems: SliderMenuItem[] = fragrances.map(
+      (fragrance: Fragrance) => {
+        const sliderMenuItem: SliderMenuItem = {
+          id: fragrance.fragranceId,
+          label: fragrance.name,
+          description: this.sanitizer.bypassSecurityTrustHtml(
+            fragrance.description ?? ''
+          ),
+          bannerPicture: fragrance.image,
+          categories: [
+            {
+              id: '',
+              imageUrl: 'https://picsum.photos/200',
+            },
+            {
+              id: '',
+              imageUrl: 'https://picsum.photos/200',
+            },
+            {
+              id: '',
+              imageUrl: 'https://picsum.photos/200',
+            },
+          ],
+        };
+        return sliderMenuItem;
+      }
+    );
+
+    this.sliderMenu = {
+      menuItems: sliderMenuItems,
+      productListTitle: 'Available Products',
+    };
+  }
 }

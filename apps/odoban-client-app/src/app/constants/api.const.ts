@@ -1,9 +1,17 @@
 import { environment } from '../../environments/environment';
 
 export class APIConstants {
-  private static basePath = environment.apiUrl + '/catsy';
+  public static rootPath = environment.apiUrl;
+
+  public static basePath = APIConstants.rootPath + '/catsy';
 
   public static fetchFragrancesUrl = APIConstants.basePath + '/fragrances';
 
-  public static fetchContactUrl = APIConstants.basePath + '/contact-page';
+  public static fetchSocialLinksUrl = APIConstants.rootPath + '/social-links';
+
+  public static fetchContactUrl = APIConstants.rootPath + '/contact-page';
+
+  public static fetchFanPageUrl = APIConstants.rootPath + '/fan-page';
+
+  public static fetchCommunityPageUrl = APIConstants.rootPath + '/community-page';
 }
