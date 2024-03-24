@@ -18,4 +18,10 @@ export class APIConstants {
   public static fetchWhereSoldPageUrl = APIConstants.rootPath + '/where-sold-page';
 
   public static fetchMediaPageUrl = APIConstants.rootPath + '/media-page';
+
+  public static fetchScentLandingPageUrl = APIConstants.rootPath + '/scent-landing-page';
+
+  public static fetchApplicationLandingPageUrl = APIConstants.rootPath + '/application-landing-page';
+
+  public static fetchAboutPageUrl = APIConstants.rootPath + '/about-page';
 }
