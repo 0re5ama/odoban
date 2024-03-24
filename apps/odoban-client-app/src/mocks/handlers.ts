@@ -1,20 +1,34 @@
 import { http, HttpResponse } from 'msw';
 
-import * as fetchFragrances from './data/fetch-fragrances.json';
-import * as fetchContactPage from './data/fetch-contact-page.json';
-import * as fetchFanPage from './data/fetch-fan-page.json';
-import * as fetchSocialLinks from './data/fetch-social-links.json';
-import * as fetchCommunityPage from './data/fetch-community-page.json';
-
 export const handlers = [
-  http.get('*/api/catsy/fragrances', () => {
-    return HttpResponse.json(fetchFragrances);
+  http.get('*/uploads/:imageName', async ({ params }) => {
+    const { imageName } = params;
+
+    const imageNameString = Array.isArray(imageName) ? imageName[0] : imageName;
+
+    const buffer = await fetch(`mocks/images/${imageNameString}`).then(
+      (response) => response.arrayBuffer()
+    );
+
+    const contentType = determineContentType(imageNameString);
+
+    return HttpResponse.arrayBuffer(buffer, {
+      headers: {
+        'Content-Type': contentType,
+      },
+    });
   }),
-  http.get('*/api/social-links', () => {
-    return HttpResponse.json(fetchSocialLinks);
+  http.get('*/api/catsy/fragrances', async () => {
+    const data = await fetch(`mocks/data/fetch-fragrances.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
   }),
-  http.get('*/api/contact-page', () => {
-    return HttpResponse.json(fetchContactPage);
+  http.get('*/api/catsy/contact-page', async () => {
+    const data = await fetch(`mocks/data/fetch-contact-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
   }),
   http.get('*/api/fan-page', () => {
     return HttpResponse.json(fetchFanPage);
@@ -23,3 +37,22 @@ export const handlers = [
     return HttpResponse.json(fetchCommunityPage);
   }),
 ];
+
+const determineContentType = (imageName: string) => {
+  const extension = imageName?.split('.')?.pop()?.toLowerCase();
+
+  const contentTypeMap: { [key: string]: string } = {
+    jpg: 'image/jpeg',
+    jpeg: 'image/jpeg',
+    png: 'image/png',
+    gif: 'image/gif',
+    tiff: 'image/tiff',
+    webp: 'image/webp',
+  };
+
+  if (extension && contentTypeMap[extension]) {
+    return contentTypeMap[extension];
+  }
+
+  return 'application/octet-stream';
+};
