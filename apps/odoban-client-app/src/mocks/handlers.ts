@@ -24,17 +24,41 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
-  http.get('*/api/catsy/contact-page', async () => {
+  http.get('*/api/social-links', async () => {
+    const data = await fetch(`mocks/data/fetch-social-links.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/contact-page', async () => {
     const data = await fetch(`mocks/data/fetch-contact-page.json`).then(
       (response) => response.json()
     );
     return HttpResponse.json(data);
   }),
-  http.get('*/api/fan-page', () => {
-    return HttpResponse.json(fetchFanPage);
+  http.get('*/api/fan-page', async () => {
+    const data = await fetch(`mocks/data/fetch-fan-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
   }),
-  http.get('*/api/community-page', () => {
-    return HttpResponse.json(fetchCommunityPage);
+  http.get('*/api/community-page', async () => {
+    const data = await fetch(`mocks/data/fetch-community-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/where-sold-page', async () => {
+    const data = await fetch(`mocks/data/fetch-where-sold-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/media-page', async () => {
+    const data = await fetch(`mocks/data/fetch-media-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
   }),
 ];
 

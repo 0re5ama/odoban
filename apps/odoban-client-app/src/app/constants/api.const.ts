@@ -14,4 +14,8 @@ export class APIConstants {
   public static fetchFanPageUrl = APIConstants.rootPath + '/fan-page';
 
   public static fetchCommunityPageUrl = APIConstants.rootPath + '/community-page';
+
+  public static fetchWhereSoldPageUrl = APIConstants.rootPath + '/where-sold-page';
+
+  public static fetchMediaPageUrl = APIConstants.rootPath + '/media-page';
 }

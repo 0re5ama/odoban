@@ -36,7 +36,7 @@ import { ProductReviewsComponent } from './shared/components/product-reviews/pro
 import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
 import { SprayPageComponent } from './pages/spray-page/spray-page.component';
-import { ScentLandingPageComponent } from './pages/  scent-landing-page/  scent-landing-page.component';
+import { ScentLandingPageComponent } from './pages/scent-landing-page/  scent-landing-page.component';
 import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
 import { BlogPageComponent } from './pages/blog-page/blog-page.component';
 import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
