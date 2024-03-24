@@ -60,6 +60,36 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/scent-landing-page', async () => {
+    const data = await fetch(`mocks/data/fetch-scent-landing-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/application-landing-page', async () => {
+    const data = await fetch(`mocks/data/fetch-application-landing-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/about-page', async () => {
+    const data = await fetch(`mocks/data/fetch-about-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/products-landing-page', async () => {
+    const data = await fetch(`mocks/data/fetch-products-landing-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/faq-page', async () => {
+    const data = await fetch(`mocks/data/fetch-faq-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
 ];
 
 const determineContentType = (imageName: string) => {
