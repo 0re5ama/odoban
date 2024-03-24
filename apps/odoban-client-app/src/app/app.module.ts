@@ -39,6 +39,7 @@ import { SprayPageComponent } from './pages/spray-page/spray-page.component';
 import { ScentLandingPageComponent } from './pages/  scent-landing-page/  scent-landing-page.component';
 import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
 import { BlogPageComponent } from './pages/blog-page/blog-page.component';
+import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
 import { HelpfulTipsComponent } from './shared/components/helpful-tips/helpful-tips.component';
 import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ContactState } from './store/contact/contact.state';
@@ -74,6 +75,7 @@ import { ContactState } from './store/contact/contact.state';
     ProductDetailsAccordianMenuComponent,
     ProductReviewsComponent,
     BlogPageComponent,
+    BlogDetailComponent,
     ContactUsComponent,
   ],
   imports: [
