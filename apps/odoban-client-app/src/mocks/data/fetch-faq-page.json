@@ -6,7 +6,7 @@
       "description": "<p>Need further assistance?<br>Contact our team here.</p>",
       "faqTitle": "Frequently Asked Questions",
       "createdAt": "2024-03-24T23:47:38.915Z",
-      "updatedAt": "2024-03-25T00:17:49.140Z",
+      "updatedAt": "2024-03-25T00:34:33.202Z",
       "publishedAt": "2024-03-25T00:17:49.134Z",
       "headerBannerImage": {
         "data": {
@@ -134,6 +134,13 @@
             }
           }
         ]
+      },
+      "newsletterForm": {
+        "id": 5,
+        "newsletterTitle": "Get product updates, tips & tricks & more!",
+        "nameLabel": "Name",
+        "emailLabel": "Email",
+        "buttonLabel": "Subscribe"
       }
     }
   },
