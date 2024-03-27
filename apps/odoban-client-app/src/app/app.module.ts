@@ -44,6 +44,7 @@ import { HelpfulTipsComponent } from './shared/components/helpful-tips/helpful-t
 import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ContactState } from './store/contact/contact.state';
 import { CommunityState } from './store/community/community.state';
+import { OdoBanditState } from './store/odobandit/odobandit.state';
 
 @NgModule({
   declarations: [
@@ -87,7 +88,7 @@ import { CommunityState } from './store/community/community.state';
     AppRoutingModule,
     HttpClientModule,
     NgxsModule.forRoot(
-      [AppState, FragranceState, ContactState, CommunityState],
+      [AppState, FragranceState, ContactState, CommunityState, OdoBanditState],
       {
         developmentMode: !environment.production,
       }

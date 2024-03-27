@@ -1,41 +1,53 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<div class='banner flex flex-column'>
+<div class="banner flex flex-column">
   <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
-  <div class='odo-bandits-logo-container flex'>
-    <img src='http://localhost:4200/uploads/thumbnail_odo_bandits_logo_40952ab116.png' alt='OdoBandits Logo'>
+  <div class="odo-bandits-logo-container flex">
+    <img
+      [src]="odobandit.pageHeaderBannerLogo.data.attributes.url"
+      [alt]="odobandit.pageHeaderBannerLogo.data.attributes.alternativeText"
+    />
   </div>
 </div>
-<div id='title'>
-  <h3>Fans Who Love OdoBan</h3>
+<div id="title">
+  <h3>{{ odobandit.title }}</h3>
 </div>
-<div id='text'>
-  <p>Welcome! We are happy you are here and want to thank you for being loyal customers. The OdoBandits is a group for
-    OdoBan® enthusiasts and ambassadors to share success stories, pictures, tips & tricks, and just chat about all
-    things clean. You will also have the opportunity to receive early notifications about new products and promotions.
-    We would love your help to spread the word by tagging or hashtagging us in all your OdoBan worthy moments. Most
-    importantly we want you to know we are big fans of YOU! Stay Fresh.</p>
+<div id="text">
+  <p>{{ odobandit.description }}</p>
 </div>
 <div class="card flex justify-content-center">
-  <p-dialog [(visible)]="visible" [modal]="true" [style]="{ width: '80vw' }" [draggable]="false" [resizable]="false">
+  <p-dialog
+    [(visible)]="visible"
+    [modal]="true"
+    [style]="{ width: '80vw' }"
+    [draggable]="false"
+    [resizable]="false"
+  >
     <owe-form-wizard></owe-form-wizard>
   </p-dialog>
 </div>
-<owe-button (click)="showDialog()" label='Become An OdoBandits!' class='odo-bandits-form-button'
-  [styleClass]='"gradient-button"'>
+<owe-button
+  (click)="showDialog()"
+  [label]="odobandit.joinButtonLabel"
+  class="odo-bandits-form-button"
+  [styleClass]="'gradient-button'"
+>
 </owe-button>
-<div class='flex flex-column odo-bandits-feature-container'>
-  <div class='odo-bandits-feature-title'>
-    <h3>OdoBandits of the Month</h3>
+<div class="flex flex-column odo-bandits-feature-container">
+  <div class="odo-bandits-feature-title">
+    <h3>{{ odobandit.fanBoxTitle }}</h3>
   </div>
-  <div class='flex flex-column odo-bandits-feature-profile'>
-    <div class='flex profile-image'>
-      <img src='assets/odo-bandits-feature.png' alt='OdoBandits of the Month'>
+  <div class="flex flex-column odo-bandits-feature-profile">
+    <div class="flex profile-image">
+      <img
+        [src]="odobandit.fanImage.data.attributes.url"
+        alt="OdoBandits of the Month"
+      />
     </div>
-    <h3>Tonja Myles</h3>
-    <p>Louisiana</p>
+    <h3>{{ odobandit.fanName }}</h3>
+    <div [innerHTML]="odobandit.fanDetail"></div>
   </div>
 </div>
-<owe-newsletter></owe-newsletter>
+<owe-newsletter [newsletter]="odobandit.newsletterForm"></owe-newsletter>
 
 <div class="pt-6">
   <odoban-web-experience-footer></odoban-web-experience-footer>
