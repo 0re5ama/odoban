@@ -12,7 +12,6 @@ import { Observable } from 'rxjs';
   encapsulation: ViewEncapsulation.None,
 })
 export class CommunityPageComponent {
-
   // @ts-ignore
   @Select(CommunityState.community) community$: Observable<Community>;
   community = {} as Community;
