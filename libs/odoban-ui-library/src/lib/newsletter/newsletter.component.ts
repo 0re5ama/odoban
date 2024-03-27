@@ -1,5 +1,6 @@
-import { Component, HostListener, OnInit } from '@angular/core';
+import { Component, HostListener, Input, OnInit } from '@angular/core';
 import { FormControl, FormGroup } from '@angular/forms';
+import { NewsletterComponentModel } from './newsletter.component.model';
 
 @Component({
   selector: 'owe-newsletter',
@@ -9,6 +10,8 @@ import { FormControl, FormGroup } from '@angular/forms';
 export class NewsletterComponent implements OnInit {
   newsletterFormGroup: FormGroup | undefined;
   buttonClass = "secondary-button";
+
+  @Input() newsletter: NewsletterComponentModel = {} as NewsletterComponentModel;
 
   ngOnInit() {
     this.newsletterFormGroup = new FormGroup({

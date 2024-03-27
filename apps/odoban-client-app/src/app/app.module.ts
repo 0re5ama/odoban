@@ -43,6 +43,7 @@ import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
 import { HelpfulTipsComponent } from './shared/components/helpful-tips/helpful-tips.component';
 import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ContactState } from './store/contact/contact.state';
+import { CommunityState } from './store/community/community.state';
 
 @NgModule({
   declarations: [
@@ -85,9 +86,12 @@ import { ContactState } from './store/contact/contact.state';
     RouterModule,
     AppRoutingModule,
     HttpClientModule,
-    NgxsModule.forRoot([AppState, FragranceState, ContactState], {
-      developmentMode: !environment.production,
-    }),
+    NgxsModule.forRoot(
+      [AppState, FragranceState, ContactState, CommunityState],
+      {
+        developmentMode: !environment.production,
+      }
+    ),
     NgxsLoggerPluginModule.forRoot(),
     NgxsReduxDevtoolsPluginModule.forRoot(),
     NgxsRouterPluginModule.forRoot(),

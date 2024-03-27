@@ -135,6 +135,7 @@ export class HeaderComponent implements OnInit {
         {
           label: 'Contact Us',
           img: 'http://localhost:4200/assets/learn-5.png',
+          url: '/contact-us',
         },
       ],
     },
