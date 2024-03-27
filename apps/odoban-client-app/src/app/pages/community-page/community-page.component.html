@@ -1,5 +1,7 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+<odoban-web-experience-header-banner
+  [src]="community.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
 <div class="couple-cards">
   {{ community.coupleCardTitle }}
   <img [src]="community.coupleCardImage.data.attributes.url" />

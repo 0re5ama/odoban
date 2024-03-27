@@ -1,6 +1,8 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <div class="banner flex flex-column">
-  <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+  <odoban-web-experience-header-banner
+    [src]="odobandit.headerBannerImage.data.attributes.url"
+  ></odoban-web-experience-header-banner>
   <div class="odo-bandits-logo-container flex">
     <img
       [src]="odobandit.pageHeaderBannerLogo.data.attributes.url"
