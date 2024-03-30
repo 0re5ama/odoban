@@ -1,23 +1,23 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <div class="flex flex-column header-banner-container">
-  <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+  <odoban-web-experience-header-banner
+    [src]="odoShow.headerBannerImage.data.attributes.url"
+  ></odoban-web-experience-header-banner>
   <div class="flex odo-show-logo-container">
-    <img src="assets/odo-show-logo.png" alt="OdoShow Logo" />
+    <img
+      [src]="odoShow.pageHeaderBannerLogo.data.attributes.url"
+      alt="OdoShow Logo"
+    />
   </div>
 </div>
 <div class="title-text">
-  <h3>Welcome to the OdoShow</h3>
-  <p>
-    Cleaning nerds, unite! The OdoShow is real cleaning talk and tips. It’s fun,
-    helpful, and a little silly. Busting cleaning myths and misconceptions,
-    while offering tips and ideas, witty banter, OdoBan news, and more!
-    Presented by OdoBan, the original odor eliminator since 1980.
-  </p>
+  <h3>{{ odoShow.title }}</h3>
+  <div [innerHTML]="odoShow.description"></div>
 </div>
 <div class="flex odo-show-button">
   <owe-button
     (click)="onWatchOdoShow()"
-    label="Watch The OdoShow"
+    [label]="odoShow.watchMediaButtonLabel"
     [styleClass]="'gradient-button'"
   >
   </owe-button>
@@ -30,12 +30,12 @@
 <div class="flex odo-show-button">
   <owe-button
     (click)="onListenOdoShow()"
-    label="Listen The OdoShow"
+    [label]="odoShow.listenMediaButtonLabel"
     [styleClass]="'gradient-button'"
   >
   </owe-button>
 </div>
-<div class='audio-section pt-6>'>
+<div class="audio-section pt-6>">
   <iframe
     title="OdoShow: Real Cleaning Talk + Tips"
     allowtransparency="true"
@@ -43,13 +43,13 @@
     width="100%"
     scrolling="no"
     data-name="pb-iframe-player"
-    src="https://www.podbean.com/player-v2/?i=ddgd9-6720ba-pbblog-playlist&share=1&download=1&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=episode_page&order=episodic&limit=10&filter=all&ss=a713390a017602015775e868a2cf26b0&btn-skin=7&size=315"
+    [src]="sanitizer.bypassSecurityTrustResourceUrl(url)"
     loading="lazy"
-    allowfullscreen=""></iframe>
+    allowfullscreen=""
+  ></iframe>
 </div>
-<div class='py-8'>
-  <owe-newsletter></owe-newsletter>
+<div [innerHTML]="odoShow.listemMediaIFrame"></div>
+<div class="py-8">
+  <owe-newsletter [newsletter]="odoShow.newsletterForm"></owe-newsletter>
 </div>
 <odoban-web-experience-footer></odoban-web-experience-footer>
-
-

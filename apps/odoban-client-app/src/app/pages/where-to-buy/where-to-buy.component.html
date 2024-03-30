@@ -1,16 +1,23 @@
 <div class="where-to-buy">
   <odoban-web-experience-header></odoban-web-experience-header>
-  <odoban-web-experience-secondary-banner backgroundImage="assets/header-banner.png" overlayText="Where To Buy?"></odoban-web-experience-secondary-banner>
+  <odoban-web-experience-secondary-banner
+    backgroundImage="assets/header-banner.png"
+    overlayText="Where To Buy?"
+  ></odoban-web-experience-secondary-banner>
   <div id="imageGrid">
-    <img *ngFor="let imageUrl of imageUrls" [src]="imageUrl" alt="Image" class="gridItem">
+    <img
+      *ngFor="let imageUrl of imageUrls"
+      [src]="imageUrl"
+      alt="Image"
+      class="gridItem"
+    />
   </div>
-  
+
   <div class="green-background">
-  
-    <h2 class="text-content">Learn More <br> About Our Product</h2>
-  
+    <h2 class="text-content">{{ whereToBuy.footerBannerText }}</h2>
+
+    <img [src]="whereToBuy.footerBannerImage.data.attributes.url" />
   </div>
 </div>
-
 
 <odoban-web-experience-footer></odoban-web-experience-footer>

@@ -19,6 +19,15 @@ export class CommunityPageComponent {
     this.initData();
     this.setData();
   }
+  initData() {
+    this.store.dispatch(new CommunityActions.FetchAll());
+  }
+
+  setData() {
+    this.community$.subscribe((community: Community) => {
+      this.community = community;
+    });
+  }
 
   onOdoBanditsClick() {
     //Route to OdoBandits Page.
@@ -26,15 +35,5 @@ export class CommunityPageComponent {
 
   onOdoShowClick() {
     //Route to OdoBandits Page.
-  }
-
-  initData() {
-    this.store.dispatch(new CommunityActions.FetchAll());
-  }
-
-  setData() {
-    this.community$.subscribe((contact: Community) => {
-      this.community = contact;
-    });
   }
 }

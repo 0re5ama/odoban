@@ -45,6 +45,9 @@ import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ContactState } from './store/contact/contact.state';
 import { CommunityState } from './store/community/community.state';
 import { OdoBanditState } from './store/odobandit/odobandit.state';
+import { OdoShowState } from './store/odoshow/odoshow.state';
+import { FAQState } from './store/faq/faq.state';
+import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
 import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
 
 @NgModule({
@@ -89,7 +92,16 @@ import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
     AppRoutingModule,
     HttpClientModule,
     NgxsModule.forRoot(
-      [AppState, FragranceState, ContactState, CommunityState, OdoBanditState],
+      [
+        AppState,
+        FragranceState,
+        ContactState,
+        CommunityState,
+        OdoBanditState,
+        OdoShowState,
+        FAQState,
+        WhereToBuyState,
+      ],
       {
         developmentMode: !environment.production,
       }

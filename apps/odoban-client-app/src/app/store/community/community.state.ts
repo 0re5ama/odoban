@@ -9,10 +9,10 @@ interface CommunityStateModel {
   community: Community;
 }
 
-const community_STATE_TOKEN = new StateToken<CommunityStateModel>('community');
+const COMMUNITY_STATE_TOKEN = new StateToken<CommunityStateModel>('community');
 
 @State({
-  name: community_STATE_TOKEN,
+  name: COMMUNITY_STATE_TOKEN,
   defaults: {
     community: {} as Community,
   },
