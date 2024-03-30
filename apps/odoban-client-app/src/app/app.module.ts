@@ -45,6 +45,7 @@ import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ContactState } from './store/contact/contact.state';
 import { CommunityState } from './store/community/community.state';
 import { OdoBanditState } from './store/odobandit/odobandit.state';
+import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
 
 @NgModule({
   declarations: [
@@ -97,7 +98,11 @@ import { OdoBanditState } from './store/odobandit/odobandit.state';
     NgxsReduxDevtoolsPluginModule.forRoot(),
     NgxsRouterPluginModule.forRoot(),
     OdobanUiLibraryModule,
+    RecaptchaV3Module,
   ],
   bootstrap: [AppComponent],
+  providers: [
+    { provide: RECAPTCHA_V3_SITE_KEY, useValue: "6LfKLKgpAAAAAAT71OMrsapJJsnGzWwjeRN067f1" },
+  ]
 })
 export class AppModule {}
