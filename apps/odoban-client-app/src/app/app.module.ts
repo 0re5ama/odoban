@@ -47,6 +47,7 @@ import { CommunityState } from './store/community/community.state';
 import { OdoBanditState } from './store/odobandit/odobandit.state';
 import { OdoShowState } from './store/odoshow/odoshow.state';
 import { FAQState } from './store/faq/faq.state';
+import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
 
 @NgModule({
   declarations: [
@@ -98,6 +99,7 @@ import { FAQState } from './store/faq/faq.state';
         OdoBanditState,
         OdoShowState,
         FAQState,
+        WhereToBuyState,
       ],
       {
         developmentMode: !environment.production,
