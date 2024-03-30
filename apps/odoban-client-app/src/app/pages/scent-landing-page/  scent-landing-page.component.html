@@ -3,10 +3,10 @@
 
 <div class="owe-container">
     <div class="item-links pt-3 pb-3 md:pb-8">
-        <a *ngFor="let application of applications" href="{{application.link}}" class="item-link text-center">
-            <img src="{{application.imageUrl}}" alt="Clickable Image">
-            <p class="image-link-text" [ngStyle]="{'color': application.bgColor || '#079549'}">
-                {{application.title}}</p>
+        <a *ngFor="let fragrance of fragrances" href="#" class="item-link text-center">
+            <img src="{{fragrance.icon.data?.attributes?.url || '/assets/default.png'}}" alt="Clickable asdf" />
+            <p class="image-link-text" [ngStyle]="{'color': fragrance.color || '#079549'}">
+                {{fragrance.name}}</p>
         </a>
     </div>
     <h3 class="section-title">Suggested Products</h3>

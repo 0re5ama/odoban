@@ -1,3 +1,4 @@
+import { ImageModel } from './image.model';
 import { ResponseModel } from './response.model';
 
 export interface FetchFragrancesResponseModel
@@ -15,6 +16,6 @@ export interface Fragrance {
   fragranceId: string;
   color: string;
   description: string;
-  image: string;
-  icon: string;
+  image: ImageModel;
+  icon: ImageModel;
 }

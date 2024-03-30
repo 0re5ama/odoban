@@ -4,6 +4,10 @@ import {
   CarouselComponentModel,
   CarouselOption,
 } from '@odoban-web-experience/odoban-ui-library';
+import { Select, Store } from '@ngxs/store';
+import { Fragrance } from '../../model/fragrance.model';
+import * as FragranceActions from '../../store/fragrance/fragrance.actions';
+import { FragranceState } from '../../store/fragrance/fragrance.state';
 
 @Component({
   selector: 'odoban-web-experience---scent-landing-page',
@@ -11,6 +15,23 @@ import {
   styleUrl: './  scent-landing-page.component.scss',
 })
 export class ScentLandingPageComponent {
+  // @ts-ignore
+  @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
+  fragrances = [] as Fragrance[];
+  constructor(private store: Store) {
+    this.initData();
+    this.setData();
+  }
+  initData() {
+    this.store.dispatch(new FragranceActions.FetchAll());
+  }
+
+  setData() {
+    this.fragrances$.subscribe((fragrances: Fragrance[]) => {
+      this.fragrances = fragrances;
+    });
+  }
+
   applications = [
     {
       imageUrl: 'assets/scent-1.png',

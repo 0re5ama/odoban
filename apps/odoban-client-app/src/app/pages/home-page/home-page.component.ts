@@ -150,7 +150,7 @@ export class HomePageComponent {
           description: this.sanitizer.bypassSecurityTrustHtml(
             fragrance.description ?? ''
           ),
-          bannerPicture: fragrance.image,
+          bannerPicture: fragrance.image.data.attributes.url,
           categories: [
             {
               id: '',
