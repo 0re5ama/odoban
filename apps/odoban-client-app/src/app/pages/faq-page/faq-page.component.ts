@@ -1,5 +1,9 @@
 import { Component } from '@angular/core';
 import { AccordionComponentModel } from 'libs/odoban-ui-library/src/lib/accordion/accordion.component.model';
+import { FAQ, FAQModel } from '../../model/faq.model';
+import { Select, Store } from '@ngxs/store';
+import * as FAQActions from '../../store/faq/faq.actions';
+import { FAQState } from '../../store/faq/faq.state';
 
 @Component({
   selector: 'odoban-web-experience-faq-page',
@@ -7,30 +11,30 @@ import { AccordionComponentModel } from 'libs/odoban-ui-library/src/lib/accordio
   styleUrls: ['./faq-page.component.scss'],
 })
 export class FaqPageComponent {
-  faqs: AccordionComponentModel[] = [
-    {
-      header: 'How do you mix OdoBan to make the Air Freshener dilution like in the Ready-to-Use spray bottle?',
-      content: 'The ratio to make the OdoBan air freshener dilution is 5:1 or 22 oz. / gallon. Let’s say you want to make a 1 quart bottle. First, add 5-1/2 oz. of OdoBan concentrate. Then, fill the bottle with 26-1/2 oz. of water. This will make a quart bottle or 32 oz. Below is a mixing chart for other bottle sizes at the air freshener dilution ratio.'
-    },
-    {
-      header: 'I’m not sure what dilution ratio to use when the instructions are given in a range?',
-      content: 'The ratio to make the OdoBan air freshener dilution is 5:1 or 22 oz. / gallon. Let’s say you want to make a 1 quart bottle. First, add 5-1/2 oz. of OdoBan concentrate. Then, fill the bottle with 26-1/2 oz. of water. This will make a quart bottle or 32 oz. Below is a mixing chart for other bottle sizes at the air freshener dilution ratio.'
-    },
-    {
-      header: 'How do you mix OdoBan to make the Air Freshener dilution like in the Ready-to-Use spray bottle?',
-      content: 'The ratio to make the OdoBan air freshener dilution is 5:1 or 22 oz. / gallon. Let’s say you want to make a 1 quart bottle. First, add 5-1/2 oz. of OdoBan concentrate. Then, fill the bottle with 26-1/2 oz. of water. This will make a quart bottle or 32 oz. Below is a mixing chart for other bottle sizes at the air freshener dilution ratio.'
-    },
-    {
-      header: 'How do you mix OdoBan to make the Air Freshener dilution like in the Ready-to-Use spray bottle?',
-      content: 'The ratio to make the OdoBan air freshener dilution is 5:1 or 22 oz. / gallon. Let’s say you want to make a 1 quart bottle. First, add 5-1/2 oz. of OdoBan concentrate. Then, fill the bottle with 26-1/2 oz. of water. This will make a quart bottle or 32 oz. Below is a mixing chart for other bottle sizes at the air freshener dilution ratio.'
-    },
-    {
-      header: 'How do you mix OdoBan to make the Air Freshener dilution like in the Ready-to-Use spray bottle?',
-      content: 'The ratio to make the OdoBan air freshener dilution is 5:1 or 22 oz. / gallon. Let’s say you want to make a 1 quart bottle. First, add 5-1/2 oz. of OdoBan concentrate. Then, fill the bottle with 26-1/2 oz. of water. This will make a quart bottle or 32 oz. Below is a mixing chart for other bottle sizes at the air freshener dilution ratio.'
-    },
-    {
-      header: 'How do you mix OdoBan to make the Air Freshener dilution like in the Ready-to-Use spray bottle?',
-      content: 'The ratio to make the OdoBan air freshener dilution is 5:1 or 22 oz. / gallon. Let’s say you want to make a 1 quart bottle. First, add 5-1/2 oz. of OdoBan concentrate. Then, fill the bottle with 26-1/2 oz. of water. This will make a quart bottle or 32 oz. Below is a mixing chart for other bottle sizes at the air freshener dilution ratio.'
-    }
-  ];
+  // @ts-ignore
+  @Select(FAQState.faq) faq$: Observable<FAQ>;
+  faq = {} as FAQ;
+  constructor(private store: Store) {
+    this.initData();
+    this.setData();
+  }
+  initData() {
+    this.store.dispatch(new FAQActions.FetchAll());
+  }
+
+  setData() {
+    this.faq$.subscribe((faq: FAQ) => {
+      this.faq = faq;
+      this.faqs = faq.faqs.data.map(this.accordionMap);
+    });
+  }
+
+  accordionMap(faqItem: FAQModel): AccordionComponentModel {
+    return {
+      header: faqItem.attributes.title,
+      content: faqItem.attributes.description,
+    };
+  }
+
+  faqs: AccordionComponentModel[] = [];
 }

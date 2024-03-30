@@ -46,6 +46,7 @@ import { ContactState } from './store/contact/contact.state';
 import { CommunityState } from './store/community/community.state';
 import { OdoBanditState } from './store/odobandit/odobandit.state';
 import { OdoShowState } from './store/odoshow/odoshow.state';
+import { FAQState } from './store/faq/faq.state';
 
 @NgModule({
   declarations: [
@@ -96,6 +97,7 @@ import { OdoShowState } from './store/odoshow/odoshow.state';
         CommunityState,
         OdoBanditState,
         OdoShowState,
+        FAQState,
       ],
       {
         developmentMode: !environment.production,
