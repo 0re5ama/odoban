@@ -36,7 +36,7 @@
               "maximumError": "900kb"
             }
           ],
-          "outputHashing": "all",
+          "outputHashing": "none",
           "fileReplacements": [
             {
               "replace": "apps/odoban-client-app/src/environments/environment.ts",
