@@ -24,8 +24,50 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/catsy/applications', async () => {
+    const data = await fetch(`mocks/data/fetch-applications.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/where-solds', async () => {
+    const data = await fetch(`mocks/data/fetch-where-solds.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/main-categories', async () => {
+    const data = await fetch(`mocks/data/fetch-main-categories.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/types', async () => {
+    const data = await fetch(`mocks/data/fetch-types.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/labels', async () => {
+    const data = await fetch(`mocks/data/fetch-labels.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/product-benefits', async () => {
+    const data = await fetch(`mocks/data/fetch-product-benefits.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
   http.get('*/api/social-links', async () => {
     const data = await fetch(`mocks/data/fetch-social-links.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/posts', async () => {
+    const data = await fetch(`mocks/data/fetch-posts.json`).then(
       (response) => response.json()
     );
     return HttpResponse.json(data);
@@ -96,8 +138,20 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
-  http.get('*/api/posts', async () => {
-    const data = await fetch(`mocks/data/fetch-posts.json`).then(
+  http.get('*/api/home-page', async () => {
+    const data = await fetch(`mocks/data/fetch-home-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/applications-page', async () => {
+    const data = await fetch(`mocks/data/fetch-applications-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/main-categories-page', async () => {
+    const data = await fetch(`mocks/data/fetch-main-categories-page.json`).then(
       (response) => response.json()
     );
     return HttpResponse.json(data);
