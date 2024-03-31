@@ -1,0 +1,288 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "attributes": {
+        "title": "Does OdoBan Disinfectant kill  Coronavirus?",
+        "content": "<p>Test</p>",
+        "slug": "does-odoban-disinfectant-kill-coronavirus",
+        "createdAt": "2024-03-31T01:36:08.878Z",
+        "updatedAt": "2024-03-31T01:36:20.636Z",
+        "publishedAt": "2024-03-31T01:36:20.633Z",
+        "coverImage": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "ODOB_002_22-32 1.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 1728,
+              "height": 716,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_ODOB_002_22-32 1.png",
+                  "hash": "thumbnail_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 245,
+                  "height": 102,
+                  "size": 50.64,
+                  "url": "/uploads/thumbnail_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "small": {
+                  "name": "small_ODOB_002_22-32 1.png",
+                  "hash": "small_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 500,
+                  "height": 207,
+                  "size": 179.04,
+                  "url": "/uploads/small_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "medium": {
+                  "name": "medium_ODOB_002_22-32 1.png",
+                  "hash": "medium_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 750,
+                  "height": 311,
+                  "size": 385.79,
+                  "url": "/uploads/medium_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "large": {
+                  "name": "large_ODOB_002_22-32 1.png",
+                  "hash": "large_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 1000,
+                  "height": 414,
+                  "size": 672.84,
+                  "url": "/uploads/large_ODOB_002_22_32_1_0346c15e6b.png"
+                }
+              },
+              "hash": "ODOB_002_22_32_1_0346c15e6b",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 497.67,
+              "url": "/uploads/ODOB_002_22_32_1_0346c15e6b.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-14T03:17:27.399Z",
+              "updatedAt": "2024-03-31T01:35:57.944Z"
+            }
+          }
+        },
+        "categories": {
+          "data": [
+            {
+              "id": 2,
+              "attributes": {
+                "name": "Fabric Stains",
+                "createdAt": "2024-03-31T01:34:25.703Z",
+                "updatedAt": "2024-03-31T01:34:26.481Z",
+                "publishedAt": "2024-03-31T01:34:26.476Z"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "title": "How to  remove smoke out of your vehicle?",
+        "content": "<p>Test2</p>",
+        "slug": "how-to-remove-smoke-out of-your-vehicle",
+        "createdAt": "2024-03-31T01:37:37.664Z",
+        "updatedAt": "2024-03-31T01:37:45.415Z",
+        "publishedAt": "2024-03-31T01:37:45.410Z",
+        "coverImage": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "ODOB_002_22-32 1.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 1728,
+              "height": 716,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_ODOB_002_22-32 1.png",
+                  "hash": "thumbnail_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 245,
+                  "height": 102,
+                  "size": 50.64,
+                  "url": "/uploads/thumbnail_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "small": {
+                  "name": "small_ODOB_002_22-32 1.png",
+                  "hash": "small_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 500,
+                  "height": 207,
+                  "size": 179.04,
+                  "url": "/uploads/small_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "medium": {
+                  "name": "medium_ODOB_002_22-32 1.png",
+                  "hash": "medium_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 750,
+                  "height": 311,
+                  "size": 385.79,
+                  "url": "/uploads/medium_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "large": {
+                  "name": "large_ODOB_002_22-32 1.png",
+                  "hash": "large_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 1000,
+                  "height": 414,
+                  "size": 672.84,
+                  "url": "/uploads/large_ODOB_002_22_32_1_0346c15e6b.png"
+                }
+              },
+              "hash": "ODOB_002_22_32_1_0346c15e6b",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 497.67,
+              "url": "/uploads/ODOB_002_22_32_1_0346c15e6b.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-14T03:17:27.399Z",
+              "updatedAt": "2024-03-31T01:35:57.944Z"
+            }
+          }
+        },
+        "categories": {
+          "data": [
+            {
+              "id": 3,
+              "attributes": {
+                "name": "Kitchen Odors",
+                "createdAt": "2024-03-31T01:34:39.917Z",
+                "updatedAt": "2024-03-31T01:34:40.930Z",
+                "publishedAt": "2024-03-31T01:34:40.927Z"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "title": "How to clean kitchen counter top?",
+        "content": "<p>gfgdf</p>",
+        "slug": "how-to-clean-kitchen-counter-top",
+        "createdAt": "2024-03-31T01:38:43.531Z",
+        "updatedAt": "2024-03-31T01:38:44.923Z",
+        "publishedAt": "2024-03-31T01:38:44.920Z",
+        "coverImage": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "ODOB_002_22-32 1.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 1728,
+              "height": 716,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_ODOB_002_22-32 1.png",
+                  "hash": "thumbnail_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 245,
+                  "height": 102,
+                  "size": 50.64,
+                  "url": "/uploads/thumbnail_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "small": {
+                  "name": "small_ODOB_002_22-32 1.png",
+                  "hash": "small_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 500,
+                  "height": 207,
+                  "size": 179.04,
+                  "url": "/uploads/small_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "medium": {
+                  "name": "medium_ODOB_002_22-32 1.png",
+                  "hash": "medium_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 750,
+                  "height": 311,
+                  "size": 385.79,
+                  "url": "/uploads/medium_ODOB_002_22_32_1_0346c15e6b.png"
+                },
+                "large": {
+                  "name": "large_ODOB_002_22-32 1.png",
+                  "hash": "large_ODOB_002_22_32_1_0346c15e6b",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 1000,
+                  "height": 414,
+                  "size": 672.84,
+                  "url": "/uploads/large_ODOB_002_22_32_1_0346c15e6b.png"
+                }
+              },
+              "hash": "ODOB_002_22_32_1_0346c15e6b",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 497.67,
+              "url": "/uploads/ODOB_002_22_32_1_0346c15e6b.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-14T03:17:27.399Z",
+              "updatedAt": "2024-03-31T01:35:57.944Z"
+            }
+          }
+        },
+        "categories": {
+          "data": [
+            {
+              "id": 1,
+              "attributes": {
+                "name": "Mold & Mildew",
+                "createdAt": "2024-03-31T01:33:55.819Z",
+                "updatedAt": "2024-03-31T01:34:06.084Z",
+                "publishedAt": "2024-03-31T01:34:06.082Z"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 25,
+      "pageCount": 1,
+      "total": 3
+    }
+  }
+}

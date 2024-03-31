@@ -30,4 +30,6 @@ export class APIConstants {
   public static fetchFAQPageUrl = APIConstants.rootPath + '/faq-page';
 
   public static fetchScentPageUrl = APIConstants.rootPath + '/scent-page';
+
+  public static fetchPostsUrl = APIConstants.rootPath + '/posts';
 }

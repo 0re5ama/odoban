@@ -96,6 +96,12 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/posts', async () => {
+    const data = await fetch(`mocks/data/fetch-posts.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
 ];
 
 const determineContentType = (imageName: string) => {
