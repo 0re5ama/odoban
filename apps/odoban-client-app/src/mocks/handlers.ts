@@ -90,6 +90,12 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/scent-page', async () => {
+    const data = await fetch(`mocks/data/fetch-scent-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
 ];
 
 const determineContentType = (imageName: string) => {

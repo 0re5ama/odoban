@@ -3,7 +3,7 @@
     "id": 1,
     "attributes": {
       "createdAt": "2024-03-24T20:16:32.984Z",
-      "updatedAt": "2024-03-24T20:16:44.342Z",
+      "updatedAt": "2024-03-31T01:17:01.915Z",
       "publishedAt": "2024-03-24T20:16:44.337Z",
       "headerBannerImage": {
         "data": {
@@ -76,6 +76,7 @@
       "productSlider": {
         "id": 5,
         "sectionLabel": "Our Products",
+        "allProductsLabel": "All Products",
         "allProductsImage": {
           "data": {
             "id": 1,

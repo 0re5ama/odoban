@@ -10,7 +10,7 @@
       "scentsTitle": "Scents",
       "scentsButtonLabel": "LearnMore",
       "createdAt": "2024-03-24T22:45:07.780Z",
-      "updatedAt": "2024-03-24T22:45:09.432Z",
+      "updatedAt": "2024-03-31T01:44:34.149Z",
       "publishedAt": "2024-03-24T22:45:09.425Z",
       "headerBannerImage": {
         "data": {
@@ -83,6 +83,7 @@
       "productSlider": {
         "id": 6,
         "sectionLabel": "Our Products",
+        "allProductsLabel": "All Products",
         "allProductsImage": {
           "data": {
             "id": 1,
@@ -194,23 +195,7 @@
             "provider": "local",
             "provider_metadata": null,
             "createdAt": "2024-03-24T22:44:12.310Z",
-            "updatedAt": "2024-03-24T22:44:12.310Z",
-            "related": [
-              {
-                "__type": "api::products-landing-page.products-landing-page",
-                "id": 1,
-                "applicationsTitle": "Applications",
-                "applicationsDetailTitleOne": "About Our Products",
-                "applicationsDetailTextOne": "<p>When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus.</p>",
-                "applicationsDetailTitleTwo": "What is the Use?",
-                "applicationsDetailTextTwo": "<p>When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus. When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus.</p>",
-                "scentsTitle": "Scents",
-                "scentsButtonLabel": "LearnMore",
-                "createdAt": "2024-03-24T22:45:07.780Z",
-                "updatedAt": "2024-03-24T22:45:09.432Z",
-                "publishedAt": "2024-03-24T22:45:09.425Z"
-              }
-            ]
+            "updatedAt": "2024-03-24T22:44:12.310Z"
           }
         }
       },
@@ -258,6 +243,41 @@
             "createdAt": "2024-03-24T22:41:53.507Z",
             "updatedAt": "2024-03-24T22:41:53.507Z"
           }
+        }
+      },
+      "blog": {
+        "id": 1,
+        "sectionLabel": "Helpful Tips & Tricks",
+        "postCategories": {
+          "data": [
+            {
+              "id": 2,
+              "attributes": {
+                "name": "Fabric Stains",
+                "createdAt": "2024-03-31T01:34:25.703Z",
+                "updatedAt": "2024-03-31T01:34:26.481Z",
+                "publishedAt": "2024-03-31T01:34:26.476Z"
+              }
+            },
+            {
+              "id": 3,
+              "attributes": {
+                "name": "Kitchen Odors",
+                "createdAt": "2024-03-31T01:34:39.917Z",
+                "updatedAt": "2024-03-31T01:34:40.930Z",
+                "publishedAt": "2024-03-31T01:34:40.927Z"
+              }
+            },
+            {
+              "id": 1,
+              "attributes": {
+                "name": "Mold & Mildew",
+                "createdAt": "2024-03-31T01:33:55.819Z",
+                "updatedAt": "2024-03-31T01:34:06.084Z",
+                "publishedAt": "2024-03-31T01:34:06.082Z"
+              }
+            }
+          ]
         }
       }
     }

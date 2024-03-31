@@ -39,7 +39,7 @@ export class ContactUsComponent{
   }
 
   setData() {
-    this.contact$.subscribe((contact: Contact) => {
+    this.contact$.pipe().subscribe((contact: Contact) => {
       this.contact = contact;
     });
   }
@@ -52,9 +52,7 @@ export class ContactUsComponent{
       });
       return;
     } else {
-      console.log(this.contactForm.value);
       this.recaptchaV3Service.execute('submitForm').subscribe((token: string) => {
-        // Prepare the form data with the reCAPTCHA token
         const formData = {
           token: token,
           formName: 'contactForm',
@@ -75,12 +73,7 @@ export class ContactUsComponent{
       },
       error: (error) => {
         if (error.error.score) {
-          // If the server returns the score, you could use it to decide what to do
-          // For example, asking the user to try again or perform another action
           console.error(`Submission failed, score was too low: ${error.error.score}`);
-          // Implement additional user feedback based on low score here
-        } else {
-          // Handle other errors
           console.error('Error submitting form', error);
         }
       }

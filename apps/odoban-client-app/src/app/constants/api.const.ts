@@ -28,4 +28,6 @@ export class APIConstants {
   public static fetchProductsLandingPageUrl = APIConstants.rootPath + '/products-landing-page';
 
   public static fetchFAQPageUrl = APIConstants.rootPath + '/faq-page';
+
+  public static fetchScentPageUrl = APIConstants.rootPath + '/scent-page';
 }
