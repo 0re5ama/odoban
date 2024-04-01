@@ -1,19 +1,12 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <div class="flex our-story-header-container">
-  <img
-    class="flex our-story-header-image"
-    src="assets/our-story-header.png"
-    alt="our-story-header"
-  />
+  <img class="flex our-story-header-image" [src]="about.headerBannerImage.data.attributes.url" alt="our-story-header" />
 </div>
 <div class="flex title-container">
   <p class="title">{{ about.pageTitle }}</p>
 </div>
 <div class="flex profile-section-container">
-  <div
-    class="profile-content-container"
-    [innerHTML]="about.entrepreneurDetail"
-  ></div>
+  <div class="profile-content-container" [innerHTML]="about.entrepreneurDetail"></div>
   <div class="flex profile-image-container">
     <img src="assets/our-story-profile.png" alt="profile-image" />
   </div>
@@ -25,131 +18,70 @@
 <div class="flex text-cards-container justify-content-between">
   <div class="flex text-card-container">
     <div class="flex text-card-image-container">
-      <img
-        [src]="about.progressDetailCardOneImage.data.attributes.url"
-        alt="text-card-image"
-      />
+      <img [src]="about.progressDetailCardOneImage.data.attributes.url" alt="text-card-image" />
     </div>
-    <div
-      class="text-card-content"
-      [innerHTML]="about.progressDetailCardOneText"
-    ></div>
+    <div class="text-card-content" [innerHTML]="about.progressDetailCardOneText"></div>
   </div>
   <div class="flex text-card-container" id="text-card-second">
-    <div
-      class="flex text-card-image-container"
-      id="text-card-second--image-container"
-    >
-      <img
-        [src]="about.progressDetailCardTwoImage.data.attributes.url"
-        alt="text-card-image"
-      />
+    <div class="flex text-card-image-container" id="text-card-second--image-container">
+      <img [src]="about.progressDetailCardTwoImage.data.attributes.url" alt="text-card-image" />
     </div>
-    <div
-      class="text-card-content"
-      id="text-card-second--content"
-      [innerHTML]="about.progressDetailCardTwoText"
-    ></div>
+    <div class="text-card-content" id="text-card-second--content" [innerHTML]="about.progressDetailCardTwoText"></div>
   </div>
 </div>
 <div class="flex couple-cards-section">
   <div class="flex couple-card-first">
     <div class="couple-card-first--image-container--first">
-      <img
-        [src]="about.awardDetailCardOneImageOne.data.attributes.url"
-        alt="our-story-couple-card1"
-      />
+      <img [src]="about.awardDetailCardOneImageOne.data.attributes.url" alt="our-story-couple-card1" />
     </div>
     <div [innerHTML]="about.awardDetailCardOneText"></div>
     <div class="couple-card-first--image-container--second" id="">
-      <img
-        [src]="about.awardDetailCardOneImageTwo.data.attributes.url"
-        alt="our-story-couple-card2"
-      />
+      <img [src]="about.awardDetailCardOneImageTwo.data.attributes.url" alt="our-story-couple-card2" />
     </div>
   </div>
   <div class="flex couple-card-second">
     <h3>{{ about.awardDetailCardTwoTitle }}</h3>
     <div [innerHTML]="about.awardDetailCardTwoText"></div>
     <div class="couple-card-second--image-container">
-      <img
-        [src]="about.awardDetailCardTwoImage.data.attributes.url"
-        alt="our-story-couple-card3"
-      />
+      <img [src]="about.awardDetailCardTwoImage.data.attributes.url" alt="our-story-couple-card3" />
     </div>
   </div>
 </div>
 <div class="my-5">
-  <h3 style="text-align: center">
-    Going Green + <br />
-    Environmental Sustainability
+  <h3 style="text-align: center" [innerHTML]="about.goGreenTitle">
   </h3>
 </div>
 <div class="flex align-items-center justify-content-center mb-2 mid-title">
-  <b style="text-align: center">
-    Making effective and environmentally sustainable products is the heart of
-    the OdoBan mission. <br />
-    Here are some ways we’re working towards a better tomorrow:
+  <b style="text-align: center" [innerHTML]="about.goGreenDescription">
   </b>
 </div>
 <div class="sustainability-section">
   <div class="sustainability-tile" id="solar-energy">
-    <h3>SOLAR ENERGY</h3>
-    <p>
-      In 2013, we installed 150KW grid-tied, ground-mounted solar panel array at
-      our headquarters and manufacturing facility in Warner Robins, GA. These
-      panels offset our electrical usage by an estimated 392,000 kWh annually.
-    </p>
+    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardOneTitle"></h3>
+    <p [innerHTML]="about.goGreenCards[0].goGreenCardOneText"></p>
   </div>
   <div class="sustainability-tile" id="aquatic-toxicity">
-    <h3>AQUATIC TOXICITY</h3>
-    <p>
-      We only use surfactants (a cleaning ingredient) that biodegrade readily to
-      non-polluting substances, which helps relieve stress on the environment,
-      especially threats to aquatic life. By avoiding environmentally harmful
-      builders or extreme pH in our formulas, we improve the environmental
-      profile and safety characteristics of our products.
-    </p>
+    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardTwoTitle"></h3>
+    <p [innerHTML]="about.goGreenCards[0].goGreenCardTwoText"></p>
   </div>
   <div class="sustainability-tile" id="packaging">
-    <h3>PACKAGING</h3>
-    <p>
-      Concentrated products use less packaging. Additionally, we’ve phased out
-      PVC packaging and work closely with customers to reduce corrugation
-      without compromising container integrity.
-    </p>
+    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardThreeTitle"></h3>
+    <p [innerHTML]="about.goGreenCards[0].goGreenCardThreeText"></p>
   </div>
   <div class="sustainability-tile" id="phosphorus">
-    <h3>PHOSPHOROUS</h3>
-    <p>
-      Although essential for many biological processes; use of phosphorous
-      compounds such as inorganic phosphates results in increased amounts of
-      phosphorus as pollutants in bodies of water resulting in eutrophication.
-      Eutrophication devastates water ecosystems. That’s why you’ll never find
-      inorganic phosphates in our products.
-    </p>
+    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardFourTitle"></h3>
+    <p [innerHTML]="about.goGreenCards[0].goGreenCardFourText"></p>
   </div>
   <div class="sustainability-tile" id="recycling">
-    <h3>RECYCLING</h3>
-    <p>
-      We recycle manufacturing materials such as corrugated packaging
-      (cardboard), high-density polyethylene (HDPE) and polyethylene
-      terephthalate (PETE) containers. We also promote recycling in the local
-      middle Georgia community where we live and work.
-    </p>
+    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardFiveTitle"></h3>
+    <p [innerHTML]="about.goGreenCards[0].goGreenCardFiveText"></p>
   </div>
   <div class="sustainability-tile" id="nitrogen">
-    <h3>NITROGEN</h3>
-    <p>
-      Although essential for many biological processes; use of nitrogen
-      compounds such as ammonia and monoethanolamine (MEA) is causing dramatic
-      environmental changes, including surface and groundwater pollution and
-      ocean dead zones. Nitrogen compounds are highly toxic to fish and the
-      discharge from wastewater treatment plants must be closely monitored.
-      OdoBan products lead the industry in the development of floor strippers
-      and concentrated laundry detergents without MEA.
-    </p>
+    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardSixTitle"></h3>
+    <p [innerHTML]="about.goGreenCards[0].goGreenCardSixText"></p>
   </div>
 </div>
-<owe-newsletter [newsletter]="about.newsletterForm"></owe-newsletter>
-<!--<odoban-web-experience-footer></odoban-web-experience-footer>-->
+<div class="py-8">
+  <owe-newsletter [newsletter]="about.newsletterForm"></owe-newsletter>
+</div>
+<odoban-web-experience-footer></odoban-web-experience-footer>

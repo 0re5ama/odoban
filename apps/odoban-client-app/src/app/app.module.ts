@@ -50,6 +50,7 @@ import { FAQState } from './store/faq/faq.state';
 import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
 import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
 import { AboutState } from './store/about/about.state';
+import { WhereSoldState } from './store/where-sold/where-sold.state';
 
 @NgModule({
   declarations: [
@@ -103,6 +104,7 @@ import { AboutState } from './store/about/about.state';
         FAQState,
         AboutState,
         WhereToBuyState,
+        WhereSoldState,
       ],
       {
         developmentMode: !environment.production,
