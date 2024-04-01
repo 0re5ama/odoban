@@ -33,9 +33,10 @@ export class FragranceState {
         const state = ctx.getState();
         ctx.setState({
           ...state,
-          fragrances: result.data.map(
-            (fragranceResponseModel) => fragranceResponseModel.attributes
-          ),
+          fragrances: result.data.map((fragranceResponseModel) => ({
+            ...fragranceResponseModel.attributes,
+            fragranceId: fragranceResponseModel.id,
+          })),
         });
       })
     );

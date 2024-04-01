@@ -6,7 +6,7 @@ export interface SliderMenuCardComponentModel {
 }
 
 export interface SliderMenuItem {
-  id: string;
+  id: number;
   label: string;
   description: SafeHtml;
   categories: Category[];

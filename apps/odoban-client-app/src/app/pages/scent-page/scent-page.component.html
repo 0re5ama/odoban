@@ -1,24 +1,38 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-
-<odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+<odoban-web-experience-header-banner
+  [src]="scentPage.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
 <div class="scent-page">
+  <img class="background-art" [src]="scentProductCard.pageBackgroundArt" />
   <div class="scent-container">
     <owe-sidebar [sidebar]="sidebar" [onSelect]="onSelect"></owe-sidebar>
-    <h2 class="md:hidden text-center product-list__title" [ngStyle]="{'color': scentProductCard.bgColor}">
-      {{scentProductCard.title}}</h2>
+    <h2
+      class="md:hidden text-center product-list__title"
+      [ngStyle]="{ color: scentProductCard.bgColor }"
+    >
+      {{ scentProductCard.title }}
+    </h2>
     <div class="product-list">
-      <owe-product-card *ngFor="let product of productOptions" [productCard]="product"></owe-product-card>
+      <owe-product-card
+        *ngFor="let product of productOptions"
+        [productCard]="product"
+      ></owe-product-card>
     </div>
   </div>
   <div class="scent-cta hidden md:block">
-    <owe-title-text-card [titleTextCard]="scentProductCard"></owe-title-text-card>
+    <owe-title-text-card
+      [titleTextCard]="scentProductCard"
+    ></owe-title-text-card>
   </div>
   <div class="owe-container">
     <h3 class="section-title">Suggested Products</h3>
-    <div class=" carousel pt-1 mb-4 md:mb-0">
+    <div class="carousel pt-1 mb-4 md:mb-0">
       <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
     </div>
-    <img src="assets/cta-banner.jpg" class="cta-banner hidden md:block" />
+    <img
+      [src]="scentPage.footerBannerImage.data.attributes.url"
+      class="cta-banner hidden md:block"
+    />
   </div>
 </div>
 <div class="pt-6">

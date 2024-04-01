@@ -49,6 +49,9 @@ import { OdoShowState } from './store/odoshow/odoshow.state';
 import { FAQState } from './store/faq/faq.state';
 import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
 import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
+import { AboutState } from './store/about/about.state';
+import { WhereSoldState } from './store/where-sold/where-sold.state';
+import { ScentState } from './store/scent/scent.state';
 import { ReviewFormComponent } from './shared/components/product-reviews/review-form/review-form.component';
 import { ButtonModule } from 'primeng/button';
 import { InputTextModule } from 'primeng/inputtext';
@@ -106,8 +109,11 @@ import { NewsletterComponent } from './shared/components/newsletter/newsletter.c
         CommunityState,
         OdoBanditState,
         OdoShowState,
+        ScentState,
         FAQState,
+        AboutState,
         WhereToBuyState,
+        WhereSoldState,
       ],
       {
         developmentMode: !environment.production,
