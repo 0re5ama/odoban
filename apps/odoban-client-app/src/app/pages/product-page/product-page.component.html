@@ -19,9 +19,9 @@
         </owe-rating>
       </div>
       <div class="product-description flex flex-column">
-        <p *ngFor="let text of product?.descriptionText">{{ text }}</p>
+        <p *ngFor="let text of product!.descriptionText">{{ text }}</p>
         <ul *ngIf="product?.descriptionBullets">
-          <li *ngFor="let bullet of product?.descriptionBullets">{{ bullet }}</li>
+          <li *ngFor="let bullet of product!.descriptionBullets">{{ bullet }}</li>
         </ul>
       </div>
     </div>
@@ -29,7 +29,7 @@
   <div *ngIf='!(product) || product.scents.length > 1' class="available-scents flex flex-column">
     <h3>Available Scents</h3>
     <div class="scent-options">
-      <div *ngFor="let scent of product?.scents" class="scent-option"
+      <div *ngFor="let scent of product!.scents" class="scent-option"
         [ngClass]="{'selected': scent.label === selectedScent?.label}"
         [ngStyle]="{'background-color': scent.label === selectedScent?.label ? scent.color : '#D9D9D9'}"
         (click)="selectScent(scent)">
@@ -45,6 +45,6 @@
     <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
   </div>
 </div>
-<odoban-web-experience-product-reviews [productId]='product?.id'></odoban-web-experience-product-reviews>
+<odoban-web-experience-product-reviews [productId]='product?.id' [productImageURL]='selectedScent.image'></odoban-web-experience-product-reviews>
 <!--<odoban-web-experience-helpful-tips-and-tricks [cardData]='{imageUrl: "assets/odo-bandits-feature.png"}'></odoban-web-experience-helpful-tips-and-tricks>-->
 <odoban-web-experience-footer></odoban-web-experience-footer>

@@ -1,0 +1,51 @@
+<div class="review">
+  <div class="review__container px-4 py-4 md:py-8">
+    <div class="review__img">
+      <img src="{{productImageURL}}" alt='Product Image'/>
+    </div>
+    <div class="review__header">
+      <h2 class="mt-0 mr-6 md:mr-0">Review: Ready-To-Use-Spray, Eucalyptus Scents</h2>
+    </div>
+    <form [formGroup]='reviewForm'>
+      <div class="review__star pb-6 mb-5">
+        <h3>Click to Rate!</h3>
+        <!--      <p-rating [(ngModel)]="value" [cancel]="false"></p-rating>-->
+        <owe-rating
+          id='rating'
+          formControlName='rating'
+          [isTouched]="reviewForm.controls['title'].touched"
+          [isInvalid]="reviewForm.controls['title'].invalid"></owe-rating>
+      </div>
+      <div class='form-group field'>
+        <label for="title">Title</label>
+        <owe-input-text
+          id='title'
+          formControlName='title'
+          [isTouched]="reviewForm.controls['title'].touched"
+          [isInvalid]="reviewForm.controls['title'].invalid"
+          placeholder="Title"></owe-input-text>
+      </div>
+      <div class='form-group field'>
+        <label for="fullName">Full Name *</label>
+        <owe-input-text
+          id='fullName'
+          formControlName='fullName'
+          [isTouched]="reviewForm.controls['fullName'].touched"
+          [isInvalid]="reviewForm.controls['fullName'].invalid"
+          placeholder="Full Name"></owe-input-text>
+      </div>
+      <div class='form-group field'>
+        <label for="fullName">Full Name *</label>
+        <owe-input-text-area
+          id='review'
+          formControlName='review'
+          [isTouched]="reviewForm.controls['review'].touched"
+          [isInvalid]="reviewForm.controls['review'].invalid"
+          placeholder="Write your review here."></owe-input-text-area>
+      </div>
+      <div class='text-right'>
+        <owe-button (click)="onSubmit()" label='Submit'></owe-button>
+      </div>
+    </form>
+  </div>
+</div>

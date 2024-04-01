@@ -1,0 +1,12 @@
+<div class="card flex">
+<!--  <p-rating [(ngModel)]="value"-->
+<!--            (input)='updateValue($event)'-->
+<!--            [readonly]="readonly"-->
+<!--            [cancel]="false"-->
+<!--            [class]="styleClass"></p-rating>-->
+  <p-rating [ngModel]="value"
+            (onRate)="updateValue($event)"
+            [readonly]="readonly"
+            [cancel]="false"
+            [class]="styleClass"></p-rating>
+</div>

@@ -30,7 +30,14 @@
   <owe-carousel [carouselOptions]="carouselImage"></owe-carousel>
 </div>
 <div>
-  <owe-newsletter></owe-newsletter>
+  <odoban-web-experience-newsletter [newsletter]="{
+  id: '12345',
+  newsletterTitle: 'Get product updates, tips & tricks & more!',
+  nameLabel: 'Name',
+  emailLabel: 'Email Address',
+  buttonLabel: 'Subscribe',
+}
+"></odoban-web-experience-newsletter>
 </div>
 <div class="pt-6">
   <odoban-web-experience-footer></odoban-web-experience-footer>

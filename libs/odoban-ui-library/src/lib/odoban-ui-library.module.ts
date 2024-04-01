@@ -24,7 +24,7 @@ import { TabMenuComponent } from './tab-menu/tab-menu.component';
 import { MegaMenuModule } from 'primeng/megamenu';
 import { SidebarModule } from 'primeng/sidebar';
 import { MegaMenuComponent } from './mega-menu/mega-menu.component';
-import { RatingComponent } from './rating/rating.component';
+import { RatingComponent } from './form/rating/rating.component';
 import { RatingModule } from 'primeng/rating';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { IconsComponent } from './icons/icons.component';
@@ -36,7 +36,6 @@ import { PaginatorModule } from 'primeng/paginator';
 import { FilterHeroComponent } from './filter-hero/filter-hero.component';
 import { ProductImageCardComponent } from './product-image-card/product-image-card.component';
 import { FormWizardComponent } from './form-wizard/form-wizard.component';
-import { ReviewFormComponent } from './review-form/review-form.component';
 import { StepsModule } from 'primeng/steps';
 import { ToastModule } from 'primeng/toast';
 import { DialogModule } from 'primeng/dialog';
@@ -90,7 +89,6 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     FilterSidebarComponent,
     FilterHeroComponent,
     FormWizardComponent,
-    ReviewFormComponent,
     InputTextComponent,
     InputTextAreaComponent,
   ],
@@ -118,7 +116,6 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     MegaMenuModule,
     PaginatorModule,
     FormWizardComponent,
-    ReviewFormComponent,
     DialogModule,
     InputTextComponent,
     InputTextAreaComponent,

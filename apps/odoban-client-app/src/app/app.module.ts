@@ -49,6 +49,11 @@ import { OdoShowState } from './store/odoshow/odoshow.state';
 import { FAQState } from './store/faq/faq.state';
 import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
 import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
+import { ReviewFormComponent } from './shared/components/product-reviews/review-form/review-form.component';
+import { ButtonModule } from 'primeng/button';
+import { InputTextModule } from 'primeng/inputtext';
+import { RatingModule } from 'primeng/rating';
+import { NewsletterComponent } from './shared/components/newsletter/newsletter.component';
 
 @NgModule({
   declarations: [
@@ -83,6 +88,8 @@ import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
     BlogPageComponent,
     BlogDetailComponent,
     ContactUsComponent,
+    ReviewFormComponent,
+    NewsletterComponent,
   ],
   imports: [
     BrowserModule,
@@ -111,10 +118,16 @@ import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
     NgxsRouterPluginModule.forRoot(),
     OdobanUiLibraryModule,
     RecaptchaV3Module,
+    ButtonModule,
+    InputTextModule,
+    RatingModule,
   ],
   bootstrap: [AppComponent],
   providers: [
-    { provide: RECAPTCHA_V3_SITE_KEY, useValue: "6LfKLKgpAAAAAAT71OMrsapJJsnGzWwjeRN067f1" },
-  ]
+    {
+      provide: RECAPTCHA_V3_SITE_KEY,
+      useValue: '6LfKLKgpAAAAAAT71OMrsapJJsnGzWwjeRN067f1',
+    },
+  ],
 })
 export class AppModule {}
