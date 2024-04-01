@@ -13,9 +13,33 @@ export interface FragranceResponseModel {
 
 export interface Fragrance {
   name: string;
-  fragranceId: string;
+  fragranceId: number;
   color: string;
   description: string;
   image: ImageModel;
   icon: ImageModel;
+  products: FetchProductResponseModel;
+}
+
+export interface FetchProductResponseModel {
+  id: number;
+  data: ProductResponseModel[];
+}
+
+export interface ProductResponseModel {
+  id: number;
+  attributes: Product;
+}
+
+export interface Product {
+  title: string;
+  createdAt: string;
+  updatedAt: string;
+  directions: string;
+  faqs: string;
+  productDetails: string;
+  webBullets: string;
+  webCopy: string;
+  familyCode: string;
+  productImage: ImageModel;
 }

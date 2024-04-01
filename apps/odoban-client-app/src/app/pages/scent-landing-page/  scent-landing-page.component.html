@@ -2,19 +2,32 @@
 <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
 
 <div class="owe-container">
-    <div class="item-links pt-3 pb-3 md:pb-8">
-        <a *ngFor="let fragrance of fragrances" href="#" class="item-link text-center">
-            <img src="{{fragrance.icon.data?.attributes?.url || '/assets/default.png'}}" alt="Clickable asdf" />
-            <p class="image-link-text" [ngStyle]="{'color': fragrance.color || '#079549'}">
-                {{fragrance.name}}</p>
-        </a>
-    </div>
-    <h3 class="section-title">Suggested Products</h3>
-    <div class="pt-1 mb-4 md:mb-0">
-        <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
-    </div>
+  <div class="item-links pt-3 pb-3 md:pb-8">
+    <a
+      *ngFor="let fragrance of fragrances"
+      [routerLink]="['/scents', { id: fragrance.fragranceId }]"
+      class="item-link text-center"
+    >
+      <img
+        src="{{
+          fragrance.icon?.data?.attributes?.url || '/assets/default.png'
+        }}"
+        alt="Clickable asdf"
+      />
+      <p
+        class="image-link-text"
+        [ngStyle]="{ color: fragrance.color || '#079549' }"
+      >
+        {{ fragrance.name }}
+      </p>
+    </a>
+  </div>
+  <h3 class="section-title">Suggested Products</h3>
+  <div class="pt-1 mb-4 md:mb-0">
+    <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+  </div>
 </div>
 
 <div class="pt-6">
-    <odoban-web-experience-footer></odoban-web-experience-footer>
+  <odoban-web-experience-footer></odoban-web-experience-footer>
 </div>

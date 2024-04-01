@@ -8,6 +8,12 @@ import {
   SidebarClickHandler,
 } from '@odoban-web-experience/odoban-ui-library';
 import { ScentService } from '../../services/scent.service';
+import { ActivatedRoute, Router } from '@angular/router';
+import { Select, Store } from '@ngxs/store';
+import * as FragranceActions from '../../store/fragrance/fragrance.actions';
+import { Fragrance } from '../../model/fragrance.model';
+import { FragranceState } from '../../store/fragrance/fragrance.state';
+import { Observable } from 'rxjs';
 
 @Component({
   selector: 'odoban-web-experience-scent-page',
@@ -15,7 +21,44 @@ import { ScentService } from '../../services/scent.service';
   styleUrl: './scent-page.component.scss',
 })
 export class ScentPageComponent {
-  constructor(private scentService: ScentService) {}
+  // @ts-ignore
+  @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
+  fragrances = [] as Fragrance[];
+  fragranceId: number = 0;
+
+  constructor(
+    private scentService: ScentService,
+    private route: ActivatedRoute,
+    private router: Router,
+    private store: Store
+  ) {
+    this.initData();
+    this.setData();
+  }
+
+  initData() {
+    this.store.dispatch(new FragranceActions.FetchAll());
+  }
+
+  setData() {
+    const id = this.route.snapshot.paramMap.get('id');
+    this.fragranceId = id ? +id : this.fragrances[0].fragranceId;
+
+    this.fragrances$.subscribe((fragrances: Fragrance[]) => {
+      this.fragrances = fragrances;
+      this.sidebar.options = this.fragrances.map((scent) => ({
+        id: scent.fragranceId,
+        title: scent.name,
+        url: '',
+      }));
+      this.sidebar.activeOption = this.fragranceId;
+      this.sidebar.bgColor =
+        this.fragrances.find((scent) => scent.fragranceId == this.fragranceId)
+          ?.color || '#000';
+      this.onSelect(this.sidebar.activeOption);
+    });
+  }
+
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [
@@ -156,35 +199,30 @@ export class ScentPageComponent {
     bgColor: '',
   };
 
-  ngOnInit(): void {
-    this.sidebar.options = this.scentService.getScents().map((scent) => ({
-      id: scent.id,
-      title: scent.label,
-      url: '',
-    }));
-    this.sidebar.activeOption = 1; // TODO: refactor
-    this.onSelect(1);
-  }
+  ngOnInit(): void {}
 
   onSelect: SidebarClickHandler = (id) => {
-    const scent = this.scentService.getScentById(id);
-    this.productOptions = (scent.products || []).map((prod) => ({
-      imageUrl: prod.image,
-      title: prod.title,
+    this.fragranceId = id;
+    const scent = this.fragrances.find(
+      (scent) => scent.fragranceId == this.fragranceId
+    );
+    this.productOptions = (scent?.products?.data || []).map((prod) => ({
+      imageUrl: prod.attributes.productImage.data.attributes.url,
+      title: prod.attributes.title,
       actionButtonLabel: 'Learn More',
-      bgColor: scent.color,
+      bgColor: scent?.color,
     }));
 
     this.scentProductCard = {
-      title: scent.label,
+      title: scent?.name || '',
       text: [
         'The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.',
         'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus.',
       ],
-      bgImageUrl: scent.bgImageUrl,
-      bgColor: scent.color,
+      bgImageUrl: scent?.image?.data?.attributes?.url || '',
+      bgColor: scent?.color || '',
       fontColor: '#ffffff',
     };
-    this.sidebar.bgColor = scent.color;
+    this.sidebar.bgColor = scent?.color || '';
   };
 }
