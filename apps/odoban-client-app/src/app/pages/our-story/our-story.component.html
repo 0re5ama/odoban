@@ -1,179 +1,154 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<div class='flex our-story-header-container'>
-  <img class='flex our-story-header-image' src='assets/our-story-header.png' alt='our-story-header'>
+<div class="flex our-story-header-container">
+  <img
+    class="flex our-story-header-image"
+    src="assets/our-story-header.png"
+    alt="our-story-header"
+  />
 </div>
-<div class='flex title-container'>
-  <p class='title'>Our Story</p>
+<div class="flex title-container">
+  <p class="title">{{ about.pageTitle }}</p>
 </div>
-<div class=" flex profile-section-container">
-  <div class="profile-content-container">
-    <p>
-      An Entrepreneurial spark was ignited early in Steve Davison’s world. Growing up Steve’s dad was in the intelligence business with the US military and the family moved a lot.
-    </p>
-    <p>
-      While in Berlin while the wall was still up, he looked into East Berlin at a bleak landscape of silent streets, armed guards, dogs and lots of bombed out buildings. This was a stark contrast to the bustling city of West Berlin. “it was like watching a black and white movie to the east and a color movie in West Berlin.
-    </p>
-    <p>
-      At that moment I vowed to take advantage of the opportunities I was given.
-    </p>
-    <p>
-      After living most of his childhood abroad, Steve’s family finally settled in Warner Robins, Georgia. He graduated from local Northside High School, worked in a print shop, and then hired on as a conductor for the Central of Georgia line of Southern Railway.
-    </p>
-    <p>
-      Steve’s entrepreneurial spirit won out. While employed at the railroad, he tried several different businesses.
-    </p>
-    <p>
-      First off was the first detail shop for car dealers in Warner Robins, a car wholesale company, followed by investing in a cabinet business, and then the first Leasing car company called Atlantic Leasing. Needless to say, trying to sell customers on the concept of leasing a car in 1976 was definitely ahead of it’s time.
-    </p>
-    <p>
-      All of those ventures were valuable lessons in the art of business 101. As those different businesses didn’t pan out, Steve opened Mobile Wash of America, the first pressure washing operation in Middle Georgia at the age of twenty four.
-    </p>
-  </div>
+<div class="flex profile-section-container">
+  <div
+    class="profile-content-container"
+    [innerHTML]="about.entrepreneurDetail"
+  ></div>
   <div class="flex profile-image-container">
-    <img src="assets/our-story-profile.png" alt="profile-image">
+    <img src="assets/our-story-profile.png" alt="profile-image" />
   </div>
 </div>
-<div style='background: #0B7A35; color: #FFFFFF' class='history-section'>
-  <h3>The Legend was Born</h3>
-  <p>
-    The Legend was Born
-    Mobile Wash of America found early success and quickly expanded into duct and hood vent cleaning. Chimney cleaning (being a form of a duct) was added at the time.
-  </p>
-  <p>
-    The cleaning business led to expansion of janitorial cleaning which included serving nursing homes. Steve soon had multiple crews serving the middle Georgia area. Business was booming, but the cleaning products they used were difficult to handle.
-  </p>
-  <p>
-    “We had 55 gallon drums of cleaning chemicals that weighed 500-700 pounds. While off loading a drum of degreaser from a tractor trailer by bouncing the drum off the back of the truck onto a tire, the seam split and I got soaked.”
-  </p>
-  <p>
-    This was the Eureka moment.
-  </p>
-  <p>
-    Steve saw an opportunity to do things better. He wondered why a super concentrate could not be made so the same amount of product could be delivered in a five gallon pail.
-  </p>
-  <p>
-    Steve contacted a friend Cory Hammock, a local chemist. The two spent months brainstorming on this concept.
-  </p>
-  <p>
-    The nursing home market needed a product that would get rid of odors from bed pans, soiled bed linen, and Colostomy bag odors. The ‘Cancer smell’ associated with patient rooms was an entire category all unto itself.
-  </p>
-  <p>
-    Many trials testing OdoBan on baby diapers were conducted to test the product. Cory gave Steve the formula to make the first batch and promptly left town. This was before cell phones and answering machines.
-  </p>
-  <p>
-    Steve took the raw materials home and poured them all in his bathtub. After many hours of stirring the materials together, it became apparent the many color variations were not going into solution.
-  </p>
-  <p>
-    Unbeknownst to Steve the raw materials had to be mixed in a specific order. The first raw material had to be added to the second before you added the third, and so on and on.
-  </p>
-  <p>
-    Cory returned after being gone for the weekend and after coaching Steve on the proper technique the first batch of OdoBan was made right here in Warner Robins on American Boulevard.
-  </p>
+<div style="background: #0b7a35; color: #ffffff" class="history-section">
+  <h3>{{ about.historyTitle }}</h3>
+  <div [innerHTML]="about.historyDetail"></div>
 </div>
-<div class='flex text-cards-container justify-content-between'>
-  <div class='flex text-card-container'>
-    <div class='flex text-card-image-container'>
-      <img src='assets/our-story-products.png' alt='text-card-image'>
+<div class="flex text-cards-container justify-content-between">
+  <div class="flex text-card-container">
+    <div class="flex text-card-image-container">
+      <img
+        [src]="about.progressDetailCardOneImage.data.attributes.url"
+        alt="text-card-image"
+      />
     </div>
-    <div class='text-card-content'>
-      <p>
-        After calling on Sam’s Club for several years, they agreed to take a chance on a small company back in 1990. Realizing the potential of OdoBan and knowing you can’t serve two masters, Davison sold his janitorial company and established Clean Control.
-      </p>
-      <p>
-        By 1995, the OdoBan product was carried Nationwide in Sam’s Club which enabled Clean Control to expand with additional products and line extensions.
-      </p>
-      <p>
-        Clean Control has been able to expand and grow to the company it is today because of the willingness of Sam’s/Walmart to take a chance on a small, local manufacturer back in 1991. Only in America! Starting as a small business, the basic philosophy has always been to go one step further.
-      </p>
-      <p>
-        <b>“We didn’t just make a deodorizer, we developed an odor eliminator and disinfectant that cleans. We didn’t just make something to mop up grease, we developed bacterial solutions that would eliminate grease, which was the basis for our bacterial line,”</b> says Davison.
-      </p>
+    <div
+      class="text-card-content"
+      [innerHTML]="about.progressDetailCardOneText"
+    ></div>
+  </div>
+  <div class="flex text-card-container" id="text-card-second">
+    <div
+      class="flex text-card-image-container"
+      id="text-card-second--image-container"
+    >
+      <img
+        [src]="about.progressDetailCardTwoImage.data.attributes.url"
+        alt="text-card-image"
+      />
+    </div>
+    <div
+      class="text-card-content"
+      id="text-card-second--content"
+      [innerHTML]="about.progressDetailCardTwoText"
+    ></div>
+  </div>
+</div>
+<div class="flex couple-cards-section">
+  <div class="flex couple-card-first">
+    <div class="couple-card-first--image-container--first">
+      <img
+        [src]="about.awardDetailCardOneImageOne.data.attributes.url"
+        alt="our-story-couple-card1"
+      />
+    </div>
+    <div [innerHTML]="about.awardDetailCardOneText"></div>
+    <div class="couple-card-first--image-container--second" id="">
+      <img
+        [src]="about.awardDetailCardOneImageTwo.data.attributes.url"
+        alt="our-story-couple-card2"
+      />
     </div>
   </div>
-  <div class='flex text-card-container' id='text-card-second'>
-      <div class='flex text-card-image-container' id='text-card-second--image-container'>
-        <img src='assets/our-story-products.png' alt='text-card-image'>
-      </div>
-    <div class='text-card-content' id='text-card-second--content'>
-      <p>
-        The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting. Thus, Clean Control’s customer base has grown to serve various market segments which, today, includes household consumers as well as wholesale, industrial, commercial, and institutional customers around the globe.
-      </p>
-      <p>
-        This market diversity is a tremendous testament to the quality and effectiveness of Clean Control’s product lines.
-      </p>
-      <p>
-        Davison attributes the company’s ongoing growth to his Christian beliefs as well as his passion to provide innovative products for the industry.
-      </p>
-      <p>
-        Clean Control’s capabilities include manufacturing, sales, shipping, distribution/logistics, marketing, promotional packaging, graphics, POS, and display services for all product lines.
-      </p>
-      <p>
-        In 2013, Clean Control added a 150 kW grid-tied, ground-mounted solar array that produces approximately 80% of its energy usage.
-      </p>
+  <div class="flex couple-card-second">
+    <h3>{{ about.awardDetailCardTwoTitle }}</h3>
+    <div [innerHTML]="about.awardDetailCardTwoText"></div>
+    <div class="couple-card-second--image-container">
+      <img
+        [src]="about.awardDetailCardTwoImage.data.attributes.url"
+        alt="our-story-couple-card3"
+      />
     </div>
   </div>
 </div>
-<div class='flex couple-cards-section'>
-  <div class='flex couple-card-first'>
-    <div class='couple-card-first--image-container--first'>
-      <img src='assets/our-story-couple-card1.png' alt='our-story-couple-card1'>
-    </div>
-    <p>
-      Back to Back! In May of 2017, Clean Control Corporation was recognized as Partner of the Year in the U.S. EPA Safer Choice Program for advancing the goal of chemical safety and continually driving innovation; FOR THE SECOND YEAR IN A ROW! The U.S. EPA Safer Choice label helps consumers easily find products that are safer for people and the environment.
-    </p>
-    <div class='couple-card-first--image-container--second' id=''>
-      <img src='assets/our-story-couple-card2.png' alt='our-story-couple-card2'>
-    </div>
-  </div>
-  <div class='flex couple-card-second'>
-    <h3>American-Crafted Cleaning Products</h3>
-    <p>We’re serious about freshness. That’s why we make the best, American-made cleaners, disinfectants, and odor eliminators on the market. We produce and package OdoBan in small batches, year-round at our facility in Warner Robins, Georgia. As an independently-owned company, we take great pride in what we make. Every OdoBan product is backed by our 100% Satisfaction Guarantee.
-    </p>
-    <p>
-      From our hands to your home, we invite you to “Make Life Fresh”, with OdoBan.
-    </p>
-    <div class='couple-card-second--image-container'>
-      <img src='assets/our-story-couple-card3.png' alt='our-story-couple-card3'>
-    </div>
-
-  </div>
-</div>
-<div class='my-5'>
-  <h3 style='text-align: center;'>
-    Going Green + <br>
+<div class="my-5">
+  <h3 style="text-align: center">
+    Going Green + <br />
     Environmental Sustainability
   </h3>
 </div>
-<div class='flex align-items-center justify-content-center mb-2 mid-title'>
-  <b style='text-align: center;'>
-    Making effective and environmentally sustainable products is the heart of the OdoBan mission. <br>
+<div class="flex align-items-center justify-content-center mb-2 mid-title">
+  <b style="text-align: center">
+    Making effective and environmentally sustainable products is the heart of
+    the OdoBan mission. <br />
     Here are some ways we’re working towards a better tomorrow:
   </b>
 </div>
 <div class="sustainability-section">
   <div class="sustainability-tile" id="solar-energy">
     <h3>SOLAR ENERGY</h3>
-    <p>In 2013, we installed 150KW grid-tied, ground-mounted solar panel array at our headquarters and manufacturing facility in Warner Robins, GA. These panels offset our electrical usage by an estimated 392,000 kWh annually.</p>
+    <p>
+      In 2013, we installed 150KW grid-tied, ground-mounted solar panel array at
+      our headquarters and manufacturing facility in Warner Robins, GA. These
+      panels offset our electrical usage by an estimated 392,000 kWh annually.
+    </p>
   </div>
   <div class="sustainability-tile" id="aquatic-toxicity">
     <h3>AQUATIC TOXICITY</h3>
-    <p>We only use surfactants (a cleaning ingredient) that biodegrade readily to non-polluting substances, which helps relieve stress on the environment, especially threats to aquatic life. By avoiding environmentally harmful builders or extreme pH in our formulas, we improve the environmental profile and safety characteristics of our products.</p>
+    <p>
+      We only use surfactants (a cleaning ingredient) that biodegrade readily to
+      non-polluting substances, which helps relieve stress on the environment,
+      especially threats to aquatic life. By avoiding environmentally harmful
+      builders or extreme pH in our formulas, we improve the environmental
+      profile and safety characteristics of our products.
+    </p>
   </div>
   <div class="sustainability-tile" id="packaging">
     <h3>PACKAGING</h3>
-    <p>Concentrated products use less packaging. Additionally, we’ve phased out PVC packaging and work closely with customers to reduce corrugation without compromising container integrity.</p>
+    <p>
+      Concentrated products use less packaging. Additionally, we’ve phased out
+      PVC packaging and work closely with customers to reduce corrugation
+      without compromising container integrity.
+    </p>
   </div>
   <div class="sustainability-tile" id="phosphorus">
     <h3>PHOSPHOROUS</h3>
-    <p>Although essential for many biological processes; use of phosphorous compounds such as inorganic phosphates results in increased amounts of phosphorus as pollutants in bodies of water resulting in eutrophication. Eutrophication devastates water ecosystems. That’s why you’ll never find inorganic phosphates in our products.</p>
+    <p>
+      Although essential for many biological processes; use of phosphorous
+      compounds such as inorganic phosphates results in increased amounts of
+      phosphorus as pollutants in bodies of water resulting in eutrophication.
+      Eutrophication devastates water ecosystems. That’s why you’ll never find
+      inorganic phosphates in our products.
+    </p>
   </div>
   <div class="sustainability-tile" id="recycling">
     <h3>RECYCLING</h3>
-    <p>We recycle manufacturing materials such as corrugated packaging (cardboard), high-density polyethylene (HDPE) and polyethylene terephthalate (PETE) containers. We also promote recycling in the local middle Georgia community where we live and work.</p>
+    <p>
+      We recycle manufacturing materials such as corrugated packaging
+      (cardboard), high-density polyethylene (HDPE) and polyethylene
+      terephthalate (PETE) containers. We also promote recycling in the local
+      middle Georgia community where we live and work.
+    </p>
   </div>
   <div class="sustainability-tile" id="nitrogen">
     <h3>NITROGEN</h3>
-    <p>Although essential for many biological processes; use of nitrogen compounds such as ammonia and monoethanolamine (MEA) is causing dramatic environmental changes, including surface and groundwater pollution and ocean dead zones. Nitrogen compounds are highly toxic to fish and the discharge from wastewater treatment plants must be closely monitored. OdoBan products lead the industry in the development of floor strippers and concentrated laundry detergents without MEA.</p>
+    <p>
+      Although essential for many biological processes; use of nitrogen
+      compounds such as ammonia and monoethanolamine (MEA) is causing dramatic
+      environmental changes, including surface and groundwater pollution and
+      ocean dead zones. Nitrogen compounds are highly toxic to fish and the
+      discharge from wastewater treatment plants must be closely monitored.
+      OdoBan products lead the industry in the development of floor strippers
+      and concentrated laundry detergents without MEA.
+    </p>
   </div>
 </div>
 <owe-newsletter></owe-newsletter>

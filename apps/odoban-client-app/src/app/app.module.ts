@@ -49,6 +49,7 @@ import { OdoShowState } from './store/odoshow/odoshow.state';
 import { FAQState } from './store/faq/faq.state';
 import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
 import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
+import { AboutState } from './store/about/about.state';
 
 @NgModule({
   declarations: [
@@ -100,6 +101,7 @@ import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
         OdoBanditState,
         OdoShowState,
         FAQState,
+        AboutState,
         WhereToBuyState,
       ],
       {
@@ -114,7 +116,10 @@ import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
   ],
   bootstrap: [AppComponent],
   providers: [
-    { provide: RECAPTCHA_V3_SITE_KEY, useValue: "6LfKLKgpAAAAAAT71OMrsapJJsnGzWwjeRN067f1" },
-  ]
+    {
+      provide: RECAPTCHA_V3_SITE_KEY,
+      useValue: '6LfKLKgpAAAAAAT71OMrsapJJsnGzWwjeRN067f1',
+    },
+  ],
 })
 export class AppModule {}

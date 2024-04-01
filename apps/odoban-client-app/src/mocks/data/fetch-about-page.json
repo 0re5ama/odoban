@@ -14,9 +14,8 @@
       "goGreenTitle": "<p>Going Green +<br>Environmental Sustainability</p>",
       "goGreenDescription": "Making effective and environmentally sustainable products is the heart of the OdoBan mission. Here are some ways we’re working towards a better tomorrow:",
       "createdAt": "2024-03-24T21:36:13.984Z",
-      "updatedAt": "2024-03-31T17:04:29.767Z",
+      "updatedAt": "2024-03-24T21:36:21.059Z",
       "publishedAt": "2024-03-24T21:36:21.051Z",
-      "noNatzDescription": "<p>In 2022, Clean Control Corporation acquired NoNatz, Inc., makers&nbsp;<br>of natural botanical, deet-free insect repellents.<br><br>The No Natz line of products was developed by David Damino and his family in Dublin, Georgia. Originally made for friends and family, No Natz quickly became a best-selling botanical bug spray in the United States. The product line includes bug sprays for gnats and mosquitos, and insect repelling candles. For more info on No Natz products, please visit&nbsp;<a href=\"https://nonatz.com\">https://nonatz.com</a>.</p>",
       "headerBannerImage": {
         "data": {
           "id": 8,
@@ -217,7 +216,7 @@
             "provider": "local",
             "provider_metadata": null,
             "createdAt": "2024-03-14T03:17:27.399Z",
-            "updatedAt": "2024-03-31T01:35:57.944Z"
+            "updatedAt": "2024-03-14T03:17:27.399Z"
           }
         }
       },
@@ -285,7 +284,7 @@
             "provider": "local",
             "provider_metadata": null,
             "createdAt": "2024-03-14T03:17:27.399Z",
-            "updatedAt": "2024-03-31T01:35:57.944Z"
+            "updatedAt": "2024-03-14T03:17:27.399Z"
           }
         }
       },
@@ -419,33 +418,18 @@
       "goGreenCards": [
         {
           "id": 1,
-          "goGreenCardTitle": "SOLAR ENERGY",
-          "goGreenCardText": "<p>In 2013, we installed 150kW grid-tied, ground-mounted solar panel array at our headquarters and manufacturing facility in Warner Robins, GA. These panels offset our electrical usage by an estimated 392,000 kWh annually.</p>"
-        },
-        {
-          "id": 2,
-          "goGreenCardTitle": "AQUATIC TOXICITY",
-          "goGreenCardText": "<p>We only use surfactants (a cleaning ingredient) that biodegrade readily to non-polluting substances, which helps relieve stress on the environment, especially threats to aquatic life. By avoiding environmentally harmful builders or extreme pH in our formulas, we improve the environmental profile and safety characteristics of our products.</p>"
-        },
-        {
-          "id": 3,
-          "goGreenCardTitle": "PACKAGING",
-          "goGreenCardText": "<p>Concentrated products use less packaging. Additionally, we’ve phased out PVC packaging and work closely with customers to reduce corrugation without compromising container integrity.</p>"
-        },
-        {
-          "id": 4,
-          "goGreenCardTitle": "PHOSPHOROUS",
-          "goGreenCardText": "<p>Although essential for many biological processes; use of phosphorous compounds such as inorganic phosphates results in increased amounts of phosphorus as pollutants in bodies of water resulting in eutrophication. Eutrophication devastates water ecosystems. That’s why you’ll never find inorganic phosphates in our products.</p>"
-        },
-        {
-          "id": 5,
-          "goGreenCardTitle": "RECYCLING",
-          "goGreenCardText": "<p>We recycle manufacturing materials such as corrugated packaging (cardboard), high-density polyethylene (HDPE) and polyethylene terephthalate (PETE) containers. We also promote recycling in the local middle Georgia community where we live and work.</p>"
-        },
-        {
-          "id": 6,
-          "goGreenCardTitle": "NITROGEN",
-          "goGreenCardText": "<p>Although essential for many biological processes; use of nitrogen compounds such as ammonia and monoethanolamine (MEA) is causing dramatic environmental changes, including surface and groundwater pollution and ocean dead zones. Nitrogen compounds are highly toxic to fish and the discharge from wastewater treatment plants must be closely monitored. OdoBan products lead the industry in the development of floor strippers and concentrated laundry detergents without MEA.</p>"
+          "goGreenCardOneTitle": "Solar Energy",
+          "goGreenCardOneText": "<p>In 2013, we installed 150kW grid-tied, ground-mounted solar panel array at our headquarters and manufacturing facility in Warner Robins, GA. These panels offset our electrical usage by an estimated 392,000 kWh annually.</p>",
+          "goGreenCardTwoTitle": "Aquatic Toxicity",
+          "goGreenCardTwoText": "<p>We only use surfactants (a cleaning ingredient) that biodegrade readily to non-polluting substances, which helps relieve stress on the environment, especially threats to aquatic life. By avoiding environmentally harmful builders or extreme pH in our formulas, we improve the environmental profile and safety characteristics of our products.</p>",
+          "goGreenCardThreeTitle": "Packaging",
+          "goGreenCardThreeText": "<p>Concentrated products use less packaging. Additionally, we’ve phased out PVC packaging and work closely with customers to reduce corrugation without compromising container integrity.</p>",
+          "goGreenCardFourTitle": "Phosphorus",
+          "goGreenCardFiveTitle": "Recycling",
+          "goGreenCardFourText": "<p>Although essential for many biological processes; use of phosphorous compounds such as inorganic phosphates results in increased amounts of phosphorus as pollutants in bodies of water resulting in eutrophication. Eutrophication devastates water ecosystems. That’s why you’ll never find inorganic phosphates in our products.</p>",
+          "goGreenCardFiveText": "<p>We recycle manufacturing materials such as corrugated packaging (cardboard), high-density polyethylene (HDPE) and polyethylene terephthalate (PETE) containers. We also promote recycling in the local middle Georgia community where we live and work.</p>",
+          "goGreenCardSixTitle": "Nitrogen",
+          "goGreenCardSixText": "<p>Although essential for many biological processes; use of nitrogen compounds such as ammonia and monoethanolamine (MEA) is causing dramatic environmental changes, including surface and groundwater pollution and ocean dead zones. Nitrogen compounds are highly toxic to fish and the discharge from wastewater treatment plants must be closely monitored. OdoBan products lead the industry in the development of floor strippers and concentrated laundry detergents without MEA.</p>"
         }
       ],
       "newsletterForm": {
@@ -454,41 +438,6 @@
         "nameLabel": "Name",
         "emailLabel": "Email",
         "buttonLabel": "Subscribe"
-      },
-      "noNatzLogo": {
-        "data": {
-          "id": 246,
-          "attributes": {
-            "name": "No Natz Logo.png",
-            "alternativeText": null,
-            "caption": null,
-            "width": 485,
-            "height": 204,
-            "formats": {
-              "thumbnail": {
-                "name": "thumbnail_No Natz Logo.png",
-                "hash": "thumbnail_No_Natz_Logo_3aa3cb5eff",
-                "ext": ".png",
-                "mime": "image/png",
-                "path": null,
-                "width": 245,
-                "height": 103,
-                "size": 22.43,
-                "url": "/uploads/thumbnail_No_Natz_Logo_3aa3cb5eff.png"
-              }
-            },
-            "hash": "No_Natz_Logo_3aa3cb5eff",
-            "ext": ".png",
-            "mime": "image/png",
-            "size": 13.41,
-            "url": "/uploads/No_Natz_Logo_3aa3cb5eff.png",
-            "previewUrl": null,
-            "provider": "local",
-            "provider_metadata": null,
-            "createdAt": "2024-03-31T17:00:55.261Z",
-            "updatedAt": "2024-03-31T17:00:55.261Z"
-          }
-        }
       }
     }
   },
