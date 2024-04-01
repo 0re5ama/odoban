@@ -7,7 +7,21 @@ export class APIConstants {
 
   public static fetchFragrancesUrl = APIConstants.basePath + '/fragrances';
 
+  public static fetchApplicationsUrl = APIConstants.basePath + '/applications';
+
+  public static fetchWhereSoldsUrl = APIConstants.basePath + '/where-solds';
+
+  public static fetchMainCategoriesUrl = APIConstants.basePath + '/main-categories';
+
+  public static fetchTypesUrl = APIConstants.basePath + '/types';
+
+  public static fetchLabelsUrl = APIConstants.basePath + '/labels';
+
+  public static fetchProductBenefitsUrl = APIConstants.basePath + '/product-benefits';
+
   public static fetchSocialLinksUrl = APIConstants.rootPath + '/social-links';
+
+  public static fetchPostsUrl = APIConstants.rootPath + '/posts';
 
   public static fetchContactUrl = APIConstants.rootPath + '/contact-page';
 
@@ -31,5 +45,9 @@ export class APIConstants {
 
   public static fetchScentPageUrl = APIConstants.rootPath + '/scent-page';
 
-  public static fetchPostsUrl = APIConstants.rootPath + '/posts';
+  public static fetchHomePageUrl = APIConstants.rootPath + '/home-page';
+
+  public static fetchApplicationsPageUrl = APIConstants.rootPath + '/applications-page';
+
+  public static fetchMainCategoriesPageUrl = APIConstants.rootPath + '/main-categories-page';
 }
