@@ -18,6 +18,7 @@ export interface Fragrance {
   description: string;
   image: ImageModel;
   icon: ImageModel;
+  pageBackgroundArt: ImageModel;
   products: FetchProductResponseModel;
 }
 
