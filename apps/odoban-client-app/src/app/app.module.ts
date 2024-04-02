@@ -57,6 +57,7 @@ import { ButtonModule } from 'primeng/button';
 import { InputTextModule } from 'primeng/inputtext';
 import { RatingModule } from 'primeng/rating';
 import { NewsletterComponent } from './shared/components/newsletter/newsletter.component';
+import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
 
 @NgModule({
   declarations: [
@@ -82,6 +83,7 @@ import { NewsletterComponent } from './shared/components/newsletter/newsletter.c
     ScentPageComponent,
     ScentLandingPageComponent,
     ApplicationLandingComponent,
+    ApplicationsPageComponent,
     SprayPageComponent,
     AllProductsPageComponent,
     YoutubeSectionComponent,
