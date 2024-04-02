@@ -139,7 +139,7 @@ export class HomePageComponent {
   }
 
   setDataForFragrancesCard(fragrances: Fragrance[]) {
-    const sliderMenuItems: SliderMenuItem[] = fragrances.map(
+    const sliderMenuItems: SliderMenuItem[] = fragrances?.map(
       (fragrance: Fragrance) => {
         const sliderMenuItem: SliderMenuItem = {
           id: fragrance.fragranceId,
@@ -168,7 +168,7 @@ export class HomePageComponent {
     );
 
     this.sliderMenu = {
-      menuItems: sliderMenuItems,
+      menuItems: sliderMenuItems ?? [],
       productListTitle: 'Available Products',
     };
   }

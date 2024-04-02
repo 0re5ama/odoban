@@ -23,6 +23,8 @@ export class APIConstants {
 
   public static fetchPostsUrl = APIConstants.rootPath + '/posts';
 
+  public static fetchExclusionUrl = APIConstants.rootPath + '/exclusion';
+
   public static fetchContactUrl = APIConstants.rootPath + '/contact-page';
 
   public static fetchFanPageUrl = APIConstants.rootPath + '/fan-page';

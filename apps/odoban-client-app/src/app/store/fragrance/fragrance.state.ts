@@ -1,9 +1,10 @@
-import { Action, Selector, State, StateContext, StateToken } from '@ngxs/store';
+import { Action, createSelector, Selector, State, StateContext, StateToken } from '@ngxs/store';
 import { Injectable } from '@angular/core';
 import * as FragranceActions from './fragrance.actions';
 import { Fragrance } from '../../model/fragrance.model';
 import { FragranceService } from '../../services/fragrance.service';
 import { tap } from 'rxjs';
+import { ExclusionState, ExclusionStateModel } from '../exclusion/exclusion.state';
 
 interface FragranceStateModel {
   fragrances: Fragrance[];
@@ -21,9 +22,11 @@ const FRAGRANCE_STATE_TOKEN = new StateToken<FragranceStateModel>('fragrance');
 export class FragranceState {
   constructor(private fragranceService: FragranceService) {}
 
-  @Selector([FragranceState])
-  static fragrances(state: FragranceStateModel): Fragrance[] {
-    return state.fragrances;
+  @Selector([FragranceState, ExclusionState.excludedFragranceIds])
+  static fragrances(state: FragranceStateModel, excludedFragranceIds: number[]): Fragrance[] {
+    return state.fragrances.filter(fragrance => {
+      return !(excludedFragranceIds.includes(fragrance.fragranceId))
+    });
   }
 
   @Action(FragranceActions.FetchAll)
@@ -41,4 +44,6 @@ export class FragranceState {
       })
     );
   }
+
+
 }

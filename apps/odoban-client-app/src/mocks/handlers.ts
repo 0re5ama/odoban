@@ -72,6 +72,12 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/exclusion', async () => {
+    const data = await fetch(`mocks/data/fetch-exclusion.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
   http.get('*/api/contact-page', async () => {
     const data = await fetch(`mocks/data/fetch-contact-page.json`).then(
       (response) => response.json()
@@ -168,6 +174,7 @@ const determineContentType = (imageName: string) => {
     gif: 'image/gif',
     tiff: 'image/tiff',
     webp: 'image/webp',
+    pdf: 'application/pdf'
   };
 
   if (extension && contentTypeMap[extension]) {

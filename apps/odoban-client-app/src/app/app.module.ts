@@ -57,6 +57,7 @@ import { ButtonModule } from 'primeng/button';
 import { InputTextModule } from 'primeng/inputtext';
 import { RatingModule } from 'primeng/rating';
 import { NewsletterComponent } from './shared/components/newsletter/newsletter.component';
+import { ExclusionState } from './store/exclusion/exclusion.state';
 
 @NgModule({
   declarations: [
@@ -114,6 +115,7 @@ import { NewsletterComponent } from './shared/components/newsletter/newsletter.c
         AboutState,
         WhereToBuyState,
         WhereSoldState,
+        ExclusionState,
       ],
       {
         developmentMode: !environment.production,

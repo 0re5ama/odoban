@@ -1,4 +1,4 @@
-import { NewsletterComponentModel } from 'libs/odoban-ui-library/src/lib/newsletter/newsletter.component.model';
+import { NewsletterComponentModel } from '../shared/components/newsletter/newsletter.component.model';
 import { ResponseModel } from './response.model';
 import { ImageModel } from './image.model';
 
@@ -20,7 +20,7 @@ export interface OdoShow {
   updatedAt: string;
   publishedAt: string;
   listenMediaButtonLabel: string;
-  listemMediaIFrame: string;
+  listenMediaIFrameURL: string;
   headerBannerImage: ImageModel;
   pageHeaderBannerLogo: ImageModel;
   mediaLinks: MediaLinks;

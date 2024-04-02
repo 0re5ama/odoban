@@ -43,12 +43,11 @@
     width="100%"
     scrolling="no"
     data-name="pb-iframe-player"
-    [src]="sanitizer.bypassSecurityTrustResourceUrl(url)"
+    [src]="sanitizer.bypassSecurityTrustResourceUrl(odoShow.listenMediaIFrameURL)"
     loading="lazy"
     allowfullscreen=""
   ></iframe>
 </div>
-<div [innerHTML]="odoShow.listemMediaIFrame"></div>
 <div class="py-8">
   <odoban-web-experience-newsletter [newsletter]="odoShow.newsletterForm"></odoban-web-experience-newsletter>
 </div>
