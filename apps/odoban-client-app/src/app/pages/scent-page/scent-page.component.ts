@@ -7,8 +7,7 @@ import {
   SidebarComponentModel,
   SidebarClickHandler,
 } from '@odoban-web-experience/odoban-ui-library';
-import { ScentService } from '../../services/scent.service';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute } from '@angular/router';
 import { Select, Store } from '@ngxs/store';
 import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import * as ScentActions from '../../store/scent/scent.actions';
@@ -32,12 +31,7 @@ export class ScentPageComponent {
   fragrances = [] as Fragrance[];
   fragranceId: number = 0;
 
-  constructor(
-    private scentService: ScentService,
-    private route: ActivatedRoute,
-    private router: Router,
-    private store: Store
-  ) {
+  constructor(private route: ActivatedRoute, private store: Store) {
     this.initData();
     this.setData();
   }
@@ -53,10 +47,10 @@ export class ScentPageComponent {
     this.scentPage$.subscribe((scent: Scent) => {
       this.scentPage = scent;
       this.sidebar.title = scent.sideMenuLabel;
-      this.store.dispatch(new ScentActions.FetchAll());
     });
 
     this.fragrances$.subscribe((fragrances: Fragrance[]) => {
+      this.store.dispatch(new ScentActions.FetchAll());
       this.fragrances = fragrances;
       this.sidebar.options = this.fragrances.map((scent) => ({
         id: scent.fragranceId,

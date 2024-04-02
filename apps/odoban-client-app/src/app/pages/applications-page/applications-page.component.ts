@@ -56,13 +56,13 @@ export class ApplicationsPageComponent {
     this.applicationPage$.subscribe((applicationPage: ApplicationPage) => {
       this.applicationPage = applicationPage;
       this.sidebar.title = applicationPage.sideMenuLabel;
-      this.store.dispatch(new ApplicationPageActions.FetchAll());
       this.cardDataList = applicationPage.blog.postCategories.data.map(
         (x) => x.attributes
       );
     });
 
     this.applications$.subscribe((applications: Application[]) => {
+      this.store.dispatch(new ApplicationPageActions.FetchAll());
       this.applications = applications;
       this.sidebar.options = this.applications.map((application) => ({
         id: application.applicationId,
