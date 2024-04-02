@@ -52,6 +52,7 @@ import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
 import { AboutState } from './store/about/about.state';
 import { WhereSoldState } from './store/where-sold/where-sold.state';
 import { ScentState } from './store/scent/scent.state';
+import { ApplicationState } from './store/aplication/application.state';
 
 @NgModule({
   declarations: [
@@ -98,6 +99,7 @@ import { ScentState } from './store/scent/scent.state';
       [
         AppState,
         FragranceState,
+        ApplicationState,
         ContactState,
         CommunityState,
         OdoBanditState,

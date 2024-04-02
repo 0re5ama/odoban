@@ -4,6 +4,11 @@ import {
   CarouselComponentModel,
   CarouselOption,
 } from '@odoban-web-experience/odoban-ui-library';
+import { Application } from '../../model/application.model';
+import { ApplicationState } from '../../store/aplication/application.state';
+import { Observable } from 'rxjs';
+import { Select, Store } from '@ngxs/store';
+import * as ApplicationActions from '../../store/aplication/application.actions';
 
 @Component({
   selector: 'odoban-web-experience-application-landing',
@@ -11,58 +16,25 @@ import {
   styleUrl: './application-landing.component.scss',
 })
 export class ApplicationLandingComponent {
-  applications = [
-    {
-      imageUrl: 'assets/application-1.png',
-      title: 'Pet',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-2.png',
-      title: 'Bathroom',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-3.png',
-      title: 'Fire/Flood',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-4.png',
-      title: 'Fabrics',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-5.png',
-      title: 'Carpet',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-4.png',
-      title: 'Hard Floor',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-3.png',
-      title: 'Laundry',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-2.png',
-      title: 'Mold',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-1.png',
-      title: 'Urine Odor',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/application-3.png',
-      title: 'Waste',
-      link: 'www.google.com',
-    },
-  ];
+  // @ts-ignore
+  @Select(ApplicationState.applications) applications$: Observable<
+    Application[]
+  >;
+  applications = [] as Application[];
+
+  constructor(private store: Store) {
+    this.initData();
+    this.setData();
+  }
+  initData() {
+    this.store.dispatch(new ApplicationActions.FetchAll());
+  }
+
+  setData() {
+    this.applications$.subscribe((applications: Application[]) => {
+      this.applications = applications;
+    });
+  }
 
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
