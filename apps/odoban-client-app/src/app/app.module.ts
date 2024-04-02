@@ -58,6 +58,9 @@ import { InputTextModule } from 'primeng/inputtext';
 import { RatingModule } from 'primeng/rating';
 import { NewsletterComponent } from './shared/components/newsletter/newsletter.component';
 import { ExclusionState } from './store/exclusion/exclusion.state';
+import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
+import { ApplicationState } from './store/application/application.state';
+import { ApplicationPageState } from './store/application-page/application-page.state';
 
 @NgModule({
   declarations: [
@@ -83,6 +86,7 @@ import { ExclusionState } from './store/exclusion/exclusion.state';
     ScentPageComponent,
     ScentLandingPageComponent,
     ApplicationLandingComponent,
+    ApplicationsPageComponent,
     SprayPageComponent,
     AllProductsPageComponent,
     YoutubeSectionComponent,
@@ -106,11 +110,13 @@ import { ExclusionState } from './store/exclusion/exclusion.state';
       [
         AppState,
         FragranceState,
+        ApplicationState,
         ContactState,
         CommunityState,
         OdoBanditState,
         OdoShowState,
         ScentState,
+        ApplicationPageState,
         FAQState,
         AboutState,
         WhereToBuyState,
