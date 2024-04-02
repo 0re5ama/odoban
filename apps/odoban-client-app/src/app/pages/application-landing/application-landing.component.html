@@ -9,8 +9,10 @@
       class="item-link text-center"
     >
       <img
-        [src]="application.icon.data.attributes.url"
-        [alt]="application.icon.data.attributes.alternativeText"
+        src="{{
+          application.icon?.data?.attributes?.url || '/assets/default.png'
+        }}"
+        [alt]="application.name"
       />
       <p class="image-link-text">{{ application.name }}</p>
     </a>
