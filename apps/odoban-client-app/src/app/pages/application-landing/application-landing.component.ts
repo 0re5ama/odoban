@@ -5,10 +5,10 @@ import {
   CarouselOption,
 } from '@odoban-web-experience/odoban-ui-library';
 import { Application } from '../../model/application.model';
-import { ApplicationState } from '../../store/aplication/application.state';
+import { ApplicationState } from '../../store/application/application.state';
 import { Observable } from 'rxjs';
 import { Select, Store } from '@ngxs/store';
-import * as ApplicationActions from '../../store/aplication/application.actions';
+import * as ApplicationActions from '../../store/application/application.actions';
 
 @Component({
   selector: 'odoban-web-experience-application-landing',

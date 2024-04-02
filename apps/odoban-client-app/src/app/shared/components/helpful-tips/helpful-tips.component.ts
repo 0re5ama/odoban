@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'odoban-web-experience-helpful-tips',
@@ -6,5 +6,5 @@ import { Component } from '@angular/core';
   styleUrl: './helpful-tips.component.scss',
 })
 export class HelpfulTipsComponent {
-  // @Input() cardData: any;
+  @Input() cardData: any;
 }

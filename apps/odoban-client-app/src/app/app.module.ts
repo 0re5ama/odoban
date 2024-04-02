@@ -52,13 +52,13 @@ import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
 import { AboutState } from './store/about/about.state';
 import { WhereSoldState } from './store/where-sold/where-sold.state';
 import { ScentState } from './store/scent/scent.state';
-import { ApplicationState } from './store/aplication/application.state';
 import { ReviewFormComponent } from './shared/components/product-reviews/review-form/review-form.component';
 import { ButtonModule } from 'primeng/button';
 import { InputTextModule } from 'primeng/inputtext';
 import { RatingModule } from 'primeng/rating';
 import { NewsletterComponent } from './shared/components/newsletter/newsletter.component';
 import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
+import { ApplicationState } from './store/application/application.state';
 
 @NgModule({
   declarations: [
