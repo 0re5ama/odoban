@@ -1,4 +1,3 @@
-import { NewsletterComponentModel } from 'libs/odoban-ui-library/src/lib/newsletter/newsletter.component.model';
 import { ResponseModel } from './response.model';
 import { ImageModel } from './image.model';
 
