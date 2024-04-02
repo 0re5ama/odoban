@@ -1,10 +1,10 @@
-import { Action, createSelector, Selector, State, StateContext, StateToken } from '@ngxs/store';
+import { Action, Selector, State, StateContext, StateToken } from '@ngxs/store';
 import { Injectable } from '@angular/core';
 import * as FragranceActions from './fragrance.actions';
 import { Fragrance } from '../../model/fragrance.model';
 import { FragranceService } from '../../services/fragrance.service';
 import { tap } from 'rxjs';
-import { ExclusionState, ExclusionStateModel } from '../exclusion/exclusion.state';
+import { ExclusionState } from '../exclusion/exclusion.state';
 
 interface FragranceStateModel {
   fragrances: Fragrance[];
@@ -12,7 +12,7 @@ interface FragranceStateModel {
 
 const FRAGRANCE_STATE_TOKEN = new StateToken<FragranceStateModel>('fragrance');
 
-@State({
+@State<FragranceStateModel>({
   name: FRAGRANCE_STATE_TOKEN,
   defaults: {
     fragrances: [],
@@ -22,10 +22,13 @@ const FRAGRANCE_STATE_TOKEN = new StateToken<FragranceStateModel>('fragrance');
 export class FragranceState {
   constructor(private fragranceService: FragranceService) {}
 
-  @Selector([FragranceState, ExclusionState.excludedFragranceIds])
-  static fragrances(state: FragranceStateModel, excludedFragranceIds: number[]): Fragrance[] {
-    return state.fragrances.filter(fragrance => {
-      return !(excludedFragranceIds.includes(fragrance.fragranceId))
+  @Selector([ExclusionState.excludedFragranceIds])
+  static fragrances(
+    state: FragranceStateModel,
+    excludedFragranceIds: number[]
+  ): Fragrance[] {
+    return state.fragrances.filter((fragrance) => {
+      return !excludedFragranceIds.includes(fragrance.fragranceId);
     });
   }
 
@@ -44,6 +47,4 @@ export class FragranceState {
       })
     );
   }
-
-
 }

@@ -10,7 +10,7 @@ export interface ExclusionStateModel {
 
 const EXCLUSION_STATE_TOKEN = new StateToken<ExclusionStateModel>('exclusion');
 
-@State({
+@State<ExclusionStateModel>({
   name: EXCLUSION_STATE_TOKEN,
   defaults: {
     fragranceIds: [],
@@ -29,15 +29,12 @@ export class ExclusionState {
   fetchAll(ctx: StateContext<ExclusionStateModel>) {
     return this.exclusionService.fetchExclusion().pipe(
       tap((result) => {
-        const state = ctx.getState();
-        ctx.setState({
-          ...state,
+        ctx.patchState({
           fragranceIds: result.data.attributes.fragrances.data.map(
-            fragrance => fragrance.id)
+            (fragrance) => fragrance.id
+          ),
         });
       })
     );
   }
-
-
 }
