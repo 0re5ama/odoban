@@ -1,0 +1,33 @@
+<div id="newsletter-container" class="flex flex-column">
+  <div id="newsletter-title" class="flex">
+    <p>{{ newsletter.newsletterTitle }}</p>
+  </div>
+  <form [formGroup]='newsletterForm'>
+    <div id="newsletter-form" class="flex">
+      <div class="form-group name">
+        <owe-input-text
+          id="name"
+          formControlName='name'
+          [isTouched]="newsletterForm.controls['name'].touched"
+          [isInvalid]="newsletterForm.controls['name'].invalid"
+          placeholder='{{newsletter.nameLabel}}'></owe-input-text>
+      </div>
+      <div class="form-group email">
+        <owe-input-text
+          id="email"
+          formControlName='email'
+          [isTouched]="newsletterForm.controls['email'].touched"
+          [isInvalid]="newsletterForm.controls['email'].invalid"
+          placeholder='{{newsletter.emailLabel}}'></owe-input-text>
+      </div>
+      <div class='form-button'>
+        <owe-button
+          id="newsletter-button"
+          [label]="newsletter.buttonLabel"
+          [styleClass]="buttonClass"
+          (click)='onSubmit()'
+        ></owe-button>
+      </div>
+    </div>
+  </form>
+</div>

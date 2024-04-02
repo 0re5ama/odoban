@@ -53,6 +53,12 @@ import { AboutState } from './store/about/about.state';
 import { WhereSoldState } from './store/where-sold/where-sold.state';
 import { ScentState } from './store/scent/scent.state';
 import { ApplicationState } from './store/aplication/application.state';
+import { ReviewFormComponent } from './shared/components/product-reviews/review-form/review-form.component';
+import { ButtonModule } from 'primeng/button';
+import { InputTextModule } from 'primeng/inputtext';
+import { RatingModule } from 'primeng/rating';
+import { NewsletterComponent } from './shared/components/newsletter/newsletter.component';
+import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
 
 @NgModule({
   declarations: [
@@ -78,6 +84,7 @@ import { ApplicationState } from './store/aplication/application.state';
     ScentPageComponent,
     ScentLandingPageComponent,
     ApplicationLandingComponent,
+    ApplicationsPageComponent,
     SprayPageComponent,
     AllProductsPageComponent,
     YoutubeSectionComponent,
@@ -87,6 +94,8 @@ import { ApplicationState } from './store/aplication/application.state';
     BlogPageComponent,
     BlogDetailComponent,
     ContactUsComponent,
+    ReviewFormComponent,
+    NewsletterComponent,
   ],
   imports: [
     BrowserModule,
@@ -119,6 +128,9 @@ import { ApplicationState } from './store/aplication/application.state';
     NgxsRouterPluginModule.forRoot(),
     OdobanUiLibraryModule,
     RecaptchaV3Module,
+    ButtonModule,
+    InputTextModule,
+    RatingModule,
   ],
   bootstrap: [AppComponent],
   providers: [

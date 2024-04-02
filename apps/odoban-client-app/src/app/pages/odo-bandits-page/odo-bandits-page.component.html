@@ -13,9 +13,7 @@
 <div id="title">
   <h3>{{ odobandit.title }}</h3>
 </div>
-<div id="text">
-  <p>{{ odobandit.description }}</p>
-</div>
+<div id='text' [innerHTML]="odobandit.description"></div>
 <div class="card flex justify-content-center">
   <p-dialog
     [(visible)]="visible"
@@ -49,7 +47,7 @@
     <div [innerHTML]="odobandit.fanDetail"></div>
   </div>
 </div>
-<owe-newsletter [newsletter]="odobandit.newsletterForm"></owe-newsletter>
+<odoban-web-experience-newsletter [newsletter]="odobandit.newsletterForm"></odoban-web-experience-newsletter>
 
 <div class="pt-6">
   <odoban-web-experience-footer></odoban-web-experience-footer>

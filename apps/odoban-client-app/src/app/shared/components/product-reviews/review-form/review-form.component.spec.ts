@@ -7,7 +7,7 @@ describe('ReviewFormComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ReviewFormComponent],
+      declarations: [ReviewFormComponent],
     }).compileComponents();
 
     fixture = TestBed.createComponent(ReviewFormComponent);

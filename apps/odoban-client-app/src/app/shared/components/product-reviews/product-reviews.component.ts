@@ -10,6 +10,7 @@ import { ProductService } from '../../../services/products.service';
 })
 export class ProductReviewsComponent implements OnInit {
   @Input() productId?: string = '';
+  @Input() productImageURL!: string;
   reviews: ProductReviewModel[] = [];
   displayedReviews: ProductReviewModel[] = [];
   averageRating = 0;

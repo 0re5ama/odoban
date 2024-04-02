@@ -18,6 +18,7 @@ import { ApplicationLandingComponent } from './pages/application-landing/applica
 import { BlogPageComponent } from './pages/blog-page/blog-page.component';
 import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
 import { ContactUsComponent } from './pages/contact-us/contact-us.component';
+import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
@@ -35,6 +36,7 @@ const routes: Routes = [
   { path: 'scents', component: ScentPageComponent },
   { path: 'scent-landing', component: ScentLandingPageComponent },
   { path: 'application-landing', component: ApplicationLandingComponent },
+  { path: 'applications', component: ApplicationsPageComponent },
   { path: 'spray', component: SprayPageComponent },
   { path: 'blog', component: BlogPageComponent },
   { path: 'blog-detail', component: BlogDetailComponent },
