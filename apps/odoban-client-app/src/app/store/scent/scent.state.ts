@@ -1,6 +1,6 @@
 import { Action, Selector, State, StateContext, StateToken } from '@ngxs/store';
 import { Injectable } from '@angular/core';
-import * as FragranceActions from './scent.actions';
+import * as ScentActions from './scent.actions';
 import { tap } from 'rxjs';
 import { Scent } from '../../model/scent.model';
 import { ScentService } from '../../services/scent.service';
@@ -26,7 +26,7 @@ export class ScentState {
     return state.scent;
   }
 
-  @Action(FragranceActions.FetchAll)
+  @Action(ScentActions.FetchAll)
   fetchAll(ctx: StateContext<ScentStateModel>) {
     return this.scentService.fetchScent().pipe(
       tap((result) => {
