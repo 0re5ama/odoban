@@ -12,32 +12,6 @@
         </div>
       </div>
     </div>
-    <div *ngIf="list" class="category-links flex flex-wrap flex-row">
-      <a href="#">
-        <img src="assets/application-1.png">
-        <h3>Furniture</h3>
-      </a>
-      <a href="#">
-        <img src="assets/application-2.png">
-        <h3>Lounge</h3>
-      </a>
-      <a href="#">
-        <img src="assets/application-3.png">
-        <h3>Bedroom</h3>
-      </a>
-      <a href="#">
-        <img src="assets/application-4.png">
-        <h3>Bathroom</h3>
-      </a>
-      <a href="#">
-        <img src="assets/application-5.png">
-        <h3>Kitchen</h3>
-      </a>
-      <a href="#">
-        <img src="assets/application-3.png">
-        <h3>Outdoor</h3>
-      </a>
-    </div>
     <div *ngIf="!list" id='info-banner-button-container' class='flex'>
       <owe-button id='info-banner-button' [label]="'Our Products'" [styleClass]='"primary-inverse-button"'></owe-button>
     </div>
