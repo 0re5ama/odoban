@@ -1,6 +1,6 @@
 import { Action, Selector, State, StateContext, StateToken } from '@ngxs/store';
 import { Injectable } from '@angular/core';
-import * as FragranceActions from './community.actions';
+import * as CommunityActions from './community.actions';
 import { tap } from 'rxjs';
 import { Community } from '../../model/community.model';
 import { CommunityService } from '../../services/community.service';
@@ -26,7 +26,7 @@ export class CommunityState {
     return state.community;
   }
 
-  @Action(FragranceActions.FetchAll)
+  @Action(CommunityActions.FetchAll)
   fetchAll(ctx: StateContext<CommunityStateModel>) {
     return this.communityService.fetchCommunity().pipe(
       tap((result) => {

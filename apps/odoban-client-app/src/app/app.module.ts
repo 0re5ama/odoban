@@ -36,7 +36,7 @@ import { ProductReviewsComponent } from './shared/components/product-reviews/pro
 import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
 import { SprayPageComponent } from './pages/spray-page/spray-page.component';
-import { ScentLandingPageComponent } from './pages/scent-landing-page/  scent-landing-page.component';
+import { ScentLandingPageComponent } from './pages/scent-landing-page/scent-landing-page.component';
 import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
 import { BlogPageComponent } from './pages/blog-page/blog-page.component';
 import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
@@ -61,6 +61,7 @@ import { ExclusionState } from './store/exclusion/exclusion.state';
 import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
 import { ApplicationState } from './store/application/application.state';
 import { ApplicationPageState } from './store/application-page/application-page.state';
+import { ScentLandingState } from './store/scent-landing/scent-landing.state';
 
 @NgModule({
   declarations: [
@@ -115,6 +116,7 @@ import { ApplicationPageState } from './store/application-page/application-page.
         CommunityState,
         OdoBanditState,
         OdoShowState,
+        ScentLandingState,
         ScentState,
         ApplicationPageState,
         FAQState,
