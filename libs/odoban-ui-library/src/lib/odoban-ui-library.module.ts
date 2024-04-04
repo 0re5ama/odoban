@@ -42,6 +42,7 @@ import { DialogModule } from 'primeng/dialog';
 import { InputTextComponent } from './form/input-text/input-text.component';
 import { InputTextAreaComponent } from './form/input-text-area/input-text-area.component';
 import { InputTextareaModule } from 'primeng/inputtextarea';
+import { ImageComponent } from './image/image.component';
 
 @NgModule({
   imports: [
@@ -86,6 +87,7 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     IconsComponent,
     InputBarComponent,
     SidebarComponent,
+    ImageComponent,
     FilterSidebarComponent,
     FilterHeroComponent,
     FormWizardComponent,
@@ -109,6 +111,7 @@ import { InputTextareaModule } from 'primeng/inputtextarea';
     RatingComponent,
     InputBarComponent,
     SidebarComponent,
+    ImageComponent,
     FilterSidebarComponent,
     FilterHeroComponent,
     ImageCardComponent,

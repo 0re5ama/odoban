@@ -1,6 +1,6 @@
+import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { NewsletterComponentModel } from '../shared/components/newsletter/newsletter.component.model';
 import { ResponseModel } from './response.model';
-import { ImageModel } from './image.model';
 
 export interface FetchOdoShowResponseModel
   extends ResponseModel<OdoShowResponseModel> {
