@@ -1,26 +1,28 @@
 <div class="where-to-buy">
   <odoban-web-experience-header></odoban-web-experience-header>
-  <odoban-web-experience-secondary-banner
-    backgroundImage="assets/header-banner.png"
-    overlayText="Where To Buy?"
-  ></odoban-web-experience-secondary-banner>
-  <div id="imageGrid">
-    <owe-image
-      *ngFor="let whereSold of whereSolds"
-      [image]="whereSold.logo"
-      [imageSize]="ImageSize.thumbnail"
-      class="gridItem"
-    />
+  <odoban-web-experience-secondary-banner backgroundImage="assets/header-banner.png"
+    overlayText="Where To Buy?"></odoban-web-experience-secondary-banner>
+  <div class="owe-container">
+    <div id="imageGrid">
+      <a href="#" *ngFor="let whereSold of whereSolds">
+        <owe-image [image]="whereSold.logo" [imageSize]="ImageSize.thumbnail" class="gridItem" />
+      </a>
+    </div>
   </div>
-
   <div class="green-background">
-    <h2 class="text-content">{{ whereToBuy.footerBannerText }}</h2>
-
-    <owe-image
-      [image]="whereToBuy.footerBannerImage"
-      [imageSize]="ImageSize.small"
-    />
+    <h2 class="text-content">{{ whereToBuy.footerBannerText }}
+      <a href="#" class="inline-block ml-3">
+        <svg width="99" height="99" viewBox="0 0 99 99" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="49.5" cy="49.5" r="47" fill="#079549" stroke="white" stroke-width="5" />
+          <path
+            d="M71.507 47.5353L48.4761 27.5463C48.2993 27.3939 48.0737 27.3086 47.836 27.3086H42.441C41.9899 27.3086 41.7826 27.8694 42.124 28.162L63.4724 46.6941H27.7982C27.53 46.6941 27.3105 46.9135 27.3105 47.1817V50.8394C27.3105 51.1076 27.53 51.3271 27.7982 51.3271H63.4663L42.1179 69.8591C41.7765 70.1578 41.9838 70.7125 42.4349 70.7125H48.0128C48.1286 70.7125 48.2444 70.6699 48.3298 70.5906L71.507 50.4858C71.718 50.3023 71.8872 50.0756 72.0032 49.8211C72.1191 49.5666 72.1791 49.2902 72.1791 49.0106C72.1791 48.7309 72.1191 48.4545 72.0032 48.2C71.8872 47.9455 71.718 47.7188 71.507 47.5353Z"
+            fill="white" />
+        </svg>
+      </a>
+    </h2>
+    <owe-image [image]="whereToBuy.footerBannerImage" [imageSize]="ImageSize.medium" />
   </div>
 </div>
-
-<odoban-web-experience-footer></odoban-web-experience-footer>
+<div class="pt-6">
+  <odoban-web-experience-footer></odoban-web-experience-footer>
+</div>
