@@ -1,7 +1,7 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<div class="flex our-story-header-container">
-  <owe-image [image]="about.headerBannerImage" />
-</div>
+<odoban-web-experience-header-banner
+  [src]="about.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
 <div class="flex title-container">
   <p class="title">{{ about.pageTitle }}</p>
 </div>
