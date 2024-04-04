@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ViewEncapsulation } from '@angular/core';
 import { WhereToBuyState } from '../../store/where-to-buy/where-to-buy.state';
 import { WhereToBuy } from '../../model/where-to-buy.model';
 import { Select, Store } from '@ngxs/store';
@@ -12,6 +12,7 @@ import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
   selector: 'odoban-web-experience-where-to-buy',
   templateUrl: './where-to-buy.component.html',
   styleUrls: ['./where-to-buy.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class WhereToBuyComponent implements OnInit {
   // @ts-ignore
@@ -36,7 +37,7 @@ export class WhereToBuyComponent implements OnInit {
     });
     this.whereSolds$.subscribe((whereSolds: WhereSold[]) => {
       console.log('something', whereSolds);
-      this.whereSolds = whereSolds.filter(x => x.logo.data);
+      this.whereSolds = whereSolds.filter((x) => x.logo.data);
     });
   }
 
