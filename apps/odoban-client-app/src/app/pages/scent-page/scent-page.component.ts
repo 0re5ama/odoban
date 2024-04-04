@@ -7,13 +7,13 @@ import {
   SidebarComponentModel,
   SidebarClickHandler,
 } from '@odoban-web-experience/odoban-ui-library';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { Select, Store } from '@ngxs/store';
 import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import * as ScentActions from '../../store/scent/scent.actions';
 import { Fragrance } from '../../model/fragrance.model';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
-import { Observable } from 'rxjs';
+import { Observable, combineLatest } from 'rxjs';
 import { Scent } from '../../model/scent.model';
 import { ScentState } from '../../store/scent/scent.state';
 
@@ -31,7 +31,11 @@ export class ScentPageComponent {
   fragrances = [] as Fragrance[];
   fragranceId: number = 0;
 
-  constructor(private route: ActivatedRoute, private store: Store) {
+  constructor(
+    private route: ActivatedRoute,
+    private router: Router,
+    private store: Store
+  ) {
     this.initData();
     this.setData();
   }
@@ -46,6 +50,12 @@ export class ScentPageComponent {
 
     this.scentPage$.subscribe((scent: Scent) => {
       this.scentPage = scent;
+      this.carouselOptions?.cards?.push({
+        title: scent.productSlider.sectionLabel,
+        imageUrl:
+          scent.productSlider.allProductsImage.data.attributes.formats.thumbnail
+            .url,
+      });
       this.sidebar.title = scent.sideMenuLabel;
     });
 
@@ -57,62 +67,41 @@ export class ScentPageComponent {
         title: scent.name,
         url: '',
       }));
-      this.sidebar.activeOption = this.fragranceId;
-      this.sidebar.bgColor =
-        this.fragrances.find((scent) => scent.fragranceId == this.fragranceId)
-          ?.color || '#000';
-      this.onSelect(this.sidebar.activeOption);
     });
+  }
+
+  loadScent(fragranceId: number) {
+    this.fragranceId = fragranceId;
+    this.sidebar.activeOption = this.fragranceId;
+    this.sidebar.bgColor =
+      this.fragrances.find((scent) => scent.fragranceId == this.fragranceId)
+        ?.color || '#000';
+
+    const scent = this.fragrances.find(
+      (scent) => scent.fragranceId == this.fragranceId
+    );
+
+    this.productOptions = (scent?.products?.data || []).map((prod) => ({
+      imageUrl: prod.attributes.productImage.data.attributes.formats.thumbnail.url,
+      title: prod.attributes.title,
+      actionButtonLabel: this.scentPage.productLinkButtonLabel,
+      bgColor: scent?.color,
+    }));
+
+    this.scentProductCard = {
+      title: scent?.name || '',
+      text: scent?.description || '',
+      bgImageUrl: scent?.image?.data?.attributes?.url || '',
+      pageBackgroundArt: scent?.pageBackgroundArt?.data?.attributes?.url || '',
+      bgColor: scent?.color || '',
+      fontColor: '#ffffff',
+    };
+    this.sidebar.bgColor = scent?.color || '';
   }
 
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
 
   carouselImage: CarouselComponentModel = {
@@ -153,28 +142,19 @@ export class ScentPageComponent {
     bgColor: '',
   };
 
-  ngOnInit(): void {}
+  ngOnInit(): void {
+    combineLatest([
+      this.route.params,
+      this.route.queryParams,
+      this.fragrances$,
+    ]).subscribe(([params, queryParams]) => {
+      const fragranceId: number = params['id'];
+      this.loadScent(fragranceId);
+    });
+  }
 
   onSelect: SidebarClickHandler = (id) => {
     this.fragranceId = id;
-    const scent = this.fragrances.find(
-      (scent) => scent.fragranceId == this.fragranceId
-    );
-    this.productOptions = (scent?.products?.data || []).map((prod) => ({
-      imageUrl: prod.attributes.productImage.data.attributes.url,
-      title: prod.attributes.title,
-      actionButtonLabel: this.scentPage.productLinkButtonLabel,
-      bgColor: scent?.color,
-    }));
-
-    this.scentProductCard = {
-      title: scent?.name || '',
-      text: scent?.description || '',
-      bgImageUrl: scent?.image?.data?.attributes?.url || '',
-      pageBackgroundArt: scent?.pageBackgroundArt?.data?.attributes?.url || '',
-      bgColor: scent?.color || '',
-      fontColor: '#ffffff',
-    };
-    this.sidebar.bgColor = scent?.color || '';
+    this.router.navigate(['scents', id]);
   };
 }

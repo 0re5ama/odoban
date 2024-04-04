@@ -1,5 +1,6 @@
 import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { ResponseModel } from './response.model';
+import { ProductSliderModel } from './scent-landing.model';
 
 export interface FetchScentResponseModel
   extends ResponseModel<ScentResponseModel> {
@@ -17,7 +18,7 @@ export interface Scent {
   createdAt: string;
   updatedAt: string;
   publishedAt: string;
-  productSlider: string;
+  productSlider: ProductSliderModel;
   headerBannerImage: ImageModel;
   footerBannerImage: ImageModel;
 }
