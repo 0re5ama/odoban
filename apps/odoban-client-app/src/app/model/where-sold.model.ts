@@ -1,5 +1,5 @@
+import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { ResponseModel } from './response.model';
-import { ImageModel } from './image.model';
 
 export interface FetchWhereSoldResponseModel
   extends ResponseModel<WhereSoldResponseModel[]> {

@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { ScentLandingPageComponent } from './  scent-landing-page.component';
+import { ScentLandingPageComponent } from './scent-landing-page.component';
 
 describe('ScentLandingPageComponent', () => {
   let component: ScentLandingPageComponent;

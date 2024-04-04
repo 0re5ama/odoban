@@ -1,6 +1,5 @@
-import { Component, Input, ViewEncapsulation } from '@angular/core';
-import { CarouselComponentModel } from '@odoban-web-experience/odoban-ui-library';
-import { ImageModel } from './image.model';
+import { Component, Input, OnChanges, ViewEncapsulation } from '@angular/core';
+import { ImageModel, ImageSize } from './image.model';
 
 @Component({
   selector: 'owe-image',
@@ -9,10 +8,37 @@ import { ImageModel } from './image.model';
   // TODO Find a solution to add back encapsulation.
   encapsulation: ViewEncapsulation.None,
 })
-export class ImageComponent {
+export class ImageComponent implements OnChanges {
   @Input() image: ImageModel = {} as ImageModel;
+  @Input() imageSize?: ImageSize;
 
-  onClick() {
-    console.log(this.image.image);
+  src: string = '';
+
+  ngOnChanges() {
+    console.log('init image', this.imageSize, this.image);
+    switch (this.imageSize) {
+      case ImageSize.thumbnail:
+        this.src =
+          this.image.data.attributes.formats.thumbnail.url ??
+          this.image.data.attributes.url;
+        break;
+      case ImageSize.small:
+        this.src =
+          this.image.data.attributes.formats.small.url ??
+          this.image.data.attributes.url;
+        break;
+      case ImageSize.medium:
+        this.src =
+          this.image.data.attributes.formats.medium.url ??
+          this.image.data.attributes.url;
+        break;
+      case ImageSize.large:
+        this.src =
+          this.image.data.attributes.formats.large.url ??
+          this.image.data.attributes.url;
+        break;
+      default:
+        this.src = this.image.data.attributes.url;
+    }
   }
 }

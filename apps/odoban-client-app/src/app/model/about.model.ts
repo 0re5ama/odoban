@@ -1,6 +1,6 @@
 import { NewsletterComponentModel } from 'libs/odoban-ui-library/src/lib/newsletter/newsletter.component.model';
 import { ResponseModel } from './response.model';
-import { ImageModel } from './image.model';
+import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 
 export interface FetchAboutResponseModel
   extends ResponseModel<AboutResponseModel> {
@@ -40,16 +40,6 @@ export interface About {
 
 export interface GoGreenCard {
   id: number;
-  goGreenCardOneTitle: string;
-  goGreenCardOneText: string;
-  goGreenCardTwoTitle: string;
-  goGreenCardTwoText: string;
-  goGreenCardThreeTitle: string;
-  goGreenCardThreeText: string;
-  goGreenCardFourTitle: string;
-  goGreenCardFiveTitle: string;
-  goGreenCardFourText: string;
-  goGreenCardFiveText: string;
-  goGreenCardSixTitle: string;
-  goGreenCardSixText: string;
+  goGreenCardTitle: string;
+  goGreenCardText: string;
 }

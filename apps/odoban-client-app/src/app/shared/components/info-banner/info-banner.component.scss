@@ -129,35 +129,3 @@
     }
   }
 }
-
-.category-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  @media (min-width: 1200px) {
-    margin-left: 8rem;
-  }
-  @media (min-width: 1600px) {
-    margin-left: 20rem;
-  }
-  a {
-    display: flex;
-    flex: 1 0 calc(100% / 3);
-    align-items: center;
-    flex-direction: column;
-    text-decoration: none;
-    padding: 15px;
-    img {
-      width: 100px;
-      height: 100px;
-      @media (min-width: 992px) {
-        width: 150px;
-        height: 150px;
-      }
-    }
-    h3 {
-      color: var(--white);
-      margin-top: 0;
-    }
-  }
-}

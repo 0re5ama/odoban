@@ -1,14 +1,14 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<div class="flex our-story-header-container">
-  <img class="flex our-story-header-image" [src]="about.headerBannerImage.data.attributes.url" alt="our-story-header" />
-</div>
+<odoban-web-experience-header-banner
+  [src]="about.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
 <div class="flex title-container">
   <p class="title">{{ about.pageTitle }}</p>
 </div>
 <div class="flex profile-section-container">
   <div class="profile-content-container" [innerHTML]="about.entrepreneurDetail"></div>
   <div class="flex profile-image-container">
-    <img src="assets/our-story-profile.png" alt="profile-image" />
+    <owe-image [image]="about.entrepreneurImage" [imageSize]="ImageSize.medium" />
   </div>
 </div>
 <div style="background: #0b7a35; color: #ffffff" class="history-section">
@@ -18,13 +18,13 @@
 <div class="flex text-cards-container justify-content-between">
   <div class="flex text-card-container">
     <div class="flex text-card-image-container">
-      <img [src]="about.progressDetailCardOneImage.data.attributes.url" alt="text-card-image" />
+      <owe-image [image]="about.progressDetailCardOneImage" [imageSize]="ImageSize.small" />
     </div>
     <div class="text-card-content" [innerHTML]="about.progressDetailCardOneText"></div>
   </div>
   <div class="flex text-card-container" id="text-card-second">
     <div class="flex text-card-image-container" id="text-card-second--image-container">
-      <img [src]="about.progressDetailCardTwoImage.data.attributes.url" alt="text-card-image" />
+      <owe-image [image]="about.progressDetailCardTwoImage" [imageSize]="ImageSize.small" />
     </div>
     <div class="text-card-content" id="text-card-second--content" [innerHTML]="about.progressDetailCardTwoText"></div>
   </div>
@@ -32,18 +32,18 @@
 <div class="flex couple-cards-section">
   <div class="flex couple-card-first">
     <div class="couple-card-first--image-container--first">
-      <img [src]="about.awardDetailCardOneImageOne.data.attributes.url" alt="our-story-couple-card1" />
+      <owe-image [image]="about.awardDetailCardOneImageOne" [imageSize]="ImageSize.thumbnail" />
     </div>
     <div [innerHTML]="about.awardDetailCardOneText"></div>
     <div class="couple-card-first--image-container--second" id="">
-      <img [src]="about.awardDetailCardOneImageTwo.data.attributes.url" alt="our-story-couple-card2" />
+      <owe-image [image]="about.awardDetailCardOneImageTwo" [imageSize]="ImageSize.thumbnail" />
     </div>
   </div>
   <div class="flex couple-card-second">
     <h3>{{ about.awardDetailCardTwoTitle }}</h3>
     <div [innerHTML]="about.awardDetailCardTwoText"></div>
     <div class="couple-card-second--image-container">
-      <img [src]="about.awardDetailCardTwoImage.data.attributes.url" alt="our-story-couple-card3" />
+      <owe-image [image]="about.awardDetailCardTwoImage" [imageSize]="ImageSize.thumbnail" />
     </div>
   </div>
 </div>
@@ -56,29 +56,9 @@
   </b>
 </div>
 <div class="sustainability-section">
-  <div class="sustainability-tile" id="solar-energy">
-    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardOneTitle"></h3>
-    <p [innerHTML]="about.goGreenCards[0].goGreenCardOneText"></p>
-  </div>
-  <div class="sustainability-tile" id="aquatic-toxicity">
-    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardTwoTitle"></h3>
-    <p [innerHTML]="about.goGreenCards[0].goGreenCardTwoText"></p>
-  </div>
-  <div class="sustainability-tile" id="packaging">
-    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardThreeTitle"></h3>
-    <p [innerHTML]="about.goGreenCards[0].goGreenCardThreeText"></p>
-  </div>
-  <div class="sustainability-tile" id="phosphorus">
-    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardFourTitle"></h3>
-    <p [innerHTML]="about.goGreenCards[0].goGreenCardFourText"></p>
-  </div>
-  <div class="sustainability-tile" id="recycling">
-    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardFiveTitle"></h3>
-    <p [innerHTML]="about.goGreenCards[0].goGreenCardFiveText"></p>
-  </div>
-  <div class="sustainability-tile" id="nitrogen">
-    <h3 [innerHTML]="about.goGreenCards[0].goGreenCardSixTitle"></h3>
-    <p [innerHTML]="about.goGreenCards[0].goGreenCardSixText"></p>
+  <div *ngFor="let card of about.goGreenCards" class="sustainability-tile" id="solar-energy">
+    <h3 [innerHTML]="card.goGreenCardTitle"></h3>
+    <p [innerHTML]="card.goGreenCardText"></p>
   </div>
 </div>
 <div class="py-8">

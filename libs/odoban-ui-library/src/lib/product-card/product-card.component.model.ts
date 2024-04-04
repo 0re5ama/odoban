@@ -4,4 +4,5 @@ export interface ProductCardComponentModel {
   description?: string;
   actionButtonLabel?: string;
   bgColor?: string;
+  url?: string;
 }
