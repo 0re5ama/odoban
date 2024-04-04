@@ -1,6 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import * as ExclusionActions from './store/exclusion/exclusion.actions';
 import { Store } from '@ngxs/store';
+import * as FragranceActions from './store/fragrance/fragrance.actions';
 
 @Component({
   standalone: false,
@@ -13,5 +14,6 @@ export class AppComponent implements OnInit {
 
   ngOnInit(): void {
     this.store.dispatch(new ExclusionActions.FetchAll());
+    this.store.dispatch(new FragranceActions.FetchAll());
   }
 }

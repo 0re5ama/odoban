@@ -9,7 +9,7 @@ export interface SliderMenuItem {
   id: number;
   label: string;
   description: SafeHtml;
-  categories: Category[];
+  products: {productId: number, productImage: string, productTitle: string}[];
   /**
    * This image needs to be transparent.
    */

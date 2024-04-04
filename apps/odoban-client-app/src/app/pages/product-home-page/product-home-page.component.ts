@@ -120,28 +120,21 @@ export class ProductHomePageComponent {
           description: this.sanitizer.bypassSecurityTrustHtml(
             fragrance.description ?? ''
           ),
-          bannerPicture: fragrance.image.data.attributes.url,
-          categories: [
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-          ],
-        };
+          bannerPicture: fragrance.image?.data?.attributes?.url,
+          products: fragrance.products.data.map(product => {
+            return {
+              productId: product.id,
+              productImage: product.attributes.productImage.data.attributes.formats.thumbnail.url,
+              productTitle: product.attributes.title
+            }
+          })
+        }
         return sliderMenuItem;
       }
     );
 
     this.sliderMenu = {
-      menuItems: sliderMenuItems,
+      menuItems: sliderMenuItems ?? [],
       productListTitle: 'Available Products',
     };
   }

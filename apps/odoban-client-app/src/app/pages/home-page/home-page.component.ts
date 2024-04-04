@@ -124,12 +124,7 @@ export class HomePageComponent {
   };
 
   constructor(private store: Store, private sanitizer: DomSanitizer) {
-    this.initData();
     this.setData();
-  }
-
-  initData() {
-    this.store.dispatch(new FragranceActions.FetchAll());
   }
 
   setData() {
@@ -148,21 +143,14 @@ export class HomePageComponent {
             fragrance.description ?? ''
           ),
           bannerPicture: fragrance.image?.data?.attributes?.url,
-          categories: [
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-          ],
-        };
+          products: fragrance.products.data.map(product => {
+            return {
+              productId: product.id,
+              productImage: product.attributes.productImage.data.attributes.formats.thumbnail.url,
+              productTitle: product.attributes.title
+            }
+          })
+        }
         return sliderMenuItem;
       }
     );
