@@ -7,14 +7,11 @@
     <h2>
       {{ community.coupleCardTitle }}
     </h2>
-    <img [src]="community.coupleCardImage.data.attributes.url" />
+    <owe-image [image]="community.coupleCardImage" [imageSize]="ImageSize.small" />
   </div>
   <div class="odo-bandits-container flex flex-column mb-3 md:mb-8">
     <div class="odo-bandits-logo-container flex">
-      <img
-        [src]="community.odoBanditsLogo.data.attributes.url"
-        alt="OdoBandits Logo"
-      />
+      <owe-image [image]="community.odoBanditsLogo" [imageSize]="ImageSize.medium" />
     </div>
     <h3>{{ community.odoBanditsTitle }}</h3>
     <p>{{ community.odoBanditsDescription }}</p>

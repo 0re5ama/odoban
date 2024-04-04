@@ -4,6 +4,8 @@ import { Select, Store } from '@ngxs/store';
 import * as CommunityActions from '../../store/community/community.actions';
 import { CommunityState } from '../../store/community/community.state';
 import { Observable } from 'rxjs';
+import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
   selector: 'odoban-web-experience-community-page',
@@ -15,7 +17,12 @@ export class CommunityPageComponent {
   // @ts-ignore
   @Select(CommunityState.community) community$: Observable<Community>;
   community = {} as Community;
-  constructor(private store: Store) {
+  readonly ImageSize = ImageSize;
+  constructor(
+    private store: Store,
+    private route: ActivatedRoute,
+    private router: Router
+  ) {
     this.initData();
     this.setData();
   }
@@ -30,10 +37,10 @@ export class CommunityPageComponent {
   }
 
   onOdoBanditsClick() {
-    //Route to OdoBandits Page.
+    this.router.navigate(['odobandits']);
   }
 
   onOdoShowClick() {
-    //Route to OdoBandits Page.
+    this.router.navigate(['odoshow']);
   }
 }
