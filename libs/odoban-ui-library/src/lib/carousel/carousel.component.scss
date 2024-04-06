@@ -1,25 +1,13 @@
-.owe-carousel {
-  .p-carousel-item + .p-carousel-item {
-    padding-left: 10px;
-  }
-}
-
-.p-carousel-items-container {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-
 .p-carousel {
   position: relative;
   .p-carousel-content {
     .p-carousel-prev {
-      width: 54px;
-      height: 93px;
+      width: 62px;
+      height: 107px;
       position: absolute;
       left: -38px;
       z-index: 999;
-      background-image: url('../../../../../apps/odoban-client-app/src/assets/nav-left.png');
+      background-image: url('/assets/nav-left.svg');
 
       .p-icon {
         display: none;
@@ -29,12 +17,12 @@
       }
     }
     .p-carousel-next {
-      width: 54px;
-      height: 93px;
+      width: 62px;
+      height: 107px;
       position: absolute;
       right: -38px;
       z-index: 999;
-      background-image: url('../../../../../apps/odoban-client-app/src/assets/nav-right.png');
+      background-image: url('/assets/nav-right.svg');
       .p-icon {
         display: none;
       }
@@ -46,6 +34,16 @@
   .p-carousel-indicators {
     display: none;
   }
+  .owe-product-card {
+    margin: 5px;
+    display: flex;
+    .p-card .product-card__image-container {
+      text-align: center;
+      height: 220px;
+      padding-top: 20px;
+      img {
+        max-width: 100%;
+      }
+    }
+  }
 }
-
-

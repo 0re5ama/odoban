@@ -28,7 +28,7 @@ export class CarouselComponent implements OnInit {
       },
       {
         breakpoint: '1400px',
-        numVisible: 4,
+        numVisible: 5,
         numScroll: 1,
       },
       {
