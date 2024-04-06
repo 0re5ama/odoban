@@ -14,6 +14,9 @@
 .container {
   display: flex;
   justify-content: space-between;
+  @media (max-width: 767px) {
+    flex-direction: column;
+  }
 }
 .application-header {
   color: #079549;
@@ -24,21 +27,47 @@
 
 .left-content {
   padding: 55px 0 0;
-  width: 50%;
+  @media (min-width: 768px) {
+    width: 50%;
+  }
 }
 
 .right-content {
-  width: 50%;
-  padding: 3rem 0 0 5rem;
-  text-align: right;
+  width: 100%;
+  @media (min-width: 768px) {
+    padding: 3rem 0 0 5rem;
+    text-align: right;
+    width: 50%;
+  }
 }
 
 .rounded-image-container {
-  width: 50%;
   height: auto;
-  .rounded-image {
+  width: 100%;
+  position: relative;
+  z-index: 9;
+  &:before {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 10px;
     width: 100%;
     height: 100%;
+    border-top-right-radius: 170px;
+    border-bottom-left-radius: 170px;
+    background-color: rgba(255, 255, 255, 0.5);
+    z-index: -9;
+    @media (min-width: 768px) {
+      top: 20px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    width: 50%;
+  }
+  .rounded-image {
+    max-width: 100%;
+    // height: 100%;
     object-fit: contain;
     border-top-right-radius: 170px;
     border-bottom-left-radius: 170px;
@@ -49,8 +78,11 @@
 .main {
   margin-top: -50px;
   background-color: #079549;
+  padding: 0 15px;
   color: white;
-  padding: 0 6rem;
+  @media (min-width: 768px) {
+    padding: 0 6rem;
+  }
 }
 .owe-slider-menu-card {
   background-color: white !important;
@@ -87,11 +119,12 @@
 
 .application-section-1 {
   background-color: #22b466;
-  height: 370px;
   border-top-left-radius: 70px;
   border-bottom-right-radius: 70px;
-  width: 70%;
   display: inline-block;
+  @media (min-width: 768px) {
+    width: 70%;
+  }
 }
 
 .application-section-2-image {
@@ -164,12 +197,15 @@
     background-color: #f2f2f2;
     border-radius: 0 200px 0 200px;
     box-shadow: 0 0 10px 0px rgba(0, 0, 0, 0.3);
+    @media (max-width: 767px) {
+      border-radius: 0 30px 0 30px;
+    }
   }
   .owe-slider-menu-card
     .tab-menu-container
     .p-tabmenu-nav
     .p-tabmenuitem.p-highlight {
-    border-bottom: 3px solid white;
+    border-bottom: 3px solid #368d42;
   }
   .owe-slider-menu-card
     .tab-menu-container
@@ -187,5 +223,20 @@
   }
   .owe-slider-menu-card .tab-menu__content-container {
     color: #7c7c7c;
+  }
+  .p-tabmenu .p-tabmenu-nav-btn.p-link {
+    background: transparent;
+    color: #4caf50;
+    box-shadow: none !important;
+    svg {
+      path {
+        fill: #368d42;
+      }
+    }
+  }
+  .card.tab-menu-container.ng-star-inserted {
+    @media (min-width: 767px) {
+      margin: 0 45px 0 30px;
+    }
   }
 }
