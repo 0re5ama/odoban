@@ -1,13 +1,19 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+<odoban-web-experience-header-banner
+  [src]="applicationLanding.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
 <div class="green-bg">
   <div class="owe-container">
     <div class="item-links pt-3 pb-3 md:pb-8">
-      <a *ngFor="let application of applications" [routerLink]="['/applications', { id: application.applicationId }]"
-        class="item-link text-center">
-        <img src="{{
-          application.icon?.data?.attributes?.url || '/assets/default.png'
-        }}" [alt]="application.name" />
+      <a
+        *ngFor="let application of applications"
+        [routerLink]="'/applications/' + application.applicationId"
+        class="item-link text-center"
+      >
+        <owe-image
+          [image]="application.icon"
+          [imageSize]="ImageSize.thumbnail"
+        />
         <p class="image-link-text">{{ application.name }}</p>
       </a>
     </div>

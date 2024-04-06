@@ -1,5 +1,6 @@
 import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { ResponseModel } from './response.model';
+import { ProductSliderModel } from './product-slider.model';
 
 export interface FetchApplicationPageResponseModel
   extends ResponseModel<ApplicationPageResponseModel> {
@@ -17,7 +18,7 @@ export interface ApplicationPage {
   createdAt: string;
   updatedAt: string;
   publishedAt: string;
-  productSlider: string;
+  productSlider: ProductSliderModel;
   headerBannerImage: ImageModel;
   blog: BlogModel;
 }

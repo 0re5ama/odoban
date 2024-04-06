@@ -9,6 +9,7 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Select, Store } from '@ngxs/store';
+import * as CategoryActions from '../../store/category/category.actions';
 import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import * as ScentActions from '../../store/scent/scent.actions';
 import { Fragrance } from '../../model/fragrance.model';
@@ -16,6 +17,8 @@ import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { Observable, combineLatest } from 'rxjs';
 import { Scent } from '../../model/scent.model';
 import { ScentState } from '../../store/scent/scent.state';
+import { CategoryState } from '../../store/category/category.state';
+import { Category } from '../../model/category.model';
 
 @Component({
   selector: 'odoban-web-experience-scent-page',
@@ -23,6 +26,8 @@ import { ScentState } from '../../store/scent/scent.state';
   styleUrl: './scent-page.component.scss',
 })
 export class ScentPageComponent {
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
   // @ts-ignore
   @Select(ScentState.scent) scentPage$: Observable<Scent>;
   // @ts-ignore
@@ -41,6 +46,7 @@ export class ScentPageComponent {
   }
 
   initData() {
+    this.store.dispatch(new CategoryActions.FetchAll());
     this.store.dispatch(new FragranceActions.FetchAll());
   }
 
@@ -50,12 +56,6 @@ export class ScentPageComponent {
 
     this.scentPage$.subscribe((scent: Scent) => {
       this.scentPage = scent;
-      this.carouselOptions?.cards?.push({
-        title: scent.productSlider.sectionLabel,
-        imageUrl:
-          scent.productSlider.allProductsImage.data.attributes.formats.thumbnail
-            .url,
-      });
       this.sidebar.title = scent.sideMenuLabel;
     });
 
@@ -82,7 +82,8 @@ export class ScentPageComponent {
     );
 
     this.productOptions = (scent?.products?.data || []).map((prod) => ({
-      imageUrl: prod.attributes.productImage.data.attributes.formats.thumbnail.url,
+      imageUrl:
+        prod.attributes.productImage.data.attributes.formats.thumbnail.url,
       title: prod.attributes.title,
       actionButtonLabel: this.scentPage.productLinkButtonLabel,
       bgColor: scent?.color,
@@ -91,7 +92,7 @@ export class ScentPageComponent {
     this.scentProductCard = {
       title: scent?.name || '',
       text: scent?.description || '',
-      bgImageUrl: scent?.image?.data?.attributes?.url || '',
+      bgImageUrl: scent?.pageBannerImage?.data?.attributes?.url || '',
       pageBackgroundArt: scent?.pageBackgroundArt?.data?.attributes?.url || '',
       bgColor: scent?.color || '',
       fontColor: '#ffffff',
@@ -143,14 +144,35 @@ export class ScentPageComponent {
   };
 
   ngOnInit(): void {
-    combineLatest([
-      this.route.params,
-      this.route.queryParams,
-      this.fragrances$,
-    ]).subscribe(([params, queryParams]) => {
-      const fragranceId: number = params['id'];
-      this.loadScent(fragranceId);
-    });
+    combineLatest([this.route.params, this.fragrances$]).subscribe(
+      ([params, fragrances]) => {
+        const fragranceId: number = params['id'];
+        this.loadScent(fragranceId);
+      }
+    );
+
+    combineLatest([this.categories$, this.scentPage$]).subscribe(
+      ([categories, scentPage]) => {
+        if (!categories || categories.length == 0) return;
+        let cards = [
+          {
+            title: scentPage.productSlider.allProductsLabel,
+            imageUrl:
+              scentPage.productSlider.allProductsImage.data.attributes
+                .formats.thumbnail.url,
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
   }
 
   onSelect: SidebarClickHandler = (id) => {
