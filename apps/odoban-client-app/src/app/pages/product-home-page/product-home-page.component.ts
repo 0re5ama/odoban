@@ -1,9 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import { Select, Store } from '@ngxs/store';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { Observable } from 'rxjs';
 import { Fragrance } from '../../model/fragrance.model';
 import {
+  CarouselComponentModel,
+  CarouselOption,
   SliderMenuCardComponentModel,
   SliderMenuItem,
 } from '@odoban-web-experience/odoban-ui-library';
@@ -14,6 +16,7 @@ import * as FragranceActions from '../../store/fragrance/fragrance.actions';
   selector: 'odoban-web-experience-product-home-page',
   templateUrl: './product-home-page.component.html',
   styleUrls: ['./product-home-page.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class ProductHomePageComponent {
   cardDataList = [
@@ -121,14 +124,16 @@ export class ProductHomePageComponent {
             fragrance.description ?? ''
           ),
           bannerPicture: fragrance.image?.data?.attributes?.url,
-          products: fragrance.products.data.map(product => {
+          products: fragrance.products.data.map((product) => {
             return {
               productId: product.id,
-              productImage: product.attributes.productImage.data.attributes.formats.thumbnail.url,
-              productTitle: product.attributes.title
-            }
-          })
-        }
+              productImage:
+                product.attributes.productImage.data.attributes.formats
+                  .thumbnail.url,
+              productTitle: product.attributes.title,
+            };
+          }),
+        };
         return sliderMenuItem;
       }
     );
@@ -138,4 +143,53 @@ export class ProductHomePageComponent {
       productListTitle: 'Available Products',
     };
   }
+  carouselOptions: CarouselComponentModel = {
+    carouselOption: CarouselOption.PRODUCT_CARD,
+    cards: [
+      {
+        imageUrl: '',
+        title: 'Product A',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product B',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product C',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product D',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product E',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product F',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product G',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product H',
+      },
+      {
+        imageUrl:
+          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
+        title: 'Product I',
+      },
+    ],
+  };
 }
