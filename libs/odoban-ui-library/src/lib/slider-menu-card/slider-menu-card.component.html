@@ -1,10 +1,8 @@
 <div class="owe-slider-menu-card">
   <div>
     <div class="card tab-menu-container" *ngIf="items.length > 0">
-      <p-tabMenu [scrollable]="true"
-                 [model]="items"
-                 [activeItem]="activeItem"
-                 (activeItemChange)="menuItemChanged($event)">
+      <p-tabMenu [scrollable]="true" [model]="items" [activeItem]="activeItem"
+        (activeItemChange)="menuItemChanged($event)">
       </p-tabMenu>
     </div>
     <div class="tab-menu__content-container p-5">
@@ -20,12 +18,12 @@
         <div class="flex flex-row slide-menu-categories-container-row">
           <div class="flex flex-column align-items-center justify-content-center slide-menu-categories-container">
             <div class="flex">
-              <p class="text-4xl categories-tile">{{_sliderMenuCardModel.productListTitle}}</p>
+              <p class="text-4xl categories-tile">test{{_sliderMenuCardModel.productListTitle}}</p>
             </div>
             <div class="flex">
               <div class="flex flex-row">
-                <div class="circular-div" *ngFor="let category of activeSlideMenuItem.categories">
-                  <img [src]="category.imageUrl" alt="Circular Image">
+                <div class="circular-div" *ngFor="let product of activeSlideMenuItem.products">
+                  <img [src]="product.productImage" alt="Product Image">
                 </div>
               </div>
             </div>

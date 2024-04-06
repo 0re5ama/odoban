@@ -1,0 +1,50 @@
+name: NX Odoban CI/CD
+
+on:
+  push:
+    branches:
+      # Adjust branches as needed
+      - develop
+  pull_request:
+    branches:
+      # Adjust branches as needed
+      - develop
+
+# Needed for nx-set-shas when run on the main branch
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v1
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-2
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v3
+        with:
+          # Adjust Node version as needed
+          node-version: 20
+          # Caching dependencies for faster builds
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install --legacy-peer-deps
+
+      - name: Build
+        run: npx nx run odoban-client-app:build:production
+
+      - name: Deploy
+        if: success()
+        run: aws s3 sync ./dist/apps/odoban-client-app s3://odoban.com

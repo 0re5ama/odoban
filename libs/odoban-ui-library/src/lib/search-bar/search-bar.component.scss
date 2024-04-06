@@ -7,21 +7,30 @@
   }
 
   .p-button {
+    width: 60px;
+    background: $primary;
     border-top-right-radius: 100px;
     border-bottom-right-radius: 100px;
-    width: 60px;
-  }
-
-  .p-button {
-    background: $primary;
     border: $primary;
   }
 
   .p-inputtext {
-    background: #EDE9E9;
+    background: #ede9e9;
     text-align: center;
-  }
-  .p-inputtext::placeholder {
-    color: #A8A8A8;
+    font-size: 1rem;
+    padding: 0.75rem;
+    color: var(--text-dark);
+    &::-webkit-input-placeholder {
+      color: var(--text-light);
+    }
+    &::-moz-placeholder {
+      color: var(--text-light);
+    }
+    &:-ms-input-placeholder {
+      color: var(--text-light);
+    }
+    &:-moz-placeholder {
+      color: var(--text-light);
+    }
   }
 }

@@ -94,10 +94,7 @@ export class HomePageComponent {
 
   titleTextCard: TitleTextCardComponentModel = {
     title: 'Lavender Scents',
-    text: [
-      'The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.',
-      'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus.',
-    ],
+    text: '<p>The aroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It is a well-known fragrance that is often associated with promoting wellness and clarity.</p><p>When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus.</p>',
     bgImageUrl: 'assets/lavender-card-background.jpeg',
     bgColor: '#601C87',
     fontColor: '#ffffff',
@@ -127,12 +124,7 @@ export class HomePageComponent {
   };
 
   constructor(private store: Store, private sanitizer: DomSanitizer) {
-    this.initData();
     this.setData();
-  }
-
-  initData() {
-    this.store.dispatch(new FragranceActions.FetchAll());
   }
 
   setData() {
@@ -150,28 +142,21 @@ export class HomePageComponent {
           description: this.sanitizer.bypassSecurityTrustHtml(
             fragrance.description ?? ''
           ),
-          bannerPicture: fragrance.image,
-          categories: [
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-            {
-              id: '',
-              imageUrl: 'https://picsum.photos/200',
-            },
-          ],
-        };
+          bannerPicture: fragrance.image?.data?.attributes?.url,
+          products: fragrance.products.data.map(product => {
+            return {
+              productId: product.id,
+              productImage: product.attributes.productImage.data.attributes.formats.thumbnail.url,
+              productTitle: product.attributes.title
+            }
+          })
+        }
         return sliderMenuItem;
       }
     );
 
     this.sliderMenu = {
-      menuItems: sliderMenuItems,
+      menuItems: sliderMenuItems ?? [],
       productListTitle: 'Available Products',
     };
   }

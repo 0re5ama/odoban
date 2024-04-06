@@ -1,0 +1,135 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "title": "Welcome to The OdoShow",
+      "description": "<p>Cleaning nerds, unite! The OdoShow is real cleaning talk and tips. It’s fun, helpful, and a little silly. Busting cleaning myths and misconceptions, while offering tips and ideas, witty banter, OdoBan news, and more! Presented by OdoBan, the original odor eliminator since 1980.</p>",
+      "watchMediaButtonLabel": "Watch The OdoShow",
+      "createdAt": "2024-03-24T18:35:36.769Z",
+      "updatedAt": "2024-04-02T15:37:56.787Z",
+      "publishedAt": "2024-03-24T18:35:38.686Z",
+      "listenMediaButtonLabel": "Listen The OdoShow",
+      "listenMediaIFrameURL": "https://www.podbean.com/player-v2/?i=ddgd9-6720ba-pbblog-playlist&share=1&download=1&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=episode_page&order=episodic&limit=10&filter=all&ss=a713390a017602015775e868a2cf26b0&btn-skin=7&size=315",
+      "headerBannerImage": {
+        "data": {
+          "id": 8,
+          "attributes": {
+            "name": "ODO-5 1.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 1728,
+            "height": 293,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_ODO-5 1.png",
+                "hash": "thumbnail_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 245,
+                "height": 42,
+                "size": 27.49,
+                "url": "/uploads/thumbnail_ODO_5_1_4bbb4be1cb.png"
+              },
+              "small": {
+                "name": "small_ODO-5 1.png",
+                "hash": "small_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 500,
+                "height": 85,
+                "size": 108.46,
+                "url": "/uploads/small_ODO_5_1_4bbb4be1cb.png"
+              },
+              "medium": {
+                "name": "medium_ODO-5 1.png",
+                "hash": "medium_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 750,
+                "height": 127,
+                "size": 243.04,
+                "url": "/uploads/medium_ODO_5_1_4bbb4be1cb.png"
+              },
+              "large": {
+                "name": "large_ODO-5 1.png",
+                "hash": "large_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 1000,
+                "height": 170,
+                "size": 429.59,
+                "url": "/uploads/large_ODO_5_1_4bbb4be1cb.png"
+              }
+            },
+            "hash": "ODO_5_1_4bbb4be1cb",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 322.61,
+            "url": "/uploads/ODO_5_1_4bbb4be1cb.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-03-14T03:17:58.628Z",
+            "updatedAt": "2024-03-23T20:56:50.524Z"
+          }
+        }
+      },
+      "pageHeaderBannerLogo": {
+        "data": {
+          "id": 43,
+          "attributes": {
+            "name": "odo-show-logo.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 484,
+            "height": 477,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_odo-show-logo.png",
+                "hash": "thumbnail_odo_show_logo_5f95bdff06",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 158,
+                "height": 156,
+                "size": 36.47,
+                "url": "/uploads/thumbnail_odo_show_logo_5f95bdff06.png"
+              }
+            },
+            "hash": "odo_show_logo_5f95bdff06",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 43.4,
+            "url": "/uploads/odo_show_logo_5f95bdff06.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-03-24T01:01:27.771Z",
+            "updatedAt": "2024-03-24T01:01:27.771Z"
+          }
+        }
+      },
+      "mediaLinks": {
+        "id": 1,
+        "media1Id": "ecfi2Orc3mw",
+        "media2Id": "oyeGL3C05LI",
+        "media3Id": "D4qUEPdhY_g",
+        "media4Id": "tBnJMmSlCxM",
+        "media5Id": "8s6IWfnF7Kg",
+        "media6Id": "ZM1DOKEhbnA"
+      },
+      "newsletterForm": {
+        "id": 3,
+        "newsletterTitle": "Get product updates, tips & tricks & more!",
+        "nameLabel": "Name",
+        "emailLabel": "Email",
+        "buttonLabel": "Subscribe"
+      }
+    }
+  },
+  "meta": {}
+}

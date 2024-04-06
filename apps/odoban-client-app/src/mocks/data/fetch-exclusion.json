@@ -1,0 +1,202 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "createdAt": "2024-03-20T23:27:26.087Z",
+      "updatedAt": "2024-04-02T16:13:08.177Z",
+      "publishedAt": "2024-04-02T16:13:08.172Z",
+      "fragrances": {
+        "data": [
+          {
+            "id": 4909736,
+            "attributes": {
+              "name": "Cherry",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.433Z",
+              "updatedAt": "2024-03-21T02:37:31.052Z"
+            }
+          },
+          {
+            "id": 4910948,
+            "attributes": {
+              "name": "Clean Fresh",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.462Z",
+              "updatedAt": "2024-03-21T02:37:31.077Z"
+            }
+          },
+          {
+            "id": 4915173,
+            "attributes": {
+              "name": "Cucumber Melon",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.481Z",
+              "updatedAt": "2024-03-21T02:37:31.093Z"
+            }
+          },
+          {
+            "id": 5049651,
+            "attributes": {
+              "name": "Island Citrus",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.513Z",
+              "updatedAt": "2024-03-13T23:22:11.513Z"
+            }
+          },
+          {
+            "id": 6770139,
+            "attributes": {
+              "name": "Lemongrass",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.530Z",
+              "updatedAt": "2024-03-21T02:37:31.160Z"
+            }
+          },
+          {
+            "id": 4909740,
+            "attributes": {
+              "name": "Spring Fresh",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.573Z",
+              "updatedAt": "2024-03-21T02:37:31.214Z"
+            }
+          },
+          {
+            "id": 4909739,
+            "attributes": {
+              "name": "Tropical Breeze",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.585Z",
+              "updatedAt": "2024-03-21T02:37:31.228Z"
+            }
+          },
+          {
+            "id": 4909738,
+            "attributes": {
+              "name": "Vanilla",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.590Z",
+              "updatedAt": "2024-03-21T02:37:31.235Z"
+            }
+          },
+          {
+            "id": 5057507,
+            "attributes": {
+              "name": "Wet Dirt",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.596Z",
+              "updatedAt": "2024-03-21T02:37:31.242Z"
+            }
+          },
+          {
+            "id": 4933039,
+            "attributes": {
+              "name": "Fresh Scent",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.508Z",
+              "updatedAt": "2024-03-21T02:37:31.135Z"
+            }
+          },
+          {
+            "id": 5920014,
+            "attributes": {
+              "name": "Mild",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.537Z",
+              "updatedAt": "2024-03-21T02:37:31.168Z"
+            }
+          },
+          {
+            "id": 5089814,
+            "attributes": {
+              "name": "Splash O' Citrus",
+              "color": "#FFFFFF",
+              "description": null,
+              "createdAt": "2024-03-13T23:22:11.568Z",
+              "updatedAt": "2024-03-21T02:37:31.208Z"
+            }
+          }
+        ]
+      },
+      "applications": {
+        "data": [
+          {
+            "id": 7172195,
+            "attributes": {
+              "name": "Accessories",
+              "createdAt": "2024-03-21T01:22:11.972Z",
+              "updatedAt": "2024-03-21T02:37:33.219Z"
+            }
+          },
+          {
+            "id": 7114296,
+            "attributes": {
+              "name": "Cleaners & Degreasers",
+              "createdAt": "2024-03-21T01:22:12.004Z",
+              "updatedAt": "2024-03-21T02:37:33.267Z"
+            }
+          },
+          {
+            "id": 8128782,
+            "attributes": {
+              "name": "Field Spray",
+              "createdAt": "2024-03-21T01:22:12.020Z",
+              "updatedAt": "2024-03-21T02:37:33.309Z"
+            }
+          },
+          {
+            "id": 9035016,
+            "attributes": {
+              "name": "Hard Floor",
+              "createdAt": "2024-03-21T01:22:12.031Z",
+              "updatedAt": "2024-03-21T02:37:33.338Z"
+            }
+          },
+          {
+            "id": 7114295,
+            "attributes": {
+              "name": "Patio Candle",
+              "createdAt": "2024-03-21T01:22:12.062Z",
+              "updatedAt": "2024-03-21T02:37:33.408Z"
+            }
+          },
+          {
+            "id": 6841734,
+            "attributes": {
+              "name": "Repellent",
+              "createdAt": "2024-03-21T01:22:12.068Z",
+              "updatedAt": "2024-03-21T02:37:33.421Z"
+            }
+          }
+        ]
+      },
+      "mainCategories": {
+        "data": []
+      },
+      "types": {
+        "data": []
+      },
+      "labels": {
+        "data": []
+      },
+      "productBenefits": {
+        "data": []
+      },
+      "whereSold": {
+        "data": []
+      }
+    }
+  },
+  "meta": {}
+}

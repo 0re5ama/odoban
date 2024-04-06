@@ -1,0 +1,36 @@
+<odoban-web-experience-header></odoban-web-experience-header>
+<odoban-web-experience-header-banner
+  [src]="applicationPage.headerBannerImage.data.attributes.url"></odoban-web-experience-header-banner>
+<div class="green-bg">
+
+  <div class="application-page">
+    <img class="background-art" [src]="scentProductCard.pageBackgroundArt" />
+    <div class="application-container">
+      <owe-sidebar [sidebar]="sidebar" [onSelect]="onSelect"></owe-sidebar>
+      <h2 class="md:hidden text-center product-list__title" [ngStyle]="{ color: scentProductCard.bgColor }">
+        {{ scentProductCard.title }}
+      </h2>
+      <div class="product-list">
+        <owe-product-card *ngFor="let product of productOptions" [productCard]="product"></owe-product-card>
+      </div>
+    </div>
+    <div class="owe-container my-3 md:my-8">
+      <h1>Helpful Tips & Tricks</h1>
+      <div class="card-list pt-3">
+        <odoban-web-experience-helpful-tips *ngFor="let card of cardDataList" [cardData]="card"
+          class="helpful-tips"></odoban-web-experience-helpful-tips>
+      </div>
+    </div>
+    <div class="owe-container">
+      <h3 class="section-title">Suggested Products</h3>
+      <div class="carousel pt-1 mb-4 md:mb-0">
+        <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="pt-6">
+    <odoban-web-experience-footer></odoban-web-experience-footer>
+  </div>
+</div>

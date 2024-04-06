@@ -1,0 +1,141 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "createdAt": "2024-03-24T19:39:29.876Z",
+      "updatedAt": "2024-03-31T01:21:47.161Z",
+      "publishedAt": "2024-03-24T19:39:31.593Z",
+      "headerBannerImage": {
+        "data": {
+          "id": 8,
+          "attributes": {
+            "name": "ODO-5 1.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 1728,
+            "height": 293,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_ODO-5 1.png",
+                "hash": "thumbnail_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 245,
+                "height": 42,
+                "size": 27.49,
+                "url": "/uploads/thumbnail_ODO_5_1_4bbb4be1cb.png"
+              },
+              "small": {
+                "name": "small_ODO-5 1.png",
+                "hash": "small_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 500,
+                "height": 85,
+                "size": 108.46,
+                "url": "/uploads/small_ODO_5_1_4bbb4be1cb.png"
+              },
+              "medium": {
+                "name": "medium_ODO-5 1.png",
+                "hash": "medium_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 750,
+                "height": 127,
+                "size": 243.04,
+                "url": "/uploads/medium_ODO_5_1_4bbb4be1cb.png"
+              },
+              "large": {
+                "name": "large_ODO-5 1.png",
+                "hash": "large_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 1000,
+                "height": 170,
+                "size": 429.59,
+                "url": "/uploads/large_ODO_5_1_4bbb4be1cb.png"
+              }
+            },
+            "hash": "ODO_5_1_4bbb4be1cb",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 322.61,
+            "url": "/uploads/ODO_5_1_4bbb4be1cb.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-03-14T03:17:58.628Z",
+            "updatedAt": "2024-03-23T20:56:50.524Z"
+          }
+        }
+      },
+      "productSlider": {
+        "id": 4,
+        "sectionLabel": "Our Products",
+        "allProductsLabel": "All Products",
+        "allProductsImage": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "name": "All Products.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 748,
+              "height": 828,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_All Products.png",
+                  "hash": "thumbnail_All_Products_4f2e14f2a7",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 141,
+                  "height": 156,
+                  "size": 40.66,
+                  "url": "/uploads/thumbnail_All_Products_4f2e14f2a7.png"
+                },
+                "small": {
+                  "name": "small_All Products.png",
+                  "hash": "small_All_Products_4f2e14f2a7",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 452,
+                  "height": 500,
+                  "size": 292.34,
+                  "url": "/uploads/small_All_Products_4f2e14f2a7.png"
+                },
+                "medium": {
+                  "name": "medium_All Products.png",
+                  "hash": "medium_All_Products_4f2e14f2a7",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 678,
+                  "height": 750,
+                  "size": 582.44,
+                  "url": "/uploads/medium_All_Products_4f2e14f2a7.png"
+                }
+              },
+              "hash": "All_Products_4f2e14f2a7",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 135.64,
+              "url": "/uploads/All_Products_4f2e14f2a7.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-14T01:55:25.437Z",
+              "updatedAt": "2024-03-14T03:10:22.076Z"
+            }
+          }
+        }
+      }
+    }
+  },
+  "meta": {}
+}

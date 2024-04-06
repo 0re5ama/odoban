@@ -33,8 +33,38 @@ import { FragranceState } from './store/fragrance/fragrance.state';
 import { HttpClientModule } from '@angular/common/http';
 import { ProductDetailsAccordianMenuComponent } from './shared/components/product-details-accordian-menu/product-details-accordian-menu.component';
 import { ProductReviewsComponent } from './shared/components/product-reviews/product-reviews.component';
+import { ScentPageComponent } from './pages/scent-page/scent-page.component';
+import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
+import { SprayPageComponent } from './pages/spray-page/spray-page.component';
+import { ScentLandingPageComponent } from './pages/scent-landing-page/scent-landing-page.component';
+import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
+import { BlogPageComponent } from './pages/blog-page/blog-page.component';
+import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
+import { HelpfulTipsComponent } from './shared/components/helpful-tips/helpful-tips.component';
 import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ContactState } from './store/contact/contact.state';
+import { CommunityState } from './store/community/community.state';
+import { OdoBanditState } from './store/odobandit/odobandit.state';
+import { OdoShowState } from './store/odoshow/odoshow.state';
+import { FAQState } from './store/faq/faq.state';
+import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
+import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
+import { AboutState } from './store/about/about.state';
+import { WhereSoldState } from './store/where-sold/where-sold.state';
+import { ScentState } from './store/scent/scent.state';
+import { ReviewFormComponent } from './shared/components/product-reviews/review-form/review-form.component';
+import { ButtonModule } from 'primeng/button';
+import { InputTextModule } from 'primeng/inputtext';
+import { RatingModule } from 'primeng/rating';
+import { NewsletterComponent } from './shared/components/newsletter/newsletter.component';
+import { ExclusionState } from './store/exclusion/exclusion.state';
+import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
+import { ApplicationState } from './store/application/application.state';
+import { ApplicationPageState } from './store/application-page/application-page.state';
+import { ScentLandingState } from './store/scent-landing/scent-landing.state';
+import { ApplicationLandingState } from './store/application-landing/application-landing.state';
+import { CategoryState } from './store/category/category.state';
+import { ProductHomePageState } from './store/product-home-page/product-home-page.state';
 
 @NgModule({
   declarations: [
@@ -49,6 +79,7 @@ import { ContactState } from './store/contact/contact.state';
     SecondaryBannerComponent,
     ProductPageComponent,
     HelpfulTipsAndTricksComponent,
+    HelpfulTipsComponent,
     HeaderBannerComponent,
     CommunityPageComponent,
     OdoBanditsPageComponent,
@@ -56,11 +87,21 @@ import { ContactState } from './store/contact/contact.state';
     OdoShowPageComponent,
     ProductDetailsTabMenuComponent,
     ProductPageComponent,
+    ScentPageComponent,
+    ScentLandingPageComponent,
+    ApplicationLandingComponent,
+    ApplicationsPageComponent,
+    SprayPageComponent,
+    AllProductsPageComponent,
     YoutubeSectionComponent,
     ProductHomePageComponent,
     ProductDetailsAccordianMenuComponent,
     ProductReviewsComponent,
+    BlogPageComponent,
+    BlogDetailComponent,
     ContactUsComponent,
+    ReviewFormComponent,
+    NewsletterComponent,
   ],
   imports: [
     BrowserModule,
@@ -69,14 +110,46 @@ import { ContactState } from './store/contact/contact.state';
     RouterModule,
     AppRoutingModule,
     HttpClientModule,
-    NgxsModule.forRoot([AppState, FragranceState, ContactState], {
-      developmentMode: !environment.production,
-    }),
+    NgxsModule.forRoot(
+      [
+        AppState,
+        FragranceState,
+        CategoryState,
+        ApplicationState,
+        ContactState,
+        CommunityState,
+        ProductHomePageState,
+        OdoBanditState,
+        OdoShowState,
+        ScentLandingState,
+        ApplicationLandingState,
+        ScentState,
+        ApplicationPageState,
+        FAQState,
+        AboutState,
+        WhereToBuyState,
+        WhereSoldState,
+        ExclusionState,
+      ],
+      {
+        developmentMode: !environment.production,
+      }
+    ),
     NgxsLoggerPluginModule.forRoot(),
     NgxsReduxDevtoolsPluginModule.forRoot(),
     NgxsRouterPluginModule.forRoot(),
     OdobanUiLibraryModule,
+    RecaptchaV3Module,
+    ButtonModule,
+    InputTextModule,
+    RatingModule,
   ],
   bootstrap: [AppComponent],
+  providers: [
+    {
+      provide: RECAPTCHA_V3_SITE_KEY,
+      useValue: '6LfKLKgpAAAAAAT71OMrsapJJsnGzWwjeRN067f1',
+    },
+  ],
 })
 export class AppModule {}

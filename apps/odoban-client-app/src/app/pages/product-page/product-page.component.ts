@@ -13,8 +13,8 @@ import { CarouselComponentModel, CarouselOption } from '@odoban-web-experience/o
 })
 
 export class ProductPageComponent implements OnInit{
-  product!: ProductModel | undefined;
-  selectedScent: { label: string, image: string, color: string, background: string } | undefined;
+  product: ProductModel | undefined;
+  selectedScent!: { label: string, image: string, color: string, background: string };
 
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,

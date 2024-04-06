@@ -4,6 +4,8 @@ import { Select, Store } from '@ngxs/store';
 import * as ContactActions from '../../store/contact/contact.actions';
 import { Contact } from '../../model/contact.model';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
+import { ReCaptchaV3Service } from 'ng-recaptcha';
+import { HttpClient } from '@angular/common/http';
 
 @Component({
   selector: 'odoban-web-experience-contact-us',
@@ -19,7 +21,9 @@ export class ContactUsComponent{
 
   contact = {} as Contact;
   constructor(private store: Store,
-              private fb: FormBuilder) {
+              private fb: FormBuilder,
+              private recaptchaV3Service: ReCaptchaV3Service,
+              private httpClient: HttpClient) {
     this.initData();
     this.setData();
     this.contactForm = this.fb.group({
@@ -35,7 +39,7 @@ export class ContactUsComponent{
   }
 
   setData() {
-    this.contact$.subscribe((contact: Contact) => {
+    this.contact$.pipe().subscribe((contact: Contact) => {
       this.contact = contact;
     });
   }
@@ -47,9 +51,32 @@ export class ContactUsComponent{
         control?.markAsTouched({ onlySelf: true });
       });
       return;
+    } else {
+      this.recaptchaV3Service.execute('submitForm').subscribe((token: string) => {
+        const formData = {
+          token: token,
+          formName: 'contactForm',
+          formData: {...this.contactForm.value},
+        };
+        // Call the signup (or similar) method to handle the form submission
+        this.signup(formData);
+        console.log(formData)
+      });
     }
-    else {
-      console.log(this.contactForm.value);
-    }
+  }
+
+  signup(formData: any) {
+    this.httpClient.post('http://localhost:1337/api/ezforms/submit', formData).subscribe({
+      next: (response) => {
+        // Handle successful submission
+        console.log('Form submitted successfully', response);
+      },
+      error: (error) => {
+        if (error.error.score) {
+          console.error(`Submission failed, score was too low: ${error.error.score}`);
+          console.error('Error submitting form', error);
+        }
+      }
+    });
   }
 }

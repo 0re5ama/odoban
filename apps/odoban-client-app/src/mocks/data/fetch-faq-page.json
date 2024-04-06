@@ -1,0 +1,148 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "title": "How can we help?",
+      "description": "<p>Need further assistance?<br>Contact our team here.</p>",
+      "faqTitle": "Frequently Asked Questions",
+      "createdAt": "2024-03-24T23:47:38.915Z",
+      "updatedAt": "2024-03-25T00:34:33.202Z",
+      "publishedAt": "2024-03-25T00:17:49.134Z",
+      "headerBannerImage": {
+        "data": {
+          "id": 8,
+          "attributes": {
+            "name": "ODO-5 1.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 1728,
+            "height": 293,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_ODO-5 1.png",
+                "hash": "thumbnail_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 245,
+                "height": 42,
+                "size": 27.49,
+                "url": "/uploads/thumbnail_ODO_5_1_4bbb4be1cb.png"
+              },
+              "small": {
+                "name": "small_ODO-5 1.png",
+                "hash": "small_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 500,
+                "height": 85,
+                "size": 108.46,
+                "url": "/uploads/small_ODO_5_1_4bbb4be1cb.png"
+              },
+              "medium": {
+                "name": "medium_ODO-5 1.png",
+                "hash": "medium_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 750,
+                "height": 127,
+                "size": 243.04,
+                "url": "/uploads/medium_ODO_5_1_4bbb4be1cb.png"
+              },
+              "large": {
+                "name": "large_ODO-5 1.png",
+                "hash": "large_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 1000,
+                "height": 170,
+                "size": 429.59,
+                "url": "/uploads/large_ODO_5_1_4bbb4be1cb.png"
+              }
+            },
+            "hash": "ODO_5_1_4bbb4be1cb",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 322.61,
+            "url": "/uploads/ODO_5_1_4bbb4be1cb.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-03-14T03:17:58.628Z",
+            "updatedAt": "2024-03-23T20:56:50.524Z"
+          }
+        }
+      },
+      "faqs": {
+        "data": [
+          {
+            "id": 5,
+            "attributes": {
+              "createdAt": "2024-03-24T23:54:30.758Z",
+              "updatedAt": "2024-03-25T00:13:03.532Z",
+              "publishedAt": "2024-03-24T23:54:37.067Z",
+              "title": "How often should I mix OdoBan concentrate to make a new use solution?",
+              "description": "<p>We recommend mixing fresh use-solutions daily or when visibly&nbsp;dirty.</p>",
+              "category": "General"
+            }
+          },
+          {
+            "id": 3,
+            "attributes": {
+              "createdAt": "2024-03-24T23:29:13.190Z",
+              "updatedAt": "2024-03-25T00:15:58.533Z",
+              "publishedAt": "2024-03-24T23:29:14.444Z",
+              "title": "How do you mix OdoBan to make the Air Freshener dilution like in the Ready-to-Use spray bottle?",
+              "description": "<p>The ratio to make the OdoBan air freshener dilution is 5:1 or 22 oz. / gallon. Let’s say you want to make a 1 quart bottle. First, add 5-1/2 oz. of OdoBan concentrate. Then, fill the bottle with 26-1/2 oz. of water. This will make a quart bottle or 32 oz. Below is a mixing chart for other bottle sizes at the air freshener dilution ratio.</p>",
+              "category": "Concentrate"
+            }
+          },
+          {
+            "id": 1,
+            "attributes": {
+              "createdAt": "2024-03-24T23:26:49.005Z",
+              "updatedAt": "2024-03-25T00:13:15.204Z",
+              "publishedAt": "2024-03-24T23:26:50.790Z",
+              "title": "Do you offer OdoBan coupons?",
+              "description": "<p>OdoBan products are American-made and carefully formulated&nbsp;to be incredibly effective, yet affordable. To keep prices low, we do not directly offer OdoBan manufacturer discounts or coupons at this time.</p><p>However, OdoBan retail partners (including The Home Depot, Sam’s Club, and other OdoBan retailers) may sometimes offer limited-time deals or promotions for OdoBan products. These special discounts and/or promotions may be offered directly from retailers on their websites or in-store printed promotional materials.</p><p><strong>Coupon Fraud Warning:</strong> There are no authentic OdoBan coupons available from the manufacturer (Clean Control Corporation) at this time. OdoBan coupons with discounts from the manufacturer are fraudulent. The use of these fraudulent coupons should not be attempted. For questions about the authenticity of OdoBan promotions, please <a href=\"https://odoban.com/contact/\">contact us</a>.</p>",
+              "category": "General"
+            }
+          },
+          {
+            "id": 4,
+            "attributes": {
+              "createdAt": "2024-03-24T23:30:24.371Z",
+              "updatedAt": "2024-03-25T00:14:16.975Z",
+              "publishedAt": "2024-03-24T23:30:26.935Z",
+              "title": "What is the most effective deodorizing method for carpets?",
+              "description": "<p>Before treating with OdoBan Ready to Use spray, remove as much loose soil from the area as you can. For wet pee spots, soak as much liquid up as possible using clean rags or paper towels and pressure. Do not scrub the carpet, as this can damage carpet fibers, altering their appearance.&nbsp; For normal spots , spray OdoBan on the spot, thoroughly wetting but not soaking the carpet. Allow OdoBan to sit on the spot for 10 minutes, before press drying with a clean cloth or paper towel. Do not scrub. Repeat application and drying, as needed.&nbsp; To remove odors caused by dried pet urine that has soaked deep into the carpet, a soaking application may be necessary. Pour the OdoBan solution on the stain, saturating the surface. This will allow OdoBan to reach the source of the pet urine odors deep in the sponge rubber, below the carpet’s surface. Allow OdoBan to sit for 10 minutes, before press drying with a clean cloth. Do not scrub. Repeat press drying until cloth comes away dry. A carpet extractor or wet vacuum may also be used. Proper drying is critical. Repeat application and drying, as needed.</p>",
+              "category": "Continuous Spray"
+            }
+          },
+          {
+            "id": 2,
+            "attributes": {
+              "createdAt": "2024-03-24T23:27:34.938Z",
+              "updatedAt": "2024-03-25T00:16:33.483Z",
+              "publishedAt": "2024-03-24T23:27:37.469Z",
+              "title": "I’m not sure what dilution ratio to use when the instructions are given in a range?",
+              "description": "<p>In the beginning, it is always best to use the least amount of OdoBan necessary for a particular application. Use higher concentrations only when you need it.</p>",
+              "category": "Concentrate"
+            }
+          }
+        ]
+      },
+      "newsletterForm": {
+        "id": 5,
+        "newsletterTitle": "Get product updates, tips & tricks & more!",
+        "nameLabel": "Name",
+        "emailLabel": "Email",
+        "buttonLabel": "Subscribe"
+      }
+    }
+  },
+  "meta": {}
+}
