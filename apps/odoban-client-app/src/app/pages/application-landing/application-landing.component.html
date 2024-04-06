@@ -1,28 +1,22 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
-
-<div class="owe-container">
-  <div class="item-links pt-3 pb-3 md:pb-8">
-    <a
-      *ngFor="let application of applications"
-      [routerLink]="['/applications', { id: application.applicationId }]"
-      class="item-link text-center"
-    >
-      <img
-        src="{{
+<div class="green-bg">
+  <div class="owe-container">
+    <div class="item-links pt-3 pb-3 md:pb-8">
+      <a *ngFor="let application of applications" [routerLink]="['/applications', { id: application.applicationId }]"
+        class="item-link text-center">
+        <img src="{{
           application.icon?.data?.attributes?.url || '/assets/default.png'
-        }}"
-        [alt]="application.name"
-      />
-      <p class="image-link-text">{{ application.name }}</p>
-    </a>
+        }}" [alt]="application.name" />
+        <p class="image-link-text">{{ application.name }}</p>
+      </a>
+    </div>
+    <h3 class="section-title">Suggested Products</h3>
+    <div class="pt-1 mb-4 md:mb-0">
+      <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+    </div>
   </div>
-  <h3 class="section-title">Suggested Products</h3>
-  <div class="pt-1 mb-4 md:mb-0">
-    <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+  <div class="pt-6">
+    <odoban-web-experience-footer></odoban-web-experience-footer>
   </div>
-</div>
-
-<div class="pt-6">
-  <odoban-web-experience-footer></odoban-web-experience-footer>
 </div>

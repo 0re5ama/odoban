@@ -1,67 +1,89 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner
-  [src]="about.headerBannerImage.data.attributes.url"
-></odoban-web-experience-header-banner>
-<div class="flex title-container">
-  <p class="title">{{ about.pageTitle }}</p>
-</div>
-<div class="flex profile-section-container">
-  <div class="profile-content-container" [innerHTML]="about.entrepreneurDetail"></div>
-  <div class="flex profile-image-container">
-    <owe-image [image]="about.entrepreneurImage" [imageSize]="ImageSize.medium" />
+  [src]="about.headerBannerImage.data.attributes.url"></odoban-web-experience-header-banner>
+<div class="green-bg">
+
+  <div class="flex title-container">
+    <p class="title">{{ about.pageTitle }}</p>
   </div>
-</div>
-<div style="background: #0b7a35; color: #ffffff" class="history-section">
-  <h3>{{ about.historyTitle }}</h3>
-  <div [innerHTML]="about.historyDetail"></div>
-</div>
-<div class="flex text-cards-container justify-content-between">
-  <div class="flex text-card-container">
-    <div class="flex text-card-image-container">
-      <owe-image [image]="about.progressDetailCardOneImage" [imageSize]="ImageSize.small" />
-    </div>
-    <div class="text-card-content" [innerHTML]="about.progressDetailCardOneText"></div>
-  </div>
-  <div class="flex text-card-container" id="text-card-second">
-    <div class="flex text-card-image-container" id="text-card-second--image-container">
-      <owe-image [image]="about.progressDetailCardTwoImage" [imageSize]="ImageSize.small" />
-    </div>
-    <div class="text-card-content" id="text-card-second--content" [innerHTML]="about.progressDetailCardTwoText"></div>
-  </div>
-</div>
-<div class="flex couple-cards-section">
-  <div class="flex couple-card-first">
-    <div class="couple-card-first--image-container--first">
-      <owe-image [image]="about.awardDetailCardOneImageOne" [imageSize]="ImageSize.thumbnail" />
-    </div>
-    <div [innerHTML]="about.awardDetailCardOneText"></div>
-    <div class="couple-card-first--image-container--second" id="">
-      <owe-image [image]="about.awardDetailCardOneImageTwo" [imageSize]="ImageSize.thumbnail" />
+  <div class="flex profile-section-container">
+    <div class="profile-content-container" [innerHTML]="about.entrepreneurDetail"></div>
+    <div class="flex profile-image-container">
+      <owe-image [image]="about.entrepreneurImage" [imageSize]="ImageSize.medium" />
     </div>
   </div>
-  <div class="flex couple-card-second">
-    <h3>{{ about.awardDetailCardTwoTitle }}</h3>
-    <div [innerHTML]="about.awardDetailCardTwoText"></div>
-    <div class="couple-card-second--image-container">
+  <div style="background: #0b7a35; color: #ffffff" class="history-section">
+    <h3>{{ about.historyTitle }}</h3>
+    <div [innerHTML]="about.historyDetail"></div>
+  </div>
+  <div class="flex text-cards-container justify-content-between">
+    <div class="flex text-card-container">
+      <div class="flex text-card-image-container">
+        <owe-image [image]="about.progressDetailCardOneImage" [imageSize]="ImageSize.small" />
+      </div>
+      <div class="text-card-content" [innerHTML]="about.progressDetailCardOneText"></div>
+    </div>
+    <div class="flex text-card-container" id="text-card-second">
+      <div class="flex text-card-image-container" id="text-card-second--image-container">
+        <owe-image [image]="about.progressDetailCardTwoImage" [imageSize]="ImageSize.small" />
+      </div>
+      <div class="text-card-content" id="text-card-second--content" [innerHTML]="about.progressDetailCardTwoText"></div>
+    </div>
+  </div>
+  <div class="flex couple-cards-section">
+    <div class="flex couple-card-first">
+      <div class="couple-card-first--image-container--first">
+        <owe-image [image]="about.awardDetailCardOneImageOne" [imageSize]="ImageSize.thumbnail" />
+      </div>
+      <div [innerHTML]="about.awardDetailCardOneText"></div>
+      <div class="couple-card-first--image-container--second" id="">
+        <owe-image [image]="about.awardDetailCardOneImageTwo" [imageSize]="ImageSize.thumbnail" />
+      </div>
+    </div>
+    <div class="flex couple-card-second">
+      <h3>{{ about.awardDetailCardTwoTitle }}</h3>
+      <div [innerHTML]="about.awardDetailCardTwoText"></div>
+      <div class="couple-card-second--image-container">
+        <owe-image [image]="about.awardDetailCardTwoImage" [imageSize]="ImageSize.thumbnail" />
+      </div>
+    </div>
+  </div>
+  <div class="owe-container">
+    <div class="no-natz-section pt-7 flex align-items-center flex-column">
       <owe-image [image]="about.awardDetailCardTwoImage" [imageSize]="ImageSize.thumbnail" />
+      <div class="no-natz-content p-4 md:p-7 mt-4 text-center">
+        <p>In 2022, Clean Control Corporation acquired NoNatz, Inc., makers
+          of natural botanical, deet-free insect repellents.
+        </p>
+        <p>
+          The No Natz line of products was developed by David Damino and his family in Dublin, Georgia. Originally made
+          for
+          friends and family, No Natz quickly became a best-selling botanical bug spray in the United States. The
+          product
+          line includes bug sprays for gnats and mosquitos, and insect repelling candles. For more info on No Natz
+          products,
+          please visit https://nonatz.com.</p>
+      </div>
     </div>
   </div>
-</div>
-<div class="my-5">
-  <h3 style="text-align: center" [innerHTML]="about.goGreenTitle">
-  </h3>
-</div>
-<div class="flex align-items-center justify-content-center mb-2 mid-title">
-  <b style="text-align: center" [innerHTML]="about.goGreenDescription">
-  </b>
-</div>
-<div class="sustainability-section">
-  <div *ngFor="let card of about.goGreenCards" class="sustainability-tile" id="solar-energy">
-    <h3 [innerHTML]="card.goGreenCardTitle"></h3>
-    <p [innerHTML]="card.goGreenCardText"></p>
+  <div class="my-5">
+    <h3 style="text-align: center" [innerHTML]="about.goGreenTitle">
+    </h3>
+  </div>
+  <div class="flex align-items-center justify-content-center mb-2 mid-title">
+    <b style="text-align: center" [innerHTML]="about.goGreenDescription">
+    </b>
+  </div>
+  <div class="sustainability-section">
+    <div *ngFor="let card of about.goGreenCards" class="sustainability-tile" id="solar-energy">
+      <h3 [innerHTML]="card.goGreenCardTitle"></h3>
+      <p [innerHTML]="card.goGreenCardText"></p>
+    </div>
+  </div>
+  <div class="py-8">
+    <odoban-web-experience-newsletter [newsletter]="about.newsletterForm"></odoban-web-experience-newsletter>
+  </div>
+  <div class="pt-6">
+    <odoban-web-experience-footer></odoban-web-experience-footer>
   </div>
 </div>
-<div class="py-8">
-  <odoban-web-experience-newsletter [newsletter]="about.newsletterForm"></odoban-web-experience-newsletter>
-</div>
-<odoban-web-experience-footer></odoban-web-experience-footer>

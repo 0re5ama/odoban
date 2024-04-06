@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import * as AboutActions from '../../store/about/about.actions';
 import { AboutState } from '../../store/about/about.state';
 import { Select, Store } from '@ngxs/store';
@@ -9,6 +9,7 @@ import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
   selector: 'odoban-web-experience-our-story',
   templateUrl: './our-story.component.html',
   styleUrls: ['./our-story.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class OurStoryComponent {
   // @ts-ignore
