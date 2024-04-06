@@ -33,7 +33,6 @@
   text-align: right;
 }
 
-
 .rounded-image-container {
   width: 50%;
   height: auto;
@@ -47,14 +46,11 @@
   }
 }
 
-
 .main {
+  margin-top: -50px;
   background-color: #079549;
   color: white;
   padding: 0 6rem;
-  top: -50px;
-  z-index: -1;
-  position: relative;
 }
 .owe-slider-menu-card {
   background-color: white !important;
@@ -136,4 +132,60 @@
   margin-top: 0;
   text-align: center;
   color: white;
+}
+.banner-carousel {
+  @media (min-width: 768px) {
+    position: relative;
+    bottom: 140px;
+    margin-bottom: -100px;
+  }
+}
+
+//  Slider Menu Card
+.product-home-slider-menu {
+  position: relative;
+  &:before {
+    content: '';
+    width: 100%;
+    height: 50%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: #079549;
+    z-index: -9;
+  }
+  h3 {
+    margin: 0;
+    font-size: 45px;
+  }
+  .owe-slider-menu-card {
+    padding: 2rem;
+    background-image: none;
+    background-color: #f2f2f2;
+    border-radius: 0 200px 0 200px;
+    box-shadow: 0 0 10px 0px rgba(0, 0, 0, 0.3);
+  }
+  .owe-slider-menu-card
+    .tab-menu-container
+    .p-tabmenu-nav
+    .p-tabmenuitem.p-highlight {
+    border-bottom: 3px solid white;
+  }
+  .owe-slider-menu-card
+    .tab-menu-container
+    .p-tabmenu-nav
+    .p-tabmenuitem.p-highlight
+    .p-menuitem-link {
+    color: #368d42;
+  }
+  .owe-slider-menu-card
+    .tab-menu-container
+    .p-tabmenu-nav
+    .p-tabmenuitem
+    .p-menuitem-link {
+    color: #444444;
+  }
+  .owe-slider-menu-card .tab-menu__content-container {
+    color: #7c7c7c;
+  }
 }

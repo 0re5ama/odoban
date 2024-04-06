@@ -2,6 +2,11 @@
 <div>
     <img class="secondary-header-image" src='assets/secondary-header-image.png' alt='OdoBandits Logo'>
 </div>
+<div class="owe-container banner-carousel">
+    <div class="pt-1 mb-4 md:mb-0">
+        <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+    </div>
+</div>
 
 
 <h3 class="application-header">Applications</h3>
@@ -19,39 +24,51 @@
         <img src="assets/application-girl.png" alt="Clickable Image" class="application-section-2-image">
     </div>
 </div>
+<div class="green-bg">
 
-<div class="main">
-    <div class="left-content">
-        <!-- Left-aligned content goes here -->
-        <h2>About Our Products</h2>
-        <p>When used in air freshener products, eucalyptus can create a
-          refreshing and energizing atmosphere in the surrounding
-          environment. The scent of eucalyptus is believed to have numerous
-          benefits, including promoting respiratory health, relieving stress,
-          and improving mental focus.</p>
-    </div>
-    <div class="container">
-        <div class='rounded-image-container'>
-            <img class="rounded-image" src='assets/product--home-image.png' alt='our-story-header'>
+    <div class="main">
+        <div class="left-content">
+            <!-- Left-aligned content goes here -->
+            <h2>About Our Products</h2>
+            <p>When used in air freshener products, eucalyptus can create a
+                refreshing and energizing atmosphere in the surrounding
+                environment. The scent of eucalyptus is believed to have numerous
+                benefits, including promoting respiratory health, relieving stress,
+                and improving mental focus.</p>
         </div>
-        <div class="right-content">
-            <h2>What is the use?</h2>
-            <p>When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus. When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting respiratory health, relieving stress, and improving mental focus.</p>
+        <div class="container">
+            <div class='rounded-image-container'>
+                <img class="rounded-image" src='assets/product--home-image.png' alt='our-story-header'>
+            </div>
+            <div class="right-content">
+                <h2>What is the use?</h2>
+                <p>When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in
+                    the surrounding environment. The scent of eucalyptus is believed to have numerous benefits,
+                    including promoting respiratory health, relieving stress, and improving mental focus. When used in
+                    air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the
+                    surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including
+                    promoting respiratory health, relieving stress, and improving mental focus.</p>
+            </div>
         </div>
     </div>
-    <div>
-      <h3>Scents</h3>
-      <owe-slider-menu-card [sliderMenuCardModel]="sliderMenu">
-      </owe-slider-menu-card>
-    </div>
-</div>
-<div class="owe-container my-3 md:my-8">
+    <div class="product-home-slider-menu">
+        <div class="main m-0 pt-6 pb-4">
+            <h3>Scents</h3>
+        </div>
 
-    <h1>Helpful Tips & Tricks</h1>
-    <div class="card-list pt-3">
-        <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
-        <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
-        <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+        <owe-slider-menu-card [sliderMenuCardModel]="sliderMenu">
+        </owe-slider-menu-card>
     </div>
+    <div class="owe-container my-3 md:my-8">
+        <h1>Helpful Tips & Tricks</h1>
+        <div class="card-list pt-3">
+            <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+            <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+            <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+        </div>
+    </div>
+    <div class="pt-6">
+        <odoban-web-experience-footer></odoban-web-experience-footer>
+    </div>
+
 </div>
-<odoban-web-experience-footer></odoban-web-experience-footer>
