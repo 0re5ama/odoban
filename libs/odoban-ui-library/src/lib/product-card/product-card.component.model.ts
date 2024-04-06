@@ -3,4 +3,6 @@ export interface ProductCardComponentModel {
   title: string;
   description?: string;
   actionButtonLabel?: string;
+  bgColor?: string;
+  url?: string;
 }

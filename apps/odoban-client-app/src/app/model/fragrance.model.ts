@@ -1,4 +1,6 @@
+import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { ResponseModel } from './response.model';
+import { FetchProductResponseModel } from './product.model';
 
 export interface FetchFragrancesResponseModel
   extends ResponseModel<FragranceResponseModel[]> {
@@ -12,9 +14,12 @@ export interface FragranceResponseModel {
 
 export interface Fragrance {
   name: string;
-  fragranceId: string;
+  fragranceId: number;
   color: string;
   description: string;
-  image: string;
-  icon: string;
+  image: ImageModel;
+  icon: ImageModel;
+  pageBackgroundArt: ImageModel;
+  pageBannerImage: ImageModel;
+  products: FetchProductResponseModel;
 }

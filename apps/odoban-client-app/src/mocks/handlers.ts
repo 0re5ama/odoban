@@ -24,8 +24,140 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
-  http.get('*/api/catsy/contact-page', async () => {
+  http.get('*/api/catsy/applications', async () => {
+    const data = await fetch(`mocks/data/fetch-applications.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/where-solds', async () => {
+    const data = await fetch(`mocks/data/fetch-where-solds.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/main-categories', async () => {
+    const data = await fetch(`mocks/data/fetch-main-categories.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/types', async () => {
+    const data = await fetch(`mocks/data/fetch-types.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/labels', async () => {
+    const data = await fetch(`mocks/data/fetch-labels.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/catsy/product-benefits', async () => {
+    const data = await fetch(`mocks/data/fetch-product-benefits.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/social-links', async () => {
+    const data = await fetch(`mocks/data/fetch-social-links.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/posts', async () => {
+    const data = await fetch(`mocks/data/fetch-posts.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/exclusion', async () => {
+    const data = await fetch(`mocks/data/fetch-exclusion.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/contact-page', async () => {
     const data = await fetch(`mocks/data/fetch-contact-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/fan-page', async () => {
+    const data = await fetch(`mocks/data/fetch-fan-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/community-page', async () => {
+    const data = await fetch(`mocks/data/fetch-community-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/where-sold-page', async () => {
+    const data = await fetch(`mocks/data/fetch-where-sold-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/media-page', async () => {
+    const data = await fetch(`mocks/data/fetch-media-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/scent-landing-page', async () => {
+    const data = await fetch(`mocks/data/fetch-scent-landing-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/application-landing-page', async () => {
+    const data = await fetch(`mocks/data/fetch-application-landing-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/about-page', async () => {
+    const data = await fetch(`mocks/data/fetch-about-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/products-landing-page', async () => {
+    const data = await fetch(`mocks/data/fetch-products-landing-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/faq-page', async () => {
+    const data = await fetch(`mocks/data/fetch-faq-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/scent-page', async () => {
+    const data = await fetch(`mocks/data/fetch-scent-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/home-page', async () => {
+    const data = await fetch(`mocks/data/fetch-home-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/applications-page', async () => {
+    const data = await fetch(`mocks/data/fetch-applications-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/main-categories-page', async () => {
+    const data = await fetch(`mocks/data/fetch-main-categories-page.json`).then(
       (response) => response.json()
     );
     return HttpResponse.json(data);
@@ -42,6 +174,7 @@ const determineContentType = (imageName: string) => {
     gif: 'image/gif',
     tiff: 'image/tiff',
     webp: 'image/webp',
+    pdf: 'application/pdf'
   };
 
   if (extension && contentTypeMap[extension]) {

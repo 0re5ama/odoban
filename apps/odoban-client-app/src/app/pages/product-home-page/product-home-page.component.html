@@ -1,57 +1,76 @@
 <odoban-web-experience-header></odoban-web-experience-header>
- <div>
-    <img class="secondary-header-image" src='assets/secondary-header-image.png' alt='OdoBandits Logo'>
- </div>
-
-
-<h3 class="application-header">Applications</h3>
-<div class="application-container">
-    <div class="application-section-1">
-        <div class="application-buttons">
-            <a *ngFor="let application of applications" href="{{application.link}}" class="image-link">
-                <img src="{{application.imageUrl}}" alt="Clickable Image">
-                <p class="image-link-text">{{application.title}}</p>
-              </a>
-        </div>
-      
-    </div>
-    <div class="application-section-2">
-        <img src="assets/application-girl.png" alt="Clickable Image" class="application-section-2-image">
-    </div>
-</div>
-
-<div class="main">
-    <div class="left-content">
-        <!-- Left-aligned content goes here -->
-        <h2>About our Product</h2>
-        <p>TThe aaroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus. It
-            is a well-known fragrance that is often associated with promoting wellness and clarity.',
-            'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in the
-            surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including promoting
-            respiratory health, relieving stress, and improving mental focus.</p>
-    </div>
-<div class="container">
-    <div class="left-content">
-        <img class="rounded-image" src='assets/product--home-image.png' alt='our-story-header'>
-    </div>
-    <div class="right-content">
-        <h2>What is the use?</h2>
-        <p>TThe aaroma of eucalyptus is described as fresh, clean, and invigorating, with hints of mint and citrus.
-            It is a well-known fragrance that is often associated with promoting wellness and clarity.',
-            'When used in air freshener products, eucalyptus can create a refreshing and energizing atmosphere in
-            the surrounding environment. The scent of eucalyptus is believed to have numerous benefits, including
-            promoting respiratory health, relieving stress, and improving mental focus.</p>
-    </div>
-</div>
 <div>
-    <h3>Scents</h3>
-    <div>
-      <owe-slider-menu-card></owe-slider-menu-card>
+  <owe-image [image]="productHomePage.headerBannerImage" />
+</div>
+<div class="owe-container banner-carousel">
+  <div class="pt-1 mb-4 md:mb-0">
+    <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+  </div>
+</div>
+
+<h3 class="application-header">{{ productHomePage.applicationsTitle }}</h3>
+<div class="application-container">
+  <div class="application-section-1">
+    <div class="application-buttons">
+      <a
+        *ngFor="let application of applications"
+        [routerLink]="'/applications/' + application.applicationId"
+        class="image-link"
+      >
+        <owe-image
+          [image]="application.icon"
+          [imageSize]="ImageSize.thumbnail"
+        />
+        <p class="image-link-text">{{ application.name }}</p>
+      </a>
     </div>
+  </div>
+  <div class="application-section-2 hidden md:block">
+    <owe-image
+      [image]="productHomePage.applicationsBannerImage"
+      [imageSize]="ImageSize.small"
+      class="application-section-2-image"
+    />
+  </div>
 </div>
+<div class="green-bg">
+  <div class="main">
+    <div class="left-content">
+      <!-- Left-aligned content goes here -->
+      <h2>{{ productHomePage.applicationsDetailTitleOne }}</h2>
+      <div [innerHTML]="productHomePage.applicationsDetailTextOne"></div>
+    </div>
+    <div class="container align-items-center">
+      <div class="rounded-image-container mb-3">
+        <owe-image
+          class="rounded-image"
+          [image]="productHomePage.applicationsDetailImage"
+          [imageSize]="ImageSize.medium"
+        />
+      </div>
+      <div class="right-content">
+        <h2>{{ productHomePage.applicationsDetailTitleTwo }}</h2>
+        <div [innerHTML]="productHomePage.applicationsDetailTextTwo"></div>
+      </div>
+    </div>
+  </div>
+  <div class="product-home-slider-menu">
+    <div class="main m-0 pt-6 pb-4">
+      <h3>{{ productHomePage.scentsTitle }}</h3>
+    </div>
+
+    <owe-slider-menu-card [sliderMenuCardModel]="sliderMenu">
+    </owe-slider-menu-card>
+  </div>
+  <div class="owe-container my-3 md:my-8">
+    <h1>Helpful Tips & Tricks</h1>
+    <div class="card-list pt-3">
+      <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+      <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+      <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+    </div>
+  </div>
+  <div class="pt-6">
+    <odoban-web-experience-footer></odoban-web-experience-footer>
+  </div>
 </div>
-<h1>Helpful Tips & Tricks</h1>
-<div class="card-container">
-<odoban-web-experience-helpful-tips-and-tricks *ngFor="let card of cardDataList" [cardData]="card" class="helpful-tips"></odoban-web-experience-helpful-tips-and-tricks>
-</div>
-<odoban-web-experience-footer></odoban-web-experience-footer>

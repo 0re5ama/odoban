@@ -1,6 +1,6 @@
 .owe-slider-menu-card {
   padding: 2rem;
-  background-image: linear-gradient(#00A94F, #0F7D39);
+  background-image: linear-gradient(#00a94f, #0f7d39);
 
   .tab-menu-container {
     .p-tabmenu-nav {
@@ -14,7 +14,7 @@
         .p-menuitem-link {
           background: transparent;
           border: none;
-          color: #E1E1E1;
+          color: #e1e1e1;
         }
 
         &.p-highlight {
@@ -73,4 +73,21 @@
     object-fit: cover;
     border-radius: 50%;
   }
+}
+
+//  Navigation
+.p-tabmenu .p-tabmenu-nav-btn.p-link {
+  background: transparent;
+  color: #4caf50;
+  box-shadow: none !important;
+  svg {
+    width: 30px;
+    height: 30px;
+    path {
+      fill: #fff;
+    }
+  }
+}
+.p-tabmenu-nav-content {
+  margin: 0 40px;
 }

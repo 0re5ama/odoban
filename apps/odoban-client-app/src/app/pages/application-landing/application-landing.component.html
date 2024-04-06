@@ -1,0 +1,28 @@
+<odoban-web-experience-header></odoban-web-experience-header>
+<odoban-web-experience-header-banner
+  [src]="applicationLanding.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
+<div class="green-bg">
+  <div class="owe-container">
+    <div class="item-links pt-3 pb-3 md:pb-8">
+      <a
+        *ngFor="let application of applications"
+        [routerLink]="'/applications/' + application.applicationId"
+        class="item-link text-center"
+      >
+        <owe-image
+          [image]="application.icon"
+          [imageSize]="ImageSize.thumbnail"
+        />
+        <p class="image-link-text">{{ application.name }}</p>
+      </a>
+    </div>
+    <h3 class="section-title">Suggested Products</h3>
+    <div class="pt-1 mb-4 md:mb-0">
+      <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
+    </div>
+  </div>
+  <div class="pt-6">
+    <odoban-web-experience-footer></odoban-web-experience-footer>
+  </div>
+</div>

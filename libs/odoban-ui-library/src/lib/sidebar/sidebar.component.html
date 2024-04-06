@@ -1,0 +1,16 @@
+<div class="sidebar">
+    <h2 class="sidebar__title--mobile md:hidden" (click)="toggleShowDropdown()"
+        [ngStyle]="{'background-color': sidebar.bgColor}">
+        Scents
+    </h2>
+    <div class="sidebar__box" [ngClass]="{'visible': dropdownVisible}">
+        <h2 class="sidebar__title">
+            {{sidebar.title}}
+        </h2>
+        <div class="sidebar__links">
+            <a [ngClass]="{'active': opt.id == sidebar.activeOption}" *ngFor='let opt of sidebar.options'
+                (click)="selectOption(opt.id)"
+                [ngStyle]="{'color': opt.id == sidebar.activeOption ? sidebar.bgColor : '#000'}">{{opt.title}}</a>
+        </div>
+    </div>
+</div>

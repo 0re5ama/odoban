@@ -2,7 +2,8 @@
   <div id='info-banner-content-container' class='flex'>
     <div id='info-banner-content' class='flex'>
       <p id='info-banner-title' [style.color]="infoBanner.titleColor">{{ infoBanner.title }}</p>
-      <div id='info-banner-text-container' class='flex flex-wrap align-content-start' [style.color]="infoBanner.descriptionColor">
+      <div id='info-banner-text-container' class='flex flex-wrap align-content-start'
+        [style.color]="infoBanner.descriptionColor">
         <div id='info-banner-text' *ngFor='let paragraph of infoBanner.description' class='flex'>
           {{paragraph}}
         </div>
@@ -11,7 +12,7 @@
         </div>
       </div>
     </div>
-    <div id='info-banner-button-container' class='flex'>
+    <div *ngIf="!list" id='info-banner-button-container' class='flex'>
       <owe-button id='info-banner-button' [label]="'Our Products'" [styleClass]='"primary-inverse-button"'></owe-button>
     </div>
   </div>

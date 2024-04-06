@@ -1,42 +1,60 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<odoban-web-experience-header-banner></odoban-web-experience-header-banner>
-<div class='couple-cards'>
-  <owe-info-couple-cards></owe-info-couple-cards>
-</div>
-<div class='odo-bandits-container flex flex-column'>
-  <div class='odo-bandits-logo-container flex'>
-    <img src='assets/odo-bandits-logo.png' alt='OdoBandits Logo'>
-  </div>
-  <h3>
-    Fans Who Love OdoBan
-  </h3>
-  <p>
-    Welcome! We are happy you are here and want to thank you for being loyal customers. The OdoBandits is a group for OdoBan® enthusiasts and ambassadors to share success stories, pictures, tips & tricks, and just chat about all things clean. You will also have the opportunity to receive early notifications about new products and promotions. We would love your help to spread the word by tagging or hashtagging us in all your OdoBan worthy moments. Most importantly we want you to know we are big fans of YOU! Stay Fresh.
-  </p>
-</div>
-<owe-button (click)="onOdoBanditsClick()"
-            label='Become An OdoBandits!'
-            class='community-page-button'>
-</owe-button>
-<div class='odo-show-container flex flex-column'>
-  <div class='odo-show-header-container flex'>
-    <div class='odo-show-logo-container flex'>
-      <img src='assets/odo-show-logo.png' alt='OdoShow Logo'>
+<odoban-web-experience-header-banner
+  [src]="community.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
+<div class="green-bg">
+  <div class="owe-container">
+    <div class="community-hero my-3 md:my-8">
+      <h2>
+        {{ community.coupleCardTitle }}
+      </h2>
+      <owe-image
+        [image]="community.coupleCardImage"
+        [imageSize]="ImageSize.small"
+      />
     </div>
-    <h3>
-      Welcome to <br>
-      The OdoShow
-    </h3>
+    <div class="odo-bandits-container flex flex-column mb-3 md:mb-8">
+      <div class="odo-bandits-logo-container flex">
+        <owe-image
+          [image]="community.odoBanditsLogo"
+          [imageSize]="ImageSize.medium"
+        />
+      </div>
+      <h3>{{ community.odoBanditsTitle }}</h3>
+      <p>{{ community.odoBanditsDescription }}</p>
+      <owe-button
+        (click)="onOdoBanditsClick()"
+        [label]="community.odoBanditsButtonLabel"
+        class="community-page-button"
+      >
+      </owe-button>
+    </div>
+    <div class="odo-show-container flex flex-column">
+      <div class="odo-show-header-container flex">
+        <div class="odo-show-logo-container flex">
+          <img
+            [src]="community.odoShowLogo.data.attributes.url"
+            alt="OdoShow Logo"
+          />
+        </div>
+        <h3>{{ community.odoShowTitle }}</h3>
+      </div>
+      <p>{{ community.odoShowDescription }}</p>
+      <owe-button
+        (click)="onOdoShowClick()"
+        [label]="community.odoShowButtonLabel"
+        class="community-page-button"
+      >
+      </owe-button>
+    </div>
   </div>
-  <p>
-    Cleaning nerds, unite! The OdoShow is real cleaning talk and tips. It’s fun, helpful, and a little silly. Busting cleaning myths and misconceptions, while offering tips and ideas, witty banter, OdoBan news, and more! Presented by OdoBan, the original odor eliminator since 1980.
-  </p>
+  <div class="newsletter">
+    <odoban-web-experience-newsletter
+      [newsletter]="community.newsletterForm"
+    ></odoban-web-experience-newsletter>
+  </div>
+
+  <div class="pt-6">
+    <odoban-web-experience-footer></odoban-web-experience-footer>
+  </div>
 </div>
-<owe-button (click)="onOdoShowClick()"
-            label='Click for more!'
-            class='community-page-button'>
-</owe-button>
-<div class='newsletter'>
-  <owe-newsletter></owe-newsletter>
-</div>
-<!--<odoban-web-experience-footer></odoban-web-experience-footer>-->

@@ -1,0 +1,169 @@
+.main-navigation {
+  column-gap: 20px;
+  .has-sub-menu {
+    z-index: 999;
+    @media (max-width: 767px) {
+      width: 100%;
+    }
+    .main-navigation__link {
+      position: relative;
+      @media (min-width: 768px) {
+        &:before {
+          content: '';
+          width: 14px;
+          height: 14px;
+          position: absolute;
+          right: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          // background-image: url('../../../../../apps/odoban-client-app/src/assets/dropdown.svg');
+        }
+      }
+    }
+
+    .sub-menu {
+      @media (min-width: 768px) {
+        display: none;
+        position: absolute;
+        left: 0;
+        top: 55px;
+        padding-top: 130px;
+      }
+      @media (min-width: 992px) {
+        top: 85px;
+        padding-top: 82px;
+      }
+      .sub-menu-wrap {
+        width: 100%;
+        background: #fff;
+        @media (min-width: 768px) {
+          border-bottom: 8px solid var(--brand);
+        }
+      }
+
+      &__link {
+        flex: 0 0 calc(100% / 3);
+        text-align: center;
+        text-decoration: none;
+        @media (min-width: 768px) {
+          flex: 0 0 calc(100% / 7);
+        }
+        img {
+          width: auto;
+          height: 90px;
+          @media (min-width: 768px) {
+            height: 100px;
+          }
+        }
+        h4 {
+          color: var(--brand);
+          @media (max-width: 767px) {
+            font-size: 0.85rem;
+          }
+        }
+      }
+    }
+
+    &:hover {
+      .sub-menu {
+        display: flex;
+      }
+    }
+  }
+  &__link {
+    padding: 15px 20px;
+    color: var(--brand);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    @media (max-width: 767px) {
+      padding: 15px 0;
+      color: var(--text-dark);
+    }
+  }
+  &__wrap {
+    &:last-child,
+    &:nth-last-child(2) {
+      @media (max-width: 767px) {
+        display: none !important;
+      }
+    }
+  }
+  .owe-container {
+    @media (max-width: 767px) {
+      overflow-x: hidden;
+      padding: 0;
+      margin: 0 30px;
+      width: calc(100% - 60px);
+    }
+  }
+}
+
+.p-sidebar .p-sidebar-header {
+  padding: 0.75rem;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 9999;
+}
+.p-sidebar .p-sidebar-header + .p-sidebar-content {
+  padding-top: 1rem;
+}
+.p-sidebar-close .p-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.p-sidebar-left {
+  top: 190px;
+  border-top: 8px solid var(--brand);
+  height: calc(100vh - 190px);
+}
+
+.header--theme-brand {
+  .main-navigation__link {
+    @media (min-width: 768px) {
+      color: var(--white);
+    }
+  }
+  .main-navigation__link {
+    @media (min-width: 768px) {
+      &:before {
+        background-image: url('../../../../../apps/odoban-client-app/src/assets/dropdown-light.svg');
+      }
+    }
+  }
+}
+.header--theme-light {
+  .main-navigation__link {
+    @media (min-width: 768px) {
+      color: var(--brand);
+    }
+  }
+  .main-navigation__link {
+    @media (min-width: 768px) {
+      &:before {
+        background-image: url('../../../../../apps/odoban-client-app/src/assets/dropdown.svg');
+      }
+    }
+  }
+}
+.see-more-btn {
+  color: var(--brand);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.mobile-menu-footer {
+  column-gap: 2rem;
+  a {
+    width: 145px;
+    height: 44px;
+    background-color: var(--brand);
+    border-radius: 8px;
+    color: var(--white);
+    font-weight: 600;
+    line-height: 44px;
+    text-decoration: none;
+  }
+}

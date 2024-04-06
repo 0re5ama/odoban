@@ -1,0 +1,543 @@
+{
+  "data": [
+    {
+      "id": 8079607,
+      "attributes": {
+        "name": "Amazon.com",
+        "createdAt": "2024-03-21T01:18:07.390Z",
+        "updatedAt": "2024-03-21T02:37:40.029Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079608,
+      "attributes": {
+        "name": "Sam's Club",
+        "createdAt": "2024-03-21T01:18:07.497Z",
+        "updatedAt": "2024-03-31T18:18:20.200Z",
+        "logo": {
+          "data": {
+            "id": 305,
+            "attributes": {
+              "name": "Sam's Club.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 278,
+              "height": 157,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Sam's Club.png",
+                  "hash": "thumbnail_Sam_s_Club_e2bd6c6e8f",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 245,
+                  "height": 138,
+                  "size": 12.73,
+                  "url": "/uploads/thumbnail_Sam_s_Club_e2bd6c6e8f.png"
+                }
+              },
+              "hash": "Sam_s_Club_e2bd6c6e8f",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 3.01,
+              "url": "/uploads/Sam_s_Club_e2bd6c6e8f.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:18:14.899Z",
+              "updatedAt": "2024-03-31T18:18:14.899Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079609,
+      "attributes": {
+        "name": "Samsclub.com",
+        "createdAt": "2024-03-21T01:18:07.500Z",
+        "updatedAt": "2024-03-21T02:37:40.155Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079610,
+      "attributes": {
+        "name": "Walmart",
+        "createdAt": "2024-03-21T01:18:07.527Z",
+        "updatedAt": "2024-03-31T18:20:22.039Z",
+        "logo": {
+          "data": {
+            "id": 308,
+            "attributes": {
+              "name": "Walmart.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 345,
+              "height": 331,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Walmart.png",
+                  "hash": "thumbnail_Walmart_c80021315d",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 163,
+                  "height": 156,
+                  "size": 7.29,
+                  "url": "/uploads/thumbnail_Walmart_c80021315d.png"
+                }
+              },
+              "hash": "Walmart_c80021315d",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 4.44,
+              "url": "/uploads/Walmart_c80021315d.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:20:18.877Z",
+              "updatedAt": "2024-03-31T18:20:18.877Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079611,
+      "attributes": {
+        "name": "Walmart.com",
+        "createdAt": "2024-03-21T01:18:07.531Z",
+        "updatedAt": "2024-03-21T02:37:40.186Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079612,
+      "attributes": {
+        "name": "Ace Hardware",
+        "createdAt": "2024-03-21T01:18:07.360Z",
+        "updatedAt": "2024-03-31T18:15:43.334Z",
+        "logo": {
+          "data": {
+            "id": 301,
+            "attributes": {
+              "name": "Ace Hardware.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 278,
+              "height": 278,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Ace Hardware.png",
+                  "hash": "thumbnail_Ace_Hardware_48bc37ee60",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 9.12,
+                  "url": "/uploads/thumbnail_Ace_Hardware_48bc37ee60.png"
+                }
+              },
+              "hash": "Ace_Hardware_48bc37ee60",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 4,
+              "url": "/uploads/Ace_Hardware_48bc37ee60.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:15:34.968Z",
+              "updatedAt": "2024-03-31T18:15:34.968Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079613,
+      "attributes": {
+        "name": "Acehardware.com",
+        "createdAt": "2024-03-21T01:18:07.376Z",
+        "updatedAt": "2024-03-21T02:37:40.019Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079614,
+      "attributes": {
+        "name": "The Home Depot",
+        "createdAt": "2024-03-21T01:18:07.513Z",
+        "updatedAt": "2024-03-31T18:20:04.566Z",
+        "logo": {
+          "data": {
+            "id": 307,
+            "attributes": {
+              "name": "Home Depot.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 278,
+              "height": 278,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Home Depot.png",
+                  "hash": "thumbnail_Home_Depot_2b02f2d873",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 10.9,
+                  "url": "/uploads/thumbnail_Home_Depot_2b02f2d873.png"
+                }
+              },
+              "hash": "Home_Depot_2b02f2d873",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 6.56,
+              "url": "/uploads/Home_Depot_2b02f2d873.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:20:00.147Z",
+              "updatedAt": "2024-03-31T18:20:00.147Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079615,
+      "attributes": {
+        "name": "Homedepot.com",
+        "createdAt": "2024-03-21T01:18:07.462Z",
+        "updatedAt": "2024-03-21T02:37:40.112Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079616,
+      "attributes": {
+        "name": "Chewy.com",
+        "createdAt": "2024-03-21T01:18:07.414Z",
+        "updatedAt": "2024-03-31T18:16:40.935Z",
+        "logo": {
+          "data": {
+            "id": 303,
+            "attributes": {
+              "name": "Chewy.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 338,
+              "height": 100,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Chewy.png",
+                  "hash": "thumbnail_Chewy_33eb9710bd",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 245,
+                  "height": 72,
+                  "size": 13.16,
+                  "url": "/uploads/thumbnail_Chewy_33eb9710bd.png"
+                }
+              },
+              "hash": "Chewy_33eb9710bd",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 4.29,
+              "url": "/uploads/Chewy_33eb9710bd.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:16:38.874Z",
+              "updatedAt": "2024-03-31T18:16:38.874Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079617,
+      "attributes": {
+        "name": "Do it Best",
+        "createdAt": "2024-03-21T01:18:07.421Z",
+        "updatedAt": "2024-03-21T02:37:40.059Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079618,
+      "attributes": {
+        "name": "House-Hasson",
+        "createdAt": "2024-03-21T01:18:07.467Z",
+        "updatedAt": "2024-03-21T02:37:40.116Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079619,
+      "attributes": {
+        "name": "Ingles",
+        "createdAt": "2024-03-21T01:18:07.471Z",
+        "updatedAt": "2024-03-31T18:17:58.610Z",
+        "logo": {
+          "data": {
+            "id": 304,
+            "attributes": {
+              "name": "Ingles.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 278,
+              "height": 278,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Ingles.png",
+                  "hash": "thumbnail_Ingles_d5895ca97e",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 9.22,
+                  "url": "/uploads/thumbnail_Ingles_d5895ca97e.png"
+                }
+              },
+              "hash": "Ingles_d5895ca97e",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 4.5,
+              "url": "/uploads/Ingles_d5895ca97e.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:17:56.352Z",
+              "updatedAt": "2024-03-31T18:17:56.352Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079621,
+      "attributes": {
+        "name": "Dollar General",
+        "createdAt": "2024-03-21T01:18:07.426Z",
+        "updatedAt": "2024-03-31T18:19:22.826Z",
+        "logo": {
+          "data": {
+            "id": 306,
+            "attributes": {
+              "name": "Dollar General.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 279,
+              "height": 278,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Dollar General.png",
+                  "hash": "thumbnail_Dollar_General_b88869b1de",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 157,
+                  "height": 156,
+                  "size": 5.54,
+                  "url": "/uploads/thumbnail_Dollar_General_b88869b1de.png"
+                }
+              },
+              "hash": "Dollar_General_b88869b1de",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 2.33,
+              "url": "/uploads/Dollar_General_b88869b1de.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:19:15.496Z",
+              "updatedAt": "2024-03-31T18:19:15.496Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079622,
+      "attributes": {
+        "name": "True Value",
+        "createdAt": "2024-03-21T01:18:07.516Z",
+        "updatedAt": "2024-03-21T02:37:40.171Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079623,
+      "attributes": {
+        "name": "Spartan Nash",
+        "createdAt": "2024-03-21T01:18:07.503Z",
+        "updatedAt": "2024-03-21T02:37:40.160Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079625,
+      "attributes": {
+        "name": "Food City",
+        "createdAt": "2024-03-21T01:18:07.441Z",
+        "updatedAt": "2024-03-21T02:37:40.085Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079626,
+      "attributes": {
+        "name": "Certco Inc",
+        "createdAt": "2024-03-21T01:18:07.411Z",
+        "updatedAt": "2024-03-21T02:37:40.043Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079627,
+      "attributes": {
+        "name": "Bomgaars",
+        "createdAt": "2024-03-21T01:18:07.397Z",
+        "updatedAt": "2024-03-31T18:16:11.468Z",
+        "logo": {
+          "data": {
+            "id": 302,
+            "attributes": {
+              "name": "Bomgaars.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 278,
+              "height": 278,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_Bomgaars.png",
+                  "hash": "thumbnail_Bomgaars_d9567fb922",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 4.78,
+                  "url": "/uploads/thumbnail_Bomgaars_d9567fb922.png"
+                }
+              },
+              "hash": "Bomgaars_d9567fb922",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 1.67,
+              "url": "/uploads/Bomgaars_d9567fb922.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T18:16:08.272Z",
+              "updatedAt": "2024-03-31T18:16:08.272Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 8079628,
+      "attributes": {
+        "name": "Valley Fresh Market",
+        "createdAt": "2024-03-21T01:18:07.524Z",
+        "updatedAt": "2024-03-21T02:37:40.179Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079630,
+      "attributes": {
+        "name": "Orgill",
+        "createdAt": "2024-03-21T01:18:07.479Z",
+        "updatedAt": "2024-03-21T02:37:40.129Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079632,
+      "attributes": {
+        "name": "Webstaurant.com",
+        "createdAt": "2024-03-21T01:18:07.534Z",
+        "updatedAt": "2024-03-21T02:37:40.190Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079634,
+      "attributes": {
+        "name": "Pet SuperMarket",
+        "createdAt": "2024-03-21T01:18:07.483Z",
+        "updatedAt": "2024-03-21T02:37:40.132Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079638,
+      "attributes": {
+        "name": "Essendant",
+        "createdAt": "2024-03-21T01:18:07.433Z",
+        "updatedAt": "2024-03-21T02:37:40.075Z",
+        "logo": {
+          "data": null
+        }
+      }
+    },
+    {
+      "id": 8079640,
+      "attributes": {
+        "name": "Grainger",
+        "createdAt": "2024-03-21T01:18:07.444Z",
+        "updatedAt": "2024-03-21T02:37:40.090Z",
+        "logo": {
+          "data": null
+        }
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 25,
+      "pageCount": 2,
+      "total": 41
+    }
+  }
+}

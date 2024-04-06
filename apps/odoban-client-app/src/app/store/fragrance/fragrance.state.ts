@@ -4,6 +4,7 @@ import * as FragranceActions from './fragrance.actions';
 import { Fragrance } from '../../model/fragrance.model';
 import { FragranceService } from '../../services/fragrance.service';
 import { tap } from 'rxjs';
+import { ExclusionState } from '../exclusion/exclusion.state';
 
 interface FragranceStateModel {
   fragrances: Fragrance[];
@@ -11,7 +12,7 @@ interface FragranceStateModel {
 
 const FRAGRANCE_STATE_TOKEN = new StateToken<FragranceStateModel>('fragrance');
 
-@State({
+@State<FragranceStateModel>({
   name: FRAGRANCE_STATE_TOKEN,
   defaults: {
     fragrances: [],
@@ -21,9 +22,14 @@ const FRAGRANCE_STATE_TOKEN = new StateToken<FragranceStateModel>('fragrance');
 export class FragranceState {
   constructor(private fragranceService: FragranceService) {}
 
-  @Selector([FragranceState])
-  static fragrances(state: FragranceStateModel): Fragrance[] {
-    return state.fragrances;
+  @Selector([ExclusionState.excludedFragranceIds])
+  static fragrances(
+    state: FragranceStateModel,
+    excludedFragranceIds: number[]
+  ): Fragrance[] {
+    return state.fragrances.filter((fragrance) => {
+      return !excludedFragranceIds.includes(fragrance.fragranceId);
+    });
   }
 
   @Action(FragranceActions.FetchAll)
@@ -33,9 +39,10 @@ export class FragranceState {
         const state = ctx.getState();
         ctx.setState({
           ...state,
-          fragrances: result.data.map(
-            (fragranceResponseModel) => fragranceResponseModel.attributes
-          ),
+          fragrances: result.data.map((fragranceResponseModel) => ({
+            ...fragranceResponseModel.attributes,
+            fragranceId: fragranceResponseModel.id,
+          })),
         });
       })
     );

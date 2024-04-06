@@ -10,14 +10,13 @@ h3 {
 }
 
 .odo-bandits-container {
-  margin: 2rem 5rem 0 5rem;
   padding: 2rem 5rem;
-  background: #EBEBEB;
+  background: #ebebeb;
   border-radius: 0.5rem;
   align-items: center;
 
   .odo-bandits-logo-container {
-    width: 60%;
+    width: 50%;
     height: auto;
   }
 }
@@ -29,21 +28,18 @@ h3 {
 }
 
 .odo-show-container {
-  margin: 4rem 5rem 2rem 5rem;
   padding: 2rem 5rem;
-  background: #EBEBEB;
+  background: #ebebeb;
   border-radius: 0.5rem;
   align-items: center;
-  height: 23rem;
   justify-content: space-between;
 
   .odo-show-header-container {
     margin: 0 3rem;
     align-items: center;
-    height: 60%;
     justify-content: space-between;
 
-    .odo-show-logo-container{
+    .odo-show-logo-container {
       width: 30%;
       height: auto;
     }
@@ -63,7 +59,7 @@ img {
 }
 
 @media (max-width: 768px) {
-  h3{
+  h3 {
     text-align: center;
     font-size: 1.4rem;
   }
@@ -72,12 +68,10 @@ img {
   }
 
   .odo-bandits-container {
-    margin: 2rem 2rem 0 2rem;
     padding: 2rem 2rem;
   }
 
   .odo-show-container {
-    margin: 2rem 2rem 0 2rem;
     padding: 2rem 2rem;
     justify-content: space-between;
 
@@ -87,7 +81,7 @@ img {
         text-align: left;
       }
       margin: 0;
-      .odo-show-logo-container{
+      .odo-show-logo-container {
         width: 40%;
         height: auto;
       }
@@ -102,4 +96,30 @@ img {
   }
 }
 
-
+.community-hero {
+  display: flex;
+  gap: 1rem;
+  @media (max-width: 767px) {
+    flex-direction: column;
+  }
+  h2 {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    flex: 1 0 0;
+    border-radius: 20px;
+    background: linear-gradient(270deg, #00a94f 30.6%, #0f7d39 109.14%);
+    padding: 6rem 3rem;
+    font-size: 4rem;
+    @media (max-width: 767px) {
+      padding: 2rem;
+      font-size: 2rem;
+    }
+  }
+  img {
+    flex: 1 0 0;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+}

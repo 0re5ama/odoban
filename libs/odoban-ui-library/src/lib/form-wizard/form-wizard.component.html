@@ -1,0 +1,38 @@
+<div class="form-wizard">
+    <div class="form-wizard__container px-4 py-4 md:py-8">
+        <div class="form-wizard__header">
+            <h2>Join OdoBandits Group & Win Lots of Prizes.</h2>
+            <img src="/assets/odo-bandits-logo.png" />
+        </div>
+
+        <p-steps [activeIndex]="currStep" [model]="items" [readonly]="false">
+        </p-steps>
+        <div *ngIf="currStep == 0">
+            <div class="field">
+                <label for="age">Name</label>
+                <div class="flex gap-3">
+
+                    <div class="w-6">
+
+                        <input id="age" class="w-12" type="text" required pInputText />
+                    </div>
+                    <div class="w-6">
+
+                        <input id="age" class="w-12" type="text" required pInputText />
+                    </div>
+                </div>
+            </div>
+            <div class="field">
+                <label for="age">Email</label>
+                <input id="age" class="w-12" type="email" required pInputText />
+
+            </div>
+            <h4 class="mb-2">Join Our Newsletter</h4>
+            <label class="block mb-5">
+                <input type="checkbox" /> I would like to receive emails about specials and promotions.
+            </label>
+            <p-button label="Next" (click)="nextStep()"></p-button>
+        </div>
+        <div *ngIf="currStep == 1">form2</div>
+    </div>
+</div>

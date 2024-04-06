@@ -1,14 +1,29 @@
-<div id='ttc-container' class='flex flex-column' [ngStyle]="{
-  'background-image': titleTextCard.bgImageUrl ? 'url(' + titleTextCard.bgImageUrl + ')' : '',
-  'background-color': titleTextCard.bgColor
-}">
-  <div id='ttc-title-container' class='flex'>
-    <div id='ttc-title' class='text-xl font-bold' [style.color]="titleTextCard.fontColor">{{titleTextCard.title}}</div>
-  </div>
-  <div id='ttc-text-container' class='flex flex-wrap align-content-start' [style.color]="titleTextCard.fontColor">
-    <div id='ttc-text' *ngFor='let paragraph of titleTextCard.text' class='flex'>
-      {{paragraph}}
+<div
+  id="ttc-container"
+  class="flex flex-column"
+  [ngStyle]="{
+    'background-image': titleTextCard.bgImageUrl
+      ? 'url(' + titleTextCard.bgImageUrl + ')'
+      : '',
+    'background-color': titleTextCard.bgColor
+  }"
+>
+  <div class="owe-container">
+    <div id="ttc-title-container" class="flex">
+      <div
+        id="ttc-title"
+        class="text-xl font-bold"
+        [style.color]="titleTextCard.fontColor"
+      >
+        {{ titleTextCard.title }}
+      </div>
+    </div>
+    <div
+      id="ttc-text-container"
+      class="flex flex-wrap align-content-start"
+      [style.color]="titleTextCard.fontColor"
+    >
+      <div id="ttc-text" [innerHTML]="titleTextCard.text"></div>
     </div>
   </div>
 </div>
-

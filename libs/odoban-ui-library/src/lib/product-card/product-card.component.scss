@@ -2,16 +2,16 @@
 
 .owe-product-card {
   .p-card {
-    background: #EAEAEA;
+    background: #eaeaea;
     border-radius: 35px;
     box-shadow: none;
 
     .product-card__image-container {
+      text-align: center;
       height: 200px;
-
       .product-card__image {
-        height: 100%;
-        object-fit: cover;
+        height: 200px;
+        width: auto;
       }
     }
 
@@ -25,6 +25,71 @@
 
       .p-card-content {
         padding: 0;
+      }
+    }
+  }
+  &--has-button {
+    .p-card {
+      background: #ececec;
+      border-radius: 0;
+      line-height: 1.188rem;
+      color: inherit;
+
+      .product-card__image-container {
+        height: auto;
+        text-align: center;
+        padding-top: 30px;
+        .product-card__image {
+          height: 150px;
+          width: auto;
+          @media (min-width: 768px) {
+            height: 180px;
+          }
+          @media (min-width: 992px) {
+            height: 250px;
+          }
+        }
+      }
+
+      .p-card-title {
+        font-size: 1rem;
+        color: inherit;
+        height: 2em;
+        @media (max-width: 767px) {
+          font-size: 0.75rem;
+          padding: 0 5px;
+          height: 38px;
+          overflow: hidden;
+        }
+      }
+      .p-card-body {
+        padding-bottom: 30px;
+        @media (max-width: 767px) {
+          padding: 0;
+        }
+      }
+      .p-card-footer {
+        @media (max-width: 767px) {
+          padding-top: 0.25rem;
+        }
+        p-button {
+          display: inline-block;
+          border-radius: 5px;
+        }
+        .p-button {
+          background-color: transparent;
+          font-size: 0.875rem;
+          font-weight: 500;
+          border-radius: 5px;
+          padding: 0.5rem 1.5rem;
+          line-height: 1.125;
+          border: none;
+          @media (max-width: 767px) {
+            border-radius: 0;
+            font-size: 0.75rem;
+            width: 100%;
+          }
+        }
       }
     }
   }
