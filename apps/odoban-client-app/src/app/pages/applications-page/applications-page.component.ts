@@ -16,12 +16,10 @@ import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
 import { Observable, combineLatest } from 'rxjs';
 import { ApplicationPageState } from '../../store/application-page/application-page.state';
-import {
-  ApplicationPage,
-  PostCategoryModel,
-} from '../../model/application-page.model';
+import { ApplicationPage } from '../../model/application-page.model';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
+import { PostCategoryModel } from '../../model/blog.model';
 
 @Component({
   selector: 'odoban-web-experience-applications-page',
@@ -134,13 +132,12 @@ export class ApplicationsPageComponent {
   }
 
   ngOnInit(): void {
-    combineLatest([
-      this.route.params,
-      this.applications$,
-    ]).subscribe(([params, application]) => {
-      const appId: number = params['id'];
-      this.loadApplication(appId);
-    });
+    combineLatest([this.route.params, this.applications$]).subscribe(
+      ([params, application]) => {
+        const appId: number = params['id'];
+        this.loadApplication(appId);
+      }
+    );
 
     combineLatest([this.categories$, this.applicationPage$]).subscribe(
       ([categories, applicationPage]) => {

@@ -10,7 +10,14 @@ import {
   SliderMenuItem,
 } from '@odoban-web-experience/odoban-ui-library';
 import { DomSanitizer } from '@angular/platform-browser';
+import * as ProductHomePageActions from '../../store/product-home-page/product-home-page.actions';
+import * as ApplicationActions from '../../store/application/application.actions';
 import * as FragranceActions from '../../store/fragrance/fragrance.actions';
+import { ProductHomePageState } from '../../store/product-home-page/product-home-page.state';
+import { ProductHomePage } from '../../model/product-home-page.model';
+import { Application } from '../../model/application.model';
+import { ApplicationState } from '../../store/application/application.state';
+import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 
 @Component({
   selector: 'odoban-web-experience-product-home-page',
@@ -19,6 +26,19 @@ import * as FragranceActions from '../../store/fragrance/fragrance.actions';
   encapsulation: ViewEncapsulation.None,
 })
 export class ProductHomePageComponent {
+  @Select(ProductHomePageState.productHomePage)
+  // @ts-ignore
+  productHomePage$: Observable<ProductHomePage>;
+  // @ts-ignore
+  @Select(ApplicationState.applications) applications$: Observable<
+    Application[]
+  >;
+
+  productHomePage = {} as ProductHomePage;
+  applications = [] as Application[];
+
+  readonly ImageSize = ImageSize;
+
   cardDataList = [
     {
       imageUrl: 'assets/helpfulTipsImage 1.png',
@@ -43,55 +63,6 @@ export class ProductHomePageComponent {
     // Add more data as needed
   ];
 
-  applications = [
-    { imageUrl: 'assets/pet.png', title: 'Pet', link: 'www.google.com' },
-    {
-      imageUrl: 'assets/bathroom-button.png',
-      title: 'Bathroom',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/fire-button.png',
-      title: 'Fire/Flood',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/fabrics-button.png',
-      title: 'Fabrics',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/carpet-button.png',
-      title: 'Carpet',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/hard-floor-button.png',
-      title: 'Hard Floor',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/laundry-button.png',
-      title: 'Laundry',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/mold-button.png',
-      title: 'Mold',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/urine-odor-button.png',
-      title: 'Urine Odor',
-      link: 'www.google.com',
-    },
-    {
-      imageUrl: 'assets/waste-button.png',
-      title: 'Waste',
-      link: 'www.google.com',
-    },
-  ];
-
   // @ts-ignore
   @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
 
@@ -105,12 +76,24 @@ export class ProductHomePageComponent {
   }
 
   initData() {
+    this.store.dispatch(new ProductHomePageActions.FetchAll());
+    this.store.dispatch(new ApplicationActions.FetchAll());
     this.store.dispatch(new FragranceActions.FetchAll());
   }
 
   setData() {
     this.fragrances$.subscribe((fragrances: Fragrance[]) => {
       this.setDataForFragrancesCard(fragrances);
+    });
+
+    this.productHomePage$.subscribe((productHomePage: ProductHomePage) => {
+      this.productHomePage = productHomePage;
+    });
+
+    this.applications$.subscribe((applications: Application[]) => {
+      this.applications = applications.filter(
+        (x) => x.icon.data && x.products.data.length > 0
+      );
     });
   }
 
@@ -145,51 +128,6 @@ export class ProductHomePageComponent {
   }
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
 }
