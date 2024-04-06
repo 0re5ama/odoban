@@ -62,6 +62,8 @@ import { ApplicationsPageComponent } from './pages/applications-page/application
 import { ApplicationState } from './store/application/application.state';
 import { ApplicationPageState } from './store/application-page/application-page.state';
 import { ScentLandingState } from './store/scent-landing/scent-landing.state';
+import { ApplicationLandingState } from './store/application-landing/application-landing.state';
+import { CategoryState } from './store/category/category.state';
 
 @NgModule({
   declarations: [
@@ -111,12 +113,14 @@ import { ScentLandingState } from './store/scent-landing/scent-landing.state';
       [
         AppState,
         FragranceState,
+        CategoryState,
         ApplicationState,
         ContactState,
         CommunityState,
         OdoBanditState,
         OdoShowState,
         ScentLandingState,
+        ApplicationLandingState,
         ScentState,
         ApplicationPageState,
         FAQState,

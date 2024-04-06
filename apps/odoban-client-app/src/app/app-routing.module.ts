@@ -38,6 +38,7 @@ const routes: Routes = [
   { path: 'scent-landing', component: ScentLandingPageComponent },
   { path: 'application-landing', component: ApplicationLandingComponent },
   { path: 'applications', component: ApplicationsPageComponent },
+  { path: 'applications/:id', component: ApplicationsPageComponent },
   { path: 'spray', component: SprayPageComponent },
   { path: 'blog', component: BlogPageComponent },
   { path: 'blog-detail', component: BlogDetailComponent },

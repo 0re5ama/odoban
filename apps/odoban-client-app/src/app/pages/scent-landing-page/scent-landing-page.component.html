@@ -1,13 +1,20 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner
-  [src]="scentLanding.headerBannerImage.data.attributes.url"></odoban-web-experience-header-banner>
+  [src]="scentLanding.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
 <div class="green-bg">
   <div class="owe-container">
     <div class="item-links pt-3 pb-3 md:pb-8">
-      <a *ngFor="let fragrance of fragrances" [routerLink]="'/scents/' + fragrance.fragranceId"
-        class="item-link text-center">
+      <a
+        *ngFor="let fragrance of fragrances"
+        [routerLink]="'/scents/' + fragrance.fragranceId"
+        class="item-link text-center"
+      >
         <owe-image [image]="fragrance.icon" [imageSize]="ImageSize.thumbnail" />
-        <p class="image-link-text" [ngStyle]="{ color: fragrance.color || '#079549' }">
+        <p
+          class="image-link-text"
+          [ngStyle]="{ color: fragrance.color || '#079549' }"
+        >
           {{ fragrance.name }}
         </p>
       </a>

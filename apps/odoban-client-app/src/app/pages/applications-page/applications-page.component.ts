@@ -9,16 +9,19 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Select, Store } from '@ngxs/store';
+import * as CategoryActions from '../../store/category/category.actions';
 import * as ApplicationActions from '../../store/application/application.actions';
 import * as ApplicationPageActions from '../../store/application-page/application-page.actions';
 import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
-import { Observable } from 'rxjs';
+import { Observable, combineLatest } from 'rxjs';
 import { ApplicationPageState } from '../../store/application-page/application-page.state';
 import {
   ApplicationPage,
   PostCategoryModel,
 } from '../../model/application-page.model';
+import { CategoryState } from '../../store/category/category.state';
+import { Category } from '../../model/category.model';
 
 @Component({
   selector: 'odoban-web-experience-applications-page',
@@ -27,7 +30,10 @@ import {
 })
 export class ApplicationsPageComponent {
   // @ts-ignore
-  @Select(ApplicationPageState.applicationPage) applicationPage$: Observable<ApplicationPage>;
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
+  @Select(ApplicationPageState.applicationPage)
+  // @ts-ignore
+  applicationPage$: Observable<ApplicationPage>;
   // @ts-ignore
   @Select(ApplicationState.applications) applications$: Observable<
     Application[]
@@ -46,6 +52,7 @@ export class ApplicationsPageComponent {
   }
 
   initData() {
+    this.store.dispatch(new CategoryActions.FetchAll());
     this.store.dispatch(new ApplicationActions.FetchAll());
   }
 
@@ -63,7 +70,9 @@ export class ApplicationsPageComponent {
 
     this.applications$.subscribe((applications: Application[]) => {
       this.store.dispatch(new ApplicationPageActions.FetchAll());
-      this.applications = applications;
+      this.applications = applications.filter(
+        (x) => x.icon.data && x.products.data.length > 0
+      );
       this.sidebar.options = this.applications.map((application) => ({
         id: application.applicationId,
         title: application.name,
@@ -80,52 +89,7 @@ export class ApplicationsPageComponent {
 
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
 
   scentProductCard: TitleTextCardComponentModel = {
@@ -145,15 +109,14 @@ export class ApplicationsPageComponent {
     bgColor: '',
   };
 
-  ngOnInit(): void {}
-
-  onSelect: SidebarClickHandler = (id) => {
-    this.applicationId = id;
+  loadApplication(appId: number) {
+    this.applicationId = appId;
     const scent = this.applications.find(
       (scent) => scent.applicationId == this.applicationId
     );
     this.productOptions = (scent?.products?.data || []).map((prod) => ({
-      imageUrl: prod.attributes.productImage.data.attributes.url,
+      imageUrl:
+        prod.attributes.productImage.data.attributes.formats.thumbnail.url,
       title: prod.attributes.title,
       actionButtonLabel: this.applicationPage.productLinkButtonLabel,
       bgColor: scent?.color,
@@ -168,6 +131,44 @@ export class ApplicationsPageComponent {
       fontColor: '#ffffff',
     };
     this.sidebar.bgColor = scent?.color || '';
+  }
+
+  ngOnInit(): void {
+    combineLatest([
+      this.route.params,
+      this.applications$,
+    ]).subscribe(([params, application]) => {
+      const appId: number = params['id'];
+      this.loadApplication(appId);
+    });
+
+    combineLatest([this.categories$, this.applicationPage$]).subscribe(
+      ([categories, applicationPage]) => {
+        if (!categories || categories.length == 0) return;
+        let cards = [
+          {
+            title: applicationPage.productSlider.allProductsLabel,
+            imageUrl:
+              applicationPage.productSlider.allProductsImage.data.attributes
+                .formats.thumbnail.url,
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
+  }
+
+  onSelect: SidebarClickHandler = (id) => {
+    this.applicationId = id;
+    this.router.navigate(['applications', id]);
   };
 
   cardDataList = [] as PostCategoryModel[];

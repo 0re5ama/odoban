@@ -1,5 +1,6 @@
 import { ResponseModel } from './response.model';
 import { FragranceResponseModel} from './fragrance.model';
+import { CategoryResponseModel, FetchCategoriesResponseModel } from './category.model';
 
 export interface FetchExclusionResponseModel
   extends ResponseModel<ExclusionResponseModel> {
@@ -17,7 +18,7 @@ export interface Exclusion {
   publishedAt: string;
   fragrances: FetchFragranceResponseModel;
   applications: string;
-  mainCategories: string;
+  mainCategories: FetchCategoriesResponseModel;
   types: string;
   labels: string;
   productBenefits: string;
@@ -26,5 +27,9 @@ export interface Exclusion {
 
 export interface FetchFragranceResponseModel {
   data: FragranceResponseModel[];
+}
+
+export interface FetchCategoryResponseModel {
+  data: CategoryResponseModel[];
 }
 

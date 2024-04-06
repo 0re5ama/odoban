@@ -5,13 +5,16 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { Select, Store } from '@ngxs/store';
 import { Fragrance } from '../../model/fragrance.model';
+import * as CategoryActions from '../../store/category/category.actions';
 import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import * as ScentLandingActions from '../../store/scent-landing/scent-landing.actions';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { ScentLanding } from '../../model/scent-landing.model';
 import { ScentLandingState } from '../../store/scent-landing/scent-landing.state';
-import { Observable } from 'rxjs';
+import { Observable, combineLatest } from 'rxjs';
+import { CategoryState } from '../../store/category/category.state';
+import { Category } from '../../model/category.model';
 
 @Component({
   selector: 'odoban-web-experience---scent-landing-page',
@@ -19,6 +22,8 @@ import { Observable } from 'rxjs';
   styleUrl: './scent-landing-page.component.scss',
 })
 export class ScentLandingPageComponent {
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
   @Select(FragranceState.fragrances)
   // @ts-ignore
   fragrances$: Observable<Fragrance[]>;
@@ -34,6 +39,7 @@ export class ScentLandingPageComponent {
     this.setData();
   }
   initData() {
+    this.store.dispatch(new CategoryActions.FetchAll());
     this.store.dispatch(new ScentLandingActions.FetchAll());
     this.store.dispatch(new FragranceActions.FetchAll());
   }
@@ -41,12 +47,6 @@ export class ScentLandingPageComponent {
   setData() {
     this.scentLanding$.subscribe((scentLanding: ScentLanding) => {
       this.scentLanding = scentLanding;
-      this.carouselOptions?.cards?.push({
-        title: scentLanding.productSlider.allProductsLabel,
-        imageUrl:
-          scentLanding.productSlider.allProductsImage.data.attributes.formats
-            .thumbnail.url,
-      });
     });
 
     this.fragrances$.subscribe((fragrances: Fragrance[]) => {
@@ -60,4 +60,29 @@ export class ScentLandingPageComponent {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [],
   };
+
+  ngOnInit(): void {
+    combineLatest([this.categories$, this.scentLanding$]).subscribe(
+      ([categories, scentLanding]) => {
+        if (!categories || categories.length == 0) return;
+        let cards = [
+          {
+            title: scentLanding.productSlider.allProductsLabel,
+            imageUrl:
+              scentLanding.productSlider.allProductsImage.data.attributes
+                .formats.thumbnail.url,
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
+  }
 }

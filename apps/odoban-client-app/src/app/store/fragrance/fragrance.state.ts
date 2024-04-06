@@ -28,7 +28,6 @@ export class FragranceState {
     excludedFragranceIds: number[]
   ): Fragrance[] {
     return state.fragrances.filter((fragrance) => {
-      console.log('excllll', excludedFragranceIds, fragrance);
       return !excludedFragranceIds.includes(fragrance.fragranceId);
     });
   }
