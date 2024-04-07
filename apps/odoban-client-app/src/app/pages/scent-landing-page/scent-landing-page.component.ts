@@ -5,8 +5,6 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { Select, Store } from '@ngxs/store';
 import { Fragrance } from '../../model/fragrance.model';
-import * as CategoryActions from '../../store/category/category.actions';
-import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import * as ScentLandingActions from '../../store/scent-landing/scent-landing.actions';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
@@ -39,9 +37,7 @@ export class ScentLandingPageComponent {
     this.setData();
   }
   initData() {
-    this.store.dispatch(new CategoryActions.FetchAll());
     this.store.dispatch(new ScentLandingActions.FetchAll());
-    this.store.dispatch(new FragranceActions.FetchAll());
   }
 
   setData() {

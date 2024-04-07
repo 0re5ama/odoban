@@ -1,3 +1,3 @@
 export class FetchAll {
-  static readonly type = '[WhereSold] Fetch All';
+  static readonly type = '[Where Sold] Fetch All';
 }

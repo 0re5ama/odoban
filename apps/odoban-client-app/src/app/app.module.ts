@@ -62,6 +62,10 @@ import { ApplicationsPageComponent } from './pages/applications-page/application
 import { ApplicationState } from './store/application/application.state';
 import { ApplicationPageState } from './store/application-page/application-page.state';
 import { ScentLandingState } from './store/scent-landing/scent-landing.state';
+import { SortState } from './store/sort/sort.state';
+import { LabelState } from './store/label/label.state';
+import { TypeState } from './store/type/type.state';
+import { ProductBenefitState } from './store/product-benefit/product-benefit.state';
 import { ApplicationLandingState } from './store/application-landing/application-landing.state';
 import { CategoryState } from './store/category/category.state';
 import { ProductHomePageState } from './store/product-home-page/product-home-page.state';
@@ -130,6 +134,10 @@ import { ProductHomePageState } from './store/product-home-page/product-home-pag
         WhereToBuyState,
         WhereSoldState,
         ExclusionState,
+        SortState,
+        LabelState,
+        TypeState,
+        ProductBenefitState
       ],
       {
         developmentMode: !environment.production,

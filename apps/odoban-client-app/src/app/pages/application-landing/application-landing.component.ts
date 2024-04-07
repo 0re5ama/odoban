@@ -7,7 +7,6 @@ import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
 import { Observable, combineLatest } from 'rxjs';
 import { Select, Store } from '@ngxs/store';
-import * as ApplicationActions from '../../store/application/application.actions';
 import * as CategoryActions from '../../store/category/category.actions';
 import * as ApplicationLandingActions from '../../store/application-landing/application-landing.actions';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
@@ -39,13 +38,10 @@ export class ApplicationLandingComponent {
   readonly ImageSize = ImageSize;
 
   constructor(private store: Store) {
-    this.initData();
     this.setData();
   }
   initData() {
     this.store.dispatch(new ApplicationLandingActions.FetchAll());
-    this.store.dispatch(new ApplicationActions.FetchAll());
-    this.store.dispatch(new CategoryActions.FetchAll());
   }
 
   setData() {

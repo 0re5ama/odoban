@@ -3,7 +3,6 @@ import { WhereToBuyState } from '../../store/where-to-buy/where-to-buy.state';
 import { WhereToBuy } from '../../model/where-to-buy.model';
 import { Select, Store } from '@ngxs/store';
 import * as WhereToBuyActions from '../../store/where-to-buy/where-to-buy.actions';
-import * as WhereSoldActions from '../../store/where-sold/where-sold.actions';
 import { WhereSoldState } from '../../store/where-sold/where-sold.state';
 import { WhereSold } from '../../model/where-sold.model';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
@@ -28,7 +27,6 @@ export class WhereToBuyComponent implements OnInit {
   }
   initData() {
     this.store.dispatch(new WhereToBuyActions.FetchAll());
-    this.store.dispatch(new WhereSoldActions.FetchAll());
   }
 
   setData() {

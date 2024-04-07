@@ -9,8 +9,6 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Select, Store } from '@ngxs/store';
-import * as CategoryActions from '../../store/category/category.actions';
-import * as ApplicationActions from '../../store/application/application.actions';
 import * as ApplicationPageActions from '../../store/application-page/application-page.actions';
 import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
@@ -45,13 +43,7 @@ export class ApplicationsPageComponent {
     private router: Router,
     private store: Store
   ) {
-    this.initData();
     this.setData();
-  }
-
-  initData() {
-    this.store.dispatch(new CategoryActions.FetchAll());
-    this.store.dispatch(new ApplicationActions.FetchAll());
   }
 
   setData() {

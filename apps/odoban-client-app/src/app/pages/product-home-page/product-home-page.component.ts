@@ -11,8 +11,6 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { DomSanitizer } from '@angular/platform-browser';
 import * as ProductHomePageActions from '../../store/product-home-page/product-home-page.actions';
-import * as ApplicationActions from '../../store/application/application.actions';
-import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import { ProductHomePageState } from '../../store/product-home-page/product-home-page.state';
 import { ProductHomePage } from '../../model/product-home-page.model';
 import { Application } from '../../model/application.model';
@@ -77,8 +75,6 @@ export class ProductHomePageComponent {
 
   initData() {
     this.store.dispatch(new ProductHomePageActions.FetchAll());
-    this.store.dispatch(new ApplicationActions.FetchAll());
-    this.store.dispatch(new FragranceActions.FetchAll());
   }
 
   setData() {

@@ -1,0 +1,81 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "title": "Get OdoBan® Tips, Updates and Cleaning Hacks ",
+      "searchBarLabel": "Search for tips & tricks",
+      "createdAt": "2024-04-07T01:11:20.924Z",
+      "updatedAt": "2024-04-07T01:11:21.806Z",
+      "publishedAt": "2024-04-07T01:11:21.800Z",
+      "headerBannerImage": {
+        "data": {
+          "id": 8,
+          "attributes": {
+            "name": "ODO-5 1.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 1728,
+            "height": 293,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_ODO-5 1.png",
+                "hash": "thumbnail_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 245,
+                "height": 42,
+                "size": 27.49,
+                "url": "/uploads/thumbnail_ODO_5_1_4bbb4be1cb.png"
+              },
+              "small": {
+                "name": "small_ODO-5 1.png",
+                "hash": "small_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 500,
+                "height": 85,
+                "size": 108.46,
+                "url": "/uploads/small_ODO_5_1_4bbb4be1cb.png"
+              },
+              "medium": {
+                "name": "medium_ODO-5 1.png",
+                "hash": "medium_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 750,
+                "height": 127,
+                "size": 243.04,
+                "url": "/uploads/medium_ODO_5_1_4bbb4be1cb.png"
+              },
+              "large": {
+                "name": "large_ODO-5 1.png",
+                "hash": "large_ODO_5_1_4bbb4be1cb",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 1000,
+                "height": 170,
+                "size": 429.59,
+                "url": "/uploads/large_ODO_5_1_4bbb4be1cb.png"
+              }
+            },
+            "hash": "ODO_5_1_4bbb4be1cb",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 322.61,
+            "url": "/uploads/ODO_5_1_4bbb4be1cb.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-03-14T03:17:58.628Z",
+            "updatedAt": "2024-03-23T20:56:50.524Z"
+          }
+        }
+      }
+    }
+  },
+  "meta": {}
+}

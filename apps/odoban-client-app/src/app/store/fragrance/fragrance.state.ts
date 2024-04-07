@@ -5,6 +5,7 @@ import { Fragrance } from '../../model/fragrance.model';
 import { FragranceService } from '../../services/fragrance.service';
 import { tap } from 'rxjs';
 import { ExclusionState } from '../exclusion/exclusion.state';
+import { SortState } from '../sort/sort.state';
 
 interface FragranceStateModel {
   fragrances: Fragrance[];
@@ -22,13 +23,28 @@ const FRAGRANCE_STATE_TOKEN = new StateToken<FragranceStateModel>('fragrance');
 export class FragranceState {
   constructor(private fragranceService: FragranceService) {}
 
-  @Selector([ExclusionState.excludedFragranceIds])
+  @Selector([ExclusionState.excludedFragranceIds, SortState.sortedFragranceIds])
   static fragrances(
     state: FragranceStateModel,
-    excludedFragranceIds: number[]
+    excludedFragranceIds: number[],
+    sortedFragranceIds: number []
   ): Fragrance[] {
     return state.fragrances.filter((fragrance) => {
       return !excludedFragranceIds.includes(fragrance.fragranceId);
+    }).sort((a, b) => {
+      const indexA = sortedFragranceIds.indexOf(a.fragranceId);
+      const indexB = sortedFragranceIds.indexOf(b.fragranceId);
+
+      if (indexA !== -1 && indexB !== -1) {
+        return indexA - indexB;
+      }
+      else if (indexA !== -1) {
+        return -1;
+      } else if (indexB !== -1) {
+        return 1;
+      } else {
+        return 0;
+      }
     });
   }
 
