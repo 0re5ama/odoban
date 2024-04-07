@@ -66,6 +66,30 @@ export class ExclusionState {
     return state.categoryIds;
   }
 
+  @Selector([ExclusionState])
+  static excludedApplicationIds(state: ExclusionStateModel): number[] {
+    return state.applicationIds;
+  }
+
+  @Selector([ExclusionState])
+  static excludedLabelIds(state: ExclusionStateModel): number[] {
+    return state.labelIds;
+  }
+
+  @Selector([ExclusionState])
+  static excludedTypeIds(state: ExclusionStateModel): number[] {
+    return state.typeIds;
+  }
+  @Selector([ExclusionState])
+  static excludedProductBenefitIds(state: ExclusionStateModel): number[] {
+    return state.productBenefitIds;
+  }
+
+  @Selector([ExclusionState])
+  static excludedWhereSoldIds(state: ExclusionStateModel): number[] {
+    return state.whereSoldIds;
+  }
+
   @Action(ExclusionActions.FetchAll)
   fetchAll(ctx: StateContext<ExclusionStateModel>) {
     return this.exclusionService.fetchExclusion().pipe(
