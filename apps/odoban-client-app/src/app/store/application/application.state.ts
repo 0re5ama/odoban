@@ -4,6 +4,8 @@ import * as ApplicationActions from './application.actions';
 import { Application } from '../../model/application.model';
 import { ApplicationService } from '../../services/application.service';
 import { tap } from 'rxjs';
+import { ExclusionState } from '../exclusion/exclusion.state';
+import { SortState } from '../sort/sort.state';
 
 interface ApplicationStateModel {
   applications: Application[];
@@ -23,9 +25,29 @@ const APPLICATION_STATE_TOKEN = new StateToken<ApplicationStateModel>(
 export class ApplicationState {
   constructor(private applicationService: ApplicationService) {}
 
-  @Selector([ApplicationState])
-  static applications(state: ApplicationStateModel): Application[] {
-    return state.applications;
+  @Selector([ExclusionState.excludedApplicationIds, SortState.sortedApplicationIds])
+  static applications(
+    state: ApplicationStateModel,
+    excludedApplicationIds: number[],
+    sortedApplicationIds: number[]
+  ): Application[] {
+    return state.applications.filter((application) => {
+      return !excludedApplicationIds.includes(application.applicationId);
+    }).sort((a, b) => {
+      const indexA = sortedApplicationIds.indexOf(a.applicationId);
+      const indexB = sortedApplicationIds.indexOf(b.applicationId);
+
+      if (indexA !== -1 && indexB !== -1) {
+        return indexA - indexB;
+      }
+      else if (indexA !== -1) {
+        return -1;
+      } else if (indexB !== -1) {
+        return 1;
+      } else {
+        return 0;
+      }
+    });
   }
 
   @Action(ApplicationActions.FetchAll)

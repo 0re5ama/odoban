@@ -3,7 +3,7 @@
     "id": 1,
     "attributes": {
       "createdAt": "2024-03-20T23:27:26.087Z",
-      "updatedAt": "2024-04-02T16:13:08.177Z",
+      "updatedAt": "2024-04-07T00:47:42.215Z",
       "publishedAt": "2024-04-02T16:13:08.172Z",
       "fragrances": {
         "data": [
@@ -194,7 +194,272 @@
         "data": []
       },
       "whereSold": {
-        "data": []
+        "data": [
+          {
+            "id": 8079613,
+            "attributes": {
+              "name": "Acehardware.com",
+              "createdAt": "2024-03-21T01:18:07.376Z",
+              "updatedAt": "2024-03-21T02:37:40.019Z"
+            }
+          },
+          {
+            "id": 9202762,
+            "attributes": {
+              "name": "Acme",
+              "createdAt": "2024-03-21T01:18:07.382Z",
+              "updatedAt": "2024-03-21T02:37:40.024Z"
+            }
+          },
+          {
+            "id": 8079607,
+            "attributes": {
+              "name": "Amazon.com",
+              "createdAt": "2024-03-21T01:18:07.390Z",
+              "updatedAt": "2024-03-21T02:37:40.029Z"
+            }
+          },
+          {
+            "id": 9108383,
+            "attributes": {
+              "name": "Bucc-ee's",
+              "createdAt": "2024-03-21T01:18:07.403Z",
+              "updatedAt": "2024-03-21T02:37:40.038Z"
+            }
+          },
+          {
+            "id": 8079626,
+            "attributes": {
+              "name": "Certco Inc",
+              "createdAt": "2024-03-21T01:18:07.411Z",
+              "updatedAt": "2024-03-21T02:37:40.043Z"
+            }
+          },
+          {
+            "id": 8843470,
+            "attributes": {
+              "name": "Costco",
+              "createdAt": "2024-03-21T01:18:07.417Z",
+              "updatedAt": "2024-03-21T02:37:40.053Z"
+            }
+          },
+          {
+            "id": 8079617,
+            "attributes": {
+              "name": "Do it Best",
+              "createdAt": "2024-03-21T01:18:07.421Z",
+              "updatedAt": "2024-03-21T02:37:40.059Z"
+            }
+          },
+          {
+            "id": 8093403,
+            "attributes": {
+              "name": "Dollar Tree",
+              "createdAt": "2024-03-21T01:18:07.429Z",
+              "updatedAt": "2024-03-21T02:37:40.069Z"
+            }
+          },
+          {
+            "id": 8079638,
+            "attributes": {
+              "name": "Essendant",
+              "createdAt": "2024-03-21T01:18:07.433Z",
+              "updatedAt": "2024-03-21T02:37:40.075Z"
+            }
+          },
+          {
+            "id": 8741286,
+            "attributes": {
+              "name": "Family Dollar",
+              "createdAt": "2024-03-21T01:18:07.436Z",
+              "updatedAt": "2024-03-21T02:37:40.079Z"
+            }
+          },
+          {
+            "id": 8079625,
+            "attributes": {
+              "name": "Food City",
+              "createdAt": "2024-03-21T01:18:07.441Z",
+              "updatedAt": "2024-03-21T02:37:40.085Z"
+            }
+          },
+          {
+            "id": 8079640,
+            "attributes": {
+              "name": "Grainger",
+              "createdAt": "2024-03-21T01:18:07.444Z",
+              "updatedAt": "2024-03-21T02:37:40.090Z"
+            }
+          },
+          {
+            "id": 8079641,
+            "attributes": {
+              "name": "HD Supply",
+              "createdAt": "2024-03-21T01:18:07.447Z",
+              "updatedAt": "2024-03-21T02:37:40.094Z"
+            }
+          },
+          {
+            "id": 9103281,
+            "attributes": {
+              "name": "Hobby Lobby",
+              "createdAt": "2024-03-21T01:18:07.451Z",
+              "updatedAt": "2024-03-21T02:37:40.100Z"
+            }
+          },
+          {
+            "id": 9070330,
+            "attributes": {
+              "name": "Home Depot Canada",
+              "createdAt": "2024-03-21T01:18:07.454Z",
+              "updatedAt": "2024-03-21T02:37:40.104Z"
+            }
+          },
+          {
+            "id": 8079648,
+            "attributes": {
+              "name": "Home Depot Pro",
+              "createdAt": "2024-03-21T01:18:07.459Z",
+              "updatedAt": "2024-03-21T02:37:40.108Z"
+            }
+          },
+          {
+            "id": 8079615,
+            "attributes": {
+              "name": "Homedepot.com",
+              "createdAt": "2024-03-21T01:18:07.462Z",
+              "updatedAt": "2024-03-21T02:37:40.112Z"
+            }
+          },
+          {
+            "id": 8079618,
+            "attributes": {
+              "name": "House-Hasson",
+              "createdAt": "2024-03-21T01:18:07.467Z",
+              "updatedAt": "2024-03-21T02:37:40.116Z"
+            }
+          },
+          {
+            "id": 8079649,
+            "attributes": {
+              "name": "Major Clean",
+              "createdAt": "2024-03-21T01:18:07.476Z",
+              "updatedAt": "2024-03-21T02:37:40.124Z"
+            }
+          },
+          {
+            "id": 8079630,
+            "attributes": {
+              "name": "Orgill",
+              "createdAt": "2024-03-21T01:18:07.479Z",
+              "updatedAt": "2024-03-21T02:37:40.129Z"
+            }
+          },
+          {
+            "id": 8079634,
+            "attributes": {
+              "name": "Pet SuperMarket",
+              "createdAt": "2024-03-21T01:18:07.483Z",
+              "updatedAt": "2024-03-21T02:37:40.132Z"
+            }
+          },
+          {
+            "id": 9127580,
+            "attributes": {
+              "name": "Pet Supplies Plus",
+              "createdAt": "2024-03-21T01:18:07.486Z",
+              "updatedAt": "2024-03-21T02:37:40.137Z"
+            }
+          },
+          {
+            "id": 8108428,
+            "attributes": {
+              "name": "Piggly Wiggly",
+              "createdAt": "2024-03-21T01:18:07.489Z",
+              "updatedAt": "2024-03-21T02:37:40.143Z"
+            }
+          },
+          {
+            "id": 8108478,
+            "attributes": {
+              "name": "Ross",
+              "createdAt": "2024-03-21T01:18:07.494Z",
+              "updatedAt": "2024-03-21T02:37:40.148Z"
+            }
+          },
+          {
+            "id": 8079609,
+            "attributes": {
+              "name": "Samsclub.com",
+              "createdAt": "2024-03-21T01:18:07.500Z",
+              "updatedAt": "2024-03-21T02:37:40.155Z"
+            }
+          },
+          {
+            "id": 8079623,
+            "attributes": {
+              "name": "Spartan Nash",
+              "createdAt": "2024-03-21T01:18:07.503Z",
+              "updatedAt": "2024-03-21T02:37:40.160Z"
+            }
+          },
+          {
+            "id": 8079647,
+            "attributes": {
+              "name": "Staples",
+              "createdAt": "2024-03-21T01:18:07.509Z",
+              "updatedAt": "2024-03-21T02:37:40.164Z"
+            }
+          },
+          {
+            "id": 8079622,
+            "attributes": {
+              "name": "True Value",
+              "createdAt": "2024-03-21T01:18:07.516Z",
+              "updatedAt": "2024-03-21T02:37:40.171Z"
+            }
+          },
+          {
+            "id": 8079650,
+            "attributes": {
+              "name": "US Foods",
+              "createdAt": "2024-03-21T01:18:07.519Z",
+              "updatedAt": "2024-03-21T02:37:40.175Z"
+            }
+          },
+          {
+            "id": 8079628,
+            "attributes": {
+              "name": "Valley Fresh Market",
+              "createdAt": "2024-03-21T01:18:07.524Z",
+              "updatedAt": "2024-03-21T02:37:40.179Z"
+            }
+          },
+          {
+            "id": 8079611,
+            "attributes": {
+              "name": "Walmart.com",
+              "createdAt": "2024-03-21T01:18:07.531Z",
+              "updatedAt": "2024-03-21T02:37:40.186Z"
+            }
+          },
+          {
+            "id": 8079632,
+            "attributes": {
+              "name": "Webstaurant.com",
+              "createdAt": "2024-03-21T01:18:07.534Z",
+              "updatedAt": "2024-03-21T02:37:40.190Z"
+            }
+          },
+          {
+            "id": 8108429,
+            "attributes": {
+              "name": "lethalproducts.com",
+              "createdAt": "2024-03-21T01:18:07.538Z",
+              "updatedAt": "2024-03-21T02:37:40.194Z"
+            }
+          }
+        ]
       }
     }
   },

@@ -1,6 +1,10 @@
 import { ResponseModel } from './response.model';
-import { FragranceResponseModel} from './fragrance.model';
-import { CategoryResponseModel, FetchCategoriesResponseModel } from './category.model';
+import { FetchFragrancesResponseModel} from './fragrance.model';
+import { FetchApplicationsResponseModel } from './application.model';
+import { FetchLabelsResponseModel } from './label.model';
+import { FetchTypesResponseModel } from './type.model';
+import { FetchProductBenefitsResponseModel } from './product-benefit.model';
+import { FetchWhereSoldResponseModel } from './where-sold.model';
 
 export interface FetchExclusionResponseModel
   extends ResponseModel<ExclusionResponseModel> {
@@ -16,17 +20,13 @@ export interface Exclusion {
   createdAt: string;
   updatedAt: string;
   publishedAt: string;
-  fragrances: FetchFragranceResponseModel;
-  applications: string;
-  mainCategories: FetchCategoriesResponseModel;
-  types: string;
-  labels: string;
-  productBenefits: string;
-
-}
-
-export interface FetchFragranceResponseModel {
-  data: FragranceResponseModel[];
+  fragrances: FetchFragrancesResponseModel;
+  applications: FetchApplicationsResponseModel;
+  mainCategories: string;
+  types: FetchTypesResponseModel;
+  labels: FetchLabelsResponseModel;
+  productBenefits: FetchProductBenefitsResponseModel;
+  whereSolds: FetchWhereSoldResponseModel;
 }
 
 export interface FetchCategoryResponseModel {

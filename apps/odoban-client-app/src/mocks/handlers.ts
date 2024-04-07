@@ -18,6 +18,12 @@ export const handlers = [
       },
     });
   }),
+  http.get('*/api/catsy/products', async () => {
+    const data = await fetch(`mocks/data/fetch-products.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
   http.get('*/api/catsy/fragrances', async () => {
     const data = await fetch(`mocks/data/fetch-fragrances.json`).then(
       (response) => response.json()
@@ -74,6 +80,12 @@ export const handlers = [
   }),
   http.get('*/api/exclusion', async () => {
     const data = await fetch(`mocks/data/fetch-exclusion.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/sort', async () => {
+    const data = await fetch(`mocks/data/fetch-sort.json`).then(
       (response) => response.json()
     );
     return HttpResponse.json(data);
@@ -158,6 +170,12 @@ export const handlers = [
   }),
   http.get('*/api/main-categories-page', async () => {
     const data = await fetch(`mocks/data/fetch-main-categories-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/blog-page', async () => {
+    const data = await fetch(`mocks/data/fetch-blog-page.json`).then(
       (response) => response.json()
     );
     return HttpResponse.json(data);
