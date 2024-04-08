@@ -90,6 +90,12 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/header', async () => {
+    const data = await fetch(`mocks/data/fetch-header.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
   http.get('*/api/contact-page', async () => {
     const data = await fetch(`mocks/data/fetch-contact-page.json`).then(
       (response) => response.json()

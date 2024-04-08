@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
+  SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
   TitleTextCardComponentModel,
@@ -21,6 +22,7 @@ import { DomSanitizer } from '@angular/platform-browser';
   styleUrls: ['./home-page.component.scss'],
 })
 export class HomePageComponent {
+  readonly SliderFooter = SliderFooter;
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [

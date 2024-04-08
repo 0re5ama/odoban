@@ -1,0 +1,704 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "productsLabel": "Products",
+      "applicationsLabel": "Applications",
+      "fragrancesLabel": "Scents",
+      "learnLabel": "Learn",
+      "whereSoldLabel": "Where to Buy?",
+      "searchBarLabel": "Search For Products/Scents",
+      "createdAt": "2024-04-08T22:52:55.798Z",
+      "updatedAt": "2024-04-08T23:22:27.294Z",
+      "publishedAt": "2024-04-08T22:58:24.281Z",
+      "productsItems": {
+        "id": 1,
+        "menuItemTitle": "All Products",
+        "menuItemURL": null,
+        "menuItemIcon": {
+          "data": {
+            "id": 1,
+            "attributes": {
+              "name": "All Products.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 748,
+              "height": 828,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_All Products.png",
+                  "hash": "thumbnail_All_Products_4f2e14f2a7",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 141,
+                  "height": 156,
+                  "size": 40.66,
+                  "url": "/uploads/thumbnail_All_Products_4f2e14f2a7.png"
+                },
+                "small": {
+                  "name": "small_All Products.png",
+                  "hash": "small_All_Products_4f2e14f2a7",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 452,
+                  "height": 500,
+                  "size": 292.34,
+                  "url": "/uploads/small_All_Products_4f2e14f2a7.png"
+                },
+                "medium": {
+                  "name": "medium_All Products.png",
+                  "hash": "medium_All_Products_4f2e14f2a7",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 678,
+                  "height": 750,
+                  "size": 582.44,
+                  "url": "/uploads/medium_All_Products_4f2e14f2a7.png"
+                }
+              },
+              "hash": "All_Products_4f2e14f2a7",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 135.64,
+              "url": "/uploads/All_Products_4f2e14f2a7.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-14T01:55:25.437Z",
+              "updatedAt": "2024-04-08T22:52:42.241Z"
+            }
+          }
+        }
+      },
+      "applicationsItems": {
+        "id": 2,
+        "menuItemTitle": null,
+        "menuItemURL": null,
+        "menuItemIcon": {
+          "data": {
+            "id": 789,
+            "attributes": {
+              "name": "application-6.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 302,
+              "height": 302,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_application-6.png",
+                  "hash": "thumbnail_application_6_eb86c3b302",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 156,
+                  "height": 156,
+                  "size": 7.62,
+                  "url": "/uploads/thumbnail_application_6_eb86c3b302.png"
+                }
+              },
+              "hash": "application_6_eb86c3b302",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 2.65,
+              "url": "/uploads/application_6_eb86c3b302.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-04-08T22:54:32.888Z",
+              "updatedAt": "2024-04-08T22:54:32.888Z"
+            }
+          }
+        }
+      },
+      "fragrancesItems": {
+        "id": 3,
+        "menuItemTitle": "More Scents",
+        "menuItemURL": null,
+        "menuItemIcon": {
+          "data": {
+            "id": 229,
+            "attributes": {
+              "name": "No Added Fragrance.png",
+              "alternativeText": null,
+              "caption": null,
+              "width": 1819,
+              "height": 1729,
+              "formats": {
+                "thumbnail": {
+                  "name": "thumbnail_No Added Fragrance.png",
+                  "hash": "thumbnail_No_Added_Fragrance_998d76a121",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 164,
+                  "height": 156,
+                  "size": 16.45,
+                  "url": "/uploads/thumbnail_No_Added_Fragrance_998d76a121.png"
+                },
+                "medium": {
+                  "name": "medium_No Added Fragrance.png",
+                  "hash": "medium_No_Added_Fragrance_998d76a121",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 750,
+                  "height": 713,
+                  "size": 120.26,
+                  "url": "/uploads/medium_No_Added_Fragrance_998d76a121.png"
+                },
+                "small": {
+                  "name": "small_No Added Fragrance.png",
+                  "hash": "small_No_Added_Fragrance_998d76a121",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 500,
+                  "height": 475,
+                  "size": 68.81,
+                  "url": "/uploads/small_No_Added_Fragrance_998d76a121.png"
+                },
+                "large": {
+                  "name": "large_No Added Fragrance.png",
+                  "hash": "large_No_Added_Fragrance_998d76a121",
+                  "ext": ".png",
+                  "mime": "image/png",
+                  "path": null,
+                  "width": 1000,
+                  "height": 951,
+                  "size": 177.52,
+                  "url": "/uploads/large_No_Added_Fragrance_998d76a121.png"
+                }
+              },
+              "hash": "No_Added_Fragrance_998d76a121",
+              "ext": ".png",
+              "mime": "image/png",
+              "size": 75.57,
+              "url": "/uploads/No_Added_Fragrance_998d76a121.png",
+              "previewUrl": null,
+              "provider": "local",
+              "provider_metadata": null,
+              "createdAt": "2024-03-31T00:46:03.144Z",
+              "updatedAt": "2024-03-31T00:46:03.144Z"
+            }
+          }
+        }
+      },
+      "learnItems": [
+        {
+          "id": 4,
+          "menuItemTitle": "Tips and Tricks",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 790,
+              "attributes": {
+                "name": "Blog.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Blog.png",
+                    "hash": "thumbnail_Blog_ad5b994ec5",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 8.83,
+                    "url": "/uploads/thumbnail_Blog_ad5b994ec5.png"
+                  },
+                  "small": {
+                    "name": "small_Blog.png",
+                    "hash": "small_Blog_ad5b994ec5",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 35.1,
+                    "url": "/uploads/small_Blog_ad5b994ec5.png"
+                  }
+                },
+                "hash": "Blog_ad5b994ec5",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 5.98,
+                "url": "/uploads/Blog_ad5b994ec5.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.506Z",
+                "updatedAt": "2024-04-08T23:00:47.567Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 5,
+          "menuItemTitle": "Community",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 792,
+              "attributes": {
+                "name": "Community.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Community.png",
+                    "hash": "thumbnail_Community_1e36cf0632",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 11.3,
+                    "url": "/uploads/thumbnail_Community_1e36cf0632.png"
+                  },
+                  "small": {
+                    "name": "small_Community.png",
+                    "hash": "small_Community_1e36cf0632",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 52.21,
+                    "url": "/uploads/small_Community_1e36cf0632.png"
+                  }
+                },
+                "hash": "Community_1e36cf0632",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 7.5,
+                "url": "/uploads/Community_1e36cf0632.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.527Z",
+                "updatedAt": "2024-04-08T22:58:19.527Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 6,
+          "menuItemTitle": "Our Story",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 791,
+              "attributes": {
+                "name": "Our Story.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Our Story.png",
+                    "hash": "thumbnail_Our_Story_2c3b857eb2",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 10.68,
+                    "url": "/uploads/thumbnail_Our_Story_2c3b857eb2.png"
+                  },
+                  "small": {
+                    "name": "small_Our Story.png",
+                    "hash": "small_Our_Story_2c3b857eb2",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 45.98,
+                    "url": "/uploads/small_Our_Story_2c3b857eb2.png"
+                  }
+                },
+                "hash": "Our_Story_2c3b857eb2",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 7.48,
+                "url": "/uploads/Our_Story_2c3b857eb2.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.518Z",
+                "updatedAt": "2024-04-08T22:58:19.518Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 7,
+          "menuItemTitle": "FAQs",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 793,
+              "attributes": {
+                "name": "FAq.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_FAq.png",
+                    "hash": "thumbnail_F_Aq_3ae4cefc91",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 8.91,
+                    "url": "/uploads/thumbnail_F_Aq_3ae4cefc91.png"
+                  },
+                  "small": {
+                    "name": "small_FAq.png",
+                    "hash": "small_F_Aq_3ae4cefc91",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 32.96,
+                    "url": "/uploads/small_F_Aq_3ae4cefc91.png"
+                  }
+                },
+                "hash": "F_Aq_3ae4cefc91",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 5.18,
+                "url": "/uploads/F_Aq_3ae4cefc91.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.562Z",
+                "updatedAt": "2024-04-08T22:58:19.562Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 4,
+          "menuItemTitle": "Tips and Tricks",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 790,
+              "attributes": {
+                "name": "Blog.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Blog.png",
+                    "hash": "thumbnail_Blog_ad5b994ec5",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 8.83,
+                    "url": "/uploads/thumbnail_Blog_ad5b994ec5.png"
+                  },
+                  "small": {
+                    "name": "small_Blog.png",
+                    "hash": "small_Blog_ad5b994ec5",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 35.1,
+                    "url": "/uploads/small_Blog_ad5b994ec5.png"
+                  }
+                },
+                "hash": "Blog_ad5b994ec5",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 5.98,
+                "url": "/uploads/Blog_ad5b994ec5.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.506Z",
+                "updatedAt": "2024-04-08T23:00:47.567Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 8,
+          "menuItemTitle": "Contact Us",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 794,
+              "attributes": {
+                "name": "Contact Us.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Contact Us.png",
+                    "hash": "thumbnail_Contact_Us_387f524ff4",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 8.19,
+                    "url": "/uploads/thumbnail_Contact_Us_387f524ff4.png"
+                  },
+                  "small": {
+                    "name": "small_Contact Us.png",
+                    "hash": "small_Contact_Us_387f524ff4",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 33.26,
+                    "url": "/uploads/small_Contact_Us_387f524ff4.png"
+                  }
+                },
+                "hash": "Contact_Us_387f524ff4",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 5.33,
+                "url": "/uploads/Contact_Us_387f524ff4.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.575Z",
+                "updatedAt": "2024-04-08T22:58:19.575Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 5,
+          "menuItemTitle": "Community",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 792,
+              "attributes": {
+                "name": "Community.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Community.png",
+                    "hash": "thumbnail_Community_1e36cf0632",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 11.3,
+                    "url": "/uploads/thumbnail_Community_1e36cf0632.png"
+                  },
+                  "small": {
+                    "name": "small_Community.png",
+                    "hash": "small_Community_1e36cf0632",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 52.21,
+                    "url": "/uploads/small_Community_1e36cf0632.png"
+                  }
+                },
+                "hash": "Community_1e36cf0632",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 7.5,
+                "url": "/uploads/Community_1e36cf0632.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.527Z",
+                "updatedAt": "2024-04-08T22:58:19.527Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 6,
+          "menuItemTitle": "Our Story",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 791,
+              "attributes": {
+                "name": "Our Story.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Our Story.png",
+                    "hash": "thumbnail_Our_Story_2c3b857eb2",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 10.68,
+                    "url": "/uploads/thumbnail_Our_Story_2c3b857eb2.png"
+                  },
+                  "small": {
+                    "name": "small_Our Story.png",
+                    "hash": "small_Our_Story_2c3b857eb2",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 45.98,
+                    "url": "/uploads/small_Our_Story_2c3b857eb2.png"
+                  }
+                },
+                "hash": "Our_Story_2c3b857eb2",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 7.48,
+                "url": "/uploads/Our_Story_2c3b857eb2.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.518Z",
+                "updatedAt": "2024-04-08T22:58:19.518Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 7,
+          "menuItemTitle": "FAQs",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 793,
+              "attributes": {
+                "name": "FAq.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_FAq.png",
+                    "hash": "thumbnail_F_Aq_3ae4cefc91",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 8.91,
+                    "url": "/uploads/thumbnail_F_Aq_3ae4cefc91.png"
+                  },
+                  "small": {
+                    "name": "small_FAq.png",
+                    "hash": "small_F_Aq_3ae4cefc91",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 32.96,
+                    "url": "/uploads/small_F_Aq_3ae4cefc91.png"
+                  }
+                },
+                "hash": "F_Aq_3ae4cefc91",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 5.18,
+                "url": "/uploads/F_Aq_3ae4cefc91.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.562Z",
+                "updatedAt": "2024-04-08T22:58:19.562Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 8,
+          "menuItemTitle": "Contact Us",
+          "menuItemURL": null,
+          "menuItemIcon": {
+            "data": {
+              "id": 794,
+              "attributes": {
+                "name": "Contact Us.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 561,
+                "height": 537,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_Contact Us.png",
+                    "hash": "thumbnail_Contact_Us_387f524ff4",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 163,
+                    "height": 156,
+                    "size": 8.19,
+                    "url": "/uploads/thumbnail_Contact_Us_387f524ff4.png"
+                  },
+                  "small": {
+                    "name": "small_Contact Us.png",
+                    "hash": "small_Contact_Us_387f524ff4",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 500,
+                    "height": 479,
+                    "size": 33.26,
+                    "url": "/uploads/small_Contact_Us_387f524ff4.png"
+                  }
+                },
+                "hash": "Contact_Us_387f524ff4",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 5.33,
+                "url": "/uploads/Contact_Us_387f524ff4.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-08T22:58:19.575Z",
+                "updatedAt": "2024-04-08T22:58:19.575Z"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "meta": {}
+}

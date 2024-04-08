@@ -6,6 +6,7 @@ import { Fragrance } from '../../model/fragrance.model';
 import {
   CarouselComponentModel,
   CarouselOption,
+  SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
 } from '@odoban-web-experience/odoban-ui-library';
@@ -24,6 +25,7 @@ import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
   encapsulation: ViewEncapsulation.None,
 })
 export class ProductHomePageComponent {
+  readonly SliderFooter = SliderFooter;
   @Select(ProductHomePageState.productHomePage)
   // @ts-ignore
   productHomePage$: Observable<ProductHomePage>;
