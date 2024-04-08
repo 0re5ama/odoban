@@ -102,7 +102,7 @@ export class ProductHomePageComponent {
           description: this.sanitizer.bypassSecurityTrustHtml(
             fragrance.description ?? ''
           ),
-          bannerPicture: fragrance.image?.data?.attributes?.url,
+          bannerPicture: fragrance.image,
           products: fragrance.products.data.map((product) => {
             return {
               productId: product.id,
@@ -119,7 +119,7 @@ export class ProductHomePageComponent {
 
     this.sliderMenu = {
       menuItems: sliderMenuItems ?? [],
-      productListTitle: 'Available Products',
+      productListTitle: '',
     };
   }
   carouselOptions: CarouselComponentModel = {

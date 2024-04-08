@@ -63,11 +63,11 @@
     </owe-slider-menu-card>
   </div>
   <div class="owe-container my-3 md:my-8">
-    <h1>Helpful Tips & Tricks</h1>
+    <h1>{{ productHomePage.blog.sectionLabel }}</h1>
     <div class="card-list pt-3">
-      <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
-      <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
-      <odoban-web-experience-helpful-tips></odoban-web-experience-helpful-tips>
+      <odoban-web-experience-helpful-tips
+        *ngFor="let post of productHomePage.blog.postCategories.data"
+      ></odoban-web-experience-helpful-tips>
     </div>
   </div>
   <div class="pt-6">

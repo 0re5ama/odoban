@@ -142,7 +142,7 @@ export class HomePageComponent {
           description: this.sanitizer.bypassSecurityTrustHtml(
             fragrance.description ?? ''
           ),
-          bannerPicture: fragrance.image?.data?.attributes?.url,
+          bannerPicture: fragrance.image,
           products: fragrance.products.data.map(product => {
             return {
               productId: product.id,
