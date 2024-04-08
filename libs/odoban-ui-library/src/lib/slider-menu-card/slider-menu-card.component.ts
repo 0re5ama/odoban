@@ -1,6 +1,7 @@
 import { Component, Input, ViewChild, ViewEncapsulation } from '@angular/core';
 import { MenuItem } from 'primeng/api';
 import {
+    SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
 } from './slider-menu-card.component.model';
@@ -25,6 +26,9 @@ export class SliderMenuCardComponent {
   _sliderMenuCardModel: SliderMenuCardComponentModel = {
     menuItems: [],
   };
+
+  readonly SliderFooter = SliderFooter;
+  @Input() sliderFooter?: SliderFooter;
 
   @Input() set sliderMenuCardModel(
     _sliderMenuCardModel: SliderMenuCardComponentModel

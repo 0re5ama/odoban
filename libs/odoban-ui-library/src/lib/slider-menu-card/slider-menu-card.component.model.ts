@@ -17,6 +17,11 @@ export interface SliderMenuItem {
   bannerPicture: ImageModel;
 }
 
+export enum SliderFooter {
+  Products,
+  Link,
+}
+
 export interface Category {
   id: string;
   imageUrl?: string;
