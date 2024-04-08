@@ -34,7 +34,9 @@
     .tab-menu__content-description-container {
       flex: 0 0 70%;
       align-self: flex-start;
-
+      @media (max-width: 767px) {
+        flex: 0 0 100%;
+      }
       .tab-menu__content-description {
         white-space: pre-line;
         min-height: 160px;
@@ -90,4 +92,21 @@
 }
 .p-tabmenu-nav-content {
   margin: 0 40px;
+}
+.menu-card-image {
+  max-width: 50%;
+  @media (min-width: 767px) {
+    position: absolute;
+    right: 0;
+    top: 20px;
+    width: 50%;
+  }
+  @media (min-width: 1024px) {
+    width: 100%;
+  }
+  img {
+    @media (max-width: 767px) {
+      max-width: 100%;
+    }
+  }
 }
