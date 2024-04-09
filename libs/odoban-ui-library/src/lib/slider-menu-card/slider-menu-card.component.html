@@ -16,17 +16,18 @@
           <owe-image [image]="activeSlideMenuItem.bannerPicture" [imageSize]="ImageSize.small"
             class="menu-card-image" />
         </div>
+        <div *ngIf="sliderFooter == SliderFooter.Link" class="flex pb-5">
+          <owe-button label="Learn More" class="button-link" />
+        </div>
         <div class="flex flex-row slide-menu-categories-container-row">
-          <div class="flex flex-column align-items-center justify-content-center slide-menu-categories-container">
+          <div *ngIf="sliderFooter == SliderFooter.Products"
+            class="flex flex-column align-items-center justify-content-center slide-menu-categories-container">
             <div class="flex">
               <p class="text-4xl categories-tile">
                 {{ _sliderMenuCardModel.productListTitle }}
               </p>
             </div>
-            <div *ngIf="sliderFooter == SliderFooter.Link" class="flex">
-              <owe-button label="Learn More" class="button-link" />
-            </div>
-            <div *ngIf="sliderFooter == SliderFooter.Products" class="flex">
+            <div class="flex">
               <div class="flex flex-row">
                 <div class="circular-div" *ngFor="let product of activeSlideMenuItem.products">
                   <a [routerLink]="'/products/' + product.productId">
