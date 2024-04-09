@@ -14,7 +14,7 @@
     <div class="application-buttons">
       <a *ngFor="let application of applications" [routerLink]="'/applications/' + application.applicationId"
         class="image-link">
-        <owe-image [image]="application.icon" [imageSize]="ImageSize.thumbnail" />
+        <owe-image [image]="application.alternateIcon" [imageSize]="ImageSize.thumbnail" />
         <p class="image-link-text">{{ application.name }}</p>
       </a>
     </div>

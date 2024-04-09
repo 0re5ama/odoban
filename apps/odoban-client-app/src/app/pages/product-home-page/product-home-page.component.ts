@@ -93,9 +93,9 @@ export class ProductHomePageComponent {
     });
 
     this.applications$.subscribe((applications: Application[]) => {
-      this.applications = applications.filter(
-        (x) => x.icon.data && x.products.data.length > 0
-      );
+      this.applications = applications
+        .filter((x) => x.icon.data && x.products.data.length > 0)
+        .slice(0, 10);
     });
   }
 
