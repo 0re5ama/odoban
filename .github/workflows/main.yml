@@ -43,7 +43,7 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build
-        run: npx nx run odoban-client-app:build:development
+        run: npx nx run odoban-client-app:build:production
 
       - name: Deploy
         if: success()
