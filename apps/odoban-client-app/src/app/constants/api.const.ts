@@ -29,6 +29,10 @@ export class APIConstants {
 
   public static fetchSortUrl = APIConstants.rootPath + '/sort';
 
+  public static fetchHeaderUrl = APIConstants.rootPath + '/header';
+
+  public static fetchFooterUrl = APIConstants.rootPath + '/footer';
+
   public static fetchContactUrl = APIConstants.rootPath + '/contact-page';
 
   public static fetchFanPageUrl = APIConstants.rootPath + '/fan-page';
