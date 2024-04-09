@@ -6,13 +6,12 @@ import { Fragrance } from '../../model/fragrance.model';
 import {
   CarouselComponentModel,
   CarouselOption,
+  SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
 } from '@odoban-web-experience/odoban-ui-library';
 import { DomSanitizer } from '@angular/platform-browser';
 import * as ProductHomePageActions from '../../store/product-home-page/product-home-page.actions';
-import * as ApplicationActions from '../../store/application/application.actions';
-import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import { ProductHomePageState } from '../../store/product-home-page/product-home-page.state';
 import { ProductHomePage } from '../../model/product-home-page.model';
 import { Application } from '../../model/application.model';
@@ -26,6 +25,7 @@ import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
   encapsulation: ViewEncapsulation.None,
 })
 export class ProductHomePageComponent {
+  readonly SliderFooter = SliderFooter;
   @Select(ProductHomePageState.productHomePage)
   // @ts-ignore
   productHomePage$: Observable<ProductHomePage>;
@@ -77,8 +77,6 @@ export class ProductHomePageComponent {
 
   initData() {
     this.store.dispatch(new ProductHomePageActions.FetchAll());
-    this.store.dispatch(new ApplicationActions.FetchAll());
-    this.store.dispatch(new FragranceActions.FetchAll());
   }
 
   setData() {
@@ -106,7 +104,7 @@ export class ProductHomePageComponent {
           description: this.sanitizer.bypassSecurityTrustHtml(
             fragrance.description ?? ''
           ),
-          bannerPicture: fragrance.image?.data?.attributes?.url,
+          bannerPicture: fragrance.image,
           products: fragrance.products.data.map((product) => {
             return {
               productId: product.id,
@@ -123,7 +121,7 @@ export class ProductHomePageComponent {
 
     this.sliderMenu = {
       menuItems: sliderMenuItems ?? [],
-      productListTitle: 'Available Products',
+      productListTitle: '',
     };
   }
   carouselOptions: CarouselComponentModel = {

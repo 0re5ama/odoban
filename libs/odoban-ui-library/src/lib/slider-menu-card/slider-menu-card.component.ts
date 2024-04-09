@@ -1,11 +1,13 @@
 import { Component, Input, ViewChild, ViewEncapsulation } from '@angular/core';
 import { MenuItem } from 'primeng/api';
 import {
+    SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
 } from './slider-menu-card.component.model';
 import { TabMenu } from 'primeng/tabmenu';
 import { DomHandler } from 'primeng/dom';
+import { ImageSize } from '../image/image.model';
 
 @Component({
   selector: 'owe-slider-menu-card',
@@ -19,9 +21,14 @@ export class SliderMenuCardComponent {
   items: MenuItem[] = [];
   activeItem: MenuItem | undefined;
 
+  readonly ImageSize = ImageSize;
+
   _sliderMenuCardModel: SliderMenuCardComponentModel = {
     menuItems: [],
   };
+
+  readonly SliderFooter = SliderFooter;
+  @Input() sliderFooter?: SliderFooter;
 
   @Input() set sliderMenuCardModel(
     _sliderMenuCardModel: SliderMenuCardComponentModel

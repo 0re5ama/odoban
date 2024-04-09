@@ -1,4 +1,5 @@
 import { SafeHtml } from '@angular/platform-browser';
+import { ImageModel } from '../image/image.model';
 
 export interface SliderMenuCardComponentModel {
   menuItems: SliderMenuItem[];
@@ -9,11 +10,16 @@ export interface SliderMenuItem {
   id: number;
   label: string;
   description: SafeHtml;
-  products: {productId: number, productImage: string, productTitle: string}[];
+  products: { productId: number; productImage: string; productTitle: string }[];
   /**
    * This image needs to be transparent.
    */
-  bannerPicture: string;
+  bannerPicture: ImageModel;
+}
+
+export enum SliderFooter {
+  Products,
+  Link,
 }
 
 export interface Category {

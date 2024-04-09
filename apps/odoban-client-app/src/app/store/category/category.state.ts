@@ -5,8 +5,9 @@ import { Category } from '../../model/category.model';
 import { CategoryService } from '../../services/category.service';
 import { tap } from 'rxjs';
 import { ExclusionState } from '../exclusion/exclusion.state';
+import { SortState } from '../sort/sort.state';
 
-interface CategoryStateModel {
+export interface CategoryStateModel {
   categories: Category[];
 }
 
@@ -22,13 +23,28 @@ const category_STATE_TOKEN = new StateToken<CategoryStateModel>('category');
 export class CategoryState {
   constructor(private categoryService: CategoryService) {}
 
-  @Selector([ExclusionState.excludedCategoryIds])
+  @Selector([ExclusionState.excludedCategoryIds, SortState.sortedCategoryIds])
   static categories(
     state: CategoryStateModel,
-    excludedCategoryIds: number[]
+    excludedCategoryIds: number[],
+    sortedCategoryIds: number[]
   ): Category[] {
     return state.categories.filter((category) => {
       return !excludedCategoryIds.includes(category.categoryId);
+    }).sort((a, b) => {
+      const indexA = sortedCategoryIds.indexOf(a.categoryId);
+      const indexB = sortedCategoryIds.indexOf(b.categoryId);
+
+      if (indexA !== -1 && indexB !== -1) {
+        return indexA - indexB;
+      }
+      else if (indexA !== -1) {
+        return -1;
+      } else if (indexB !== -1) {
+        return 1;
+      } else {
+        return 0;
+      }
     });
   }
 

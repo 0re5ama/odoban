@@ -9,8 +9,6 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Select, Store } from '@ngxs/store';
-import * as CategoryActions from '../../store/category/category.actions';
-import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import * as ScentActions from '../../store/scent/scent.actions';
 import { Fragrance } from '../../model/fragrance.model';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
@@ -41,13 +39,7 @@ export class ScentPageComponent {
     private router: Router,
     private store: Store
   ) {
-    this.initData();
     this.setData();
-  }
-
-  initData() {
-    this.store.dispatch(new CategoryActions.FetchAll());
-    this.store.dispatch(new FragranceActions.FetchAll());
   }
 
   setData() {

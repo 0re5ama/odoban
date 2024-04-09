@@ -5,6 +5,8 @@ export class APIConstants {
 
   public static basePath = APIConstants.rootPath + '/catsy';
 
+  public static fetchProductsUrl = APIConstants.basePath + '/products';
+
   public static fetchFragrancesUrl = APIConstants.basePath + '/fragrances';
 
   public static fetchApplicationsUrl = APIConstants.basePath + '/applications';
@@ -24,6 +26,10 @@ export class APIConstants {
   public static fetchPostsUrl = APIConstants.rootPath + '/posts';
 
   public static fetchExclusionUrl = APIConstants.rootPath + '/exclusion';
+
+  public static fetchSortUrl = APIConstants.rootPath + '/sort';
+
+  public static fetchHeaderUrl = APIConstants.rootPath + '/header';
 
   public static fetchContactUrl = APIConstants.rootPath + '/contact-page';
 
@@ -52,4 +58,6 @@ export class APIConstants {
   public static fetchApplicationsPageUrl = APIConstants.rootPath + '/applications-page';
 
   public static fetchMainCategoriesPageUrl = APIConstants.rootPath + '/main-categories-page';
+
+  public static fetchBlogPageUrl = APIConstants.rootPath + '/main-categories-page';
 }

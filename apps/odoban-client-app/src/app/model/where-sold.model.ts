@@ -14,4 +14,5 @@ export interface WhereSoldResponseModel {
 export interface WhereSold {
   name: string;
   logo: ImageModel;
+  whereSoldId: number;
 }

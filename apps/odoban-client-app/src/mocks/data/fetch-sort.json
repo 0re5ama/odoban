@@ -1,0 +1,152 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "createdAt": "2024-04-06T22:25:50.261Z",
+      "updatedAt": "2024-04-06T22:25:51.811Z",
+      "publishedAt": "2024-04-06T22:25:51.806Z",
+      "applications": {
+        "data": [
+          {
+            "id": 6514245,
+            "attributes": {
+              "name": "Pets",
+              "createdAt": "2024-03-21T01:22:12.065Z",
+              "updatedAt": "2024-03-31T17:50:33.947Z"
+            }
+          },
+          {
+            "id": 9035011,
+            "attributes": {
+              "name": "Bathroom",
+              "createdAt": "2024-03-21T01:22:11.993Z",
+              "updatedAt": "2024-03-31T17:41:27.699Z"
+            }
+          },
+          {
+            "id": 6519627,
+            "attributes": {
+              "name": "Carpet",
+              "createdAt": "2024-03-21T01:22:11.998Z",
+              "updatedAt": "2024-03-31T17:42:05.615Z"
+            }
+          },
+          {
+            "id": 6514250,
+            "attributes": {
+              "name": "Fire & Flood",
+              "createdAt": "2024-03-21T01:22:12.024Z",
+              "updatedAt": "2024-03-31T17:46:58.026Z"
+            }
+          },
+          {
+            "id": 6514246,
+            "attributes": {
+              "name": "Air Freshener",
+              "createdAt": "2024-03-21T01:22:11.979Z",
+              "updatedAt": "2024-03-31T17:39:57.591Z"
+            }
+          },
+          {
+            "id": 9035020,
+            "attributes": {
+              "name": "Automotive",
+              "createdAt": "2024-03-21T01:22:11.986Z",
+              "updatedAt": "2024-03-31T17:40:34.592Z"
+            }
+          }
+        ]
+      },
+      "fragrances": {
+        "data": [
+          {
+            "id": 4909734,
+            "attributes": {
+              "name": "Eucalyptus",
+              "color": "#228c48",
+              "description": "<p>Eucalyptus delivers a crisp, invigorating aroma that instantly awakens the senses. Its primary note is camphoraceous, reminiscent of cool mint with a sharp, medicinal edge. Underlying this coolness are subtle hints of sweetness, like a touch of honey, as well as a whisper of citrus that adds complexity and brightness.</p><p>The eucalyptus scent profile evokes images of vast, airy forests and the fresh feeling of a deep breath. It carries a sense of both cleansing and revitalization. This makes it a popular choice for aromatherapy due to its association with respiratory health, mental clarity, and its ability to uplift the spirits.</p>",
+              "createdAt": "2024-03-13T23:22:11.490Z",
+              "updatedAt": "2024-03-31T16:28:16.056Z"
+            }
+          },
+          {
+            "id": 4909735,
+            "attributes": {
+              "name": "Lavender",
+              "color": "#6d438d",
+              "description": "<p>Lavender offers a classic floral aroma that's both sweet and herbaceous. Imagine a delicate bouquet of freshly picked flowers, balanced with a subtle green, almost grassy quality. There's a hint of soft, powdery earthiness that provides depth and a sense of grounding to the fragrance.</p><p>The scent of lavender is synonymous with relaxation and tranquility. It evokes images of sprawling purple fields bathed in sunlight and carries a feeling of gentle warmth. This soothing aroma has made it a staple for aromatherapy aimed at promoting calmness, reducing stress, and improving sleep.</p>",
+              "createdAt": "2024-03-13T23:22:11.520Z",
+              "updatedAt": "2024-03-31T16:29:22.304Z"
+            }
+          },
+          {
+            "id": 4909733,
+            "attributes": {
+              "name": "Citrus",
+              "color": "#dd5c3a",
+              "description": "<p>Citrus scents burst with a bright and zesty energy. They offer a vibrant mix of sweetness and tanginess. Imagine a basket of freshly picked oranges, lemons, grapefruits, and limes – their juicy, sun-drenched aromas mingling together. Some citrus scents have a slightly bitter undertone, like the rind of a grapefruit, adding depth and complexity.</p><p>Citrus evokes a feeling of sunshine, warmth, and revitalization. The smell is instantly invigorating and can be both playful and sophisticated. Its association with clean, sparkling freshness makes it a timeless choice for both home fragrance and personal care products.</p>",
+              "createdAt": "2024-03-13T23:22:11.453Z",
+              "updatedAt": "2024-03-31T16:27:52.093Z"
+            }
+          },
+          {
+            "id": 4909737,
+            "attributes": {
+              "name": "Cotton Breeze",
+              "color": "#007f9f",
+              "description": "<p>Cotton breeze embodies a clean, airy scent reminiscent of freshly laundered linens. It's soft and slightly powdery, with a delicate floral sweetness that whispers of blossoms carried on a gentle wind. There's often a hint of ozonic freshness, like the crisp air after a spring rain.</p><p>The scent of cotton breeze evokes a sense of tranquility and comfort. It's associated with images of fluffy white clouds and simple, clean spaces. This scent is designed to bring a feeling of effortless freshness and understated elegance to any environment.</p>",
+              "createdAt": "2024-03-13T23:22:11.471Z",
+              "updatedAt": "2024-03-31T16:28:06.071Z"
+            }
+          },
+          {
+            "id": 5049652,
+            "attributes": {
+              "name": "Tropical",
+              "color": "#8dbae5",
+              "description": "<p>Tropical scents transport you to lush islands and sun-kissed beaches. They're often characterized by a heady mix of sweet, juicy fruits like mango, pineapple, and coconut. Exotic florals, such as hibiscus and plumeria, add intoxicating warmth and a touch of spice. There might be a subtle undercurrent of fresh ocean air or green, leafy notes.</p><p>The tropical scent profile evokes a sense of vibrant energy, carefree relaxation, and an escape to paradise. It's the scent of warm sunshine, colorful cocktails, and endless summer days. These vibrant and joyous fragrances are popular in home products, bath and body care, and perfumes.</p>",
+              "createdAt": "2024-03-13T23:22:11.578Z",
+              "updatedAt": "2024-03-31T16:37:34.566Z"
+            }
+          },
+          {
+            "id": 4910949,
+            "attributes": {
+              "name": "Fresh Air",
+              "color": "#006897",
+              "description": "<p>The concept of \"fresh air\" is more about the absence of scent than a specific fragrance. True fresh air is clean and odorless. However, it is often associated with subtle, natural notes like the slight sweetness of newly blossomed flowers, a hint of greenery, or the crisp, watery scent that follows a light rain. Some people might even detect a subtle metallic twang reminiscent of ozone.</p><p>The scent of fresh air evokes feelings of openness, purity, and revitalization. It's the scent of deep breaths, vast landscapes, and clarity. This is why \"fresh air\" scents are often used in cleaning products and fragrances designed to create a sense of renewal and a clean slate.</p>",
+              "createdAt": "2024-03-13T23:22:11.496Z",
+              "updatedAt": "2024-03-31T16:28:58.817Z"
+            }
+          },
+          {
+            "id": 4909743,
+            "attributes": {
+              "name": "Fresh Linen",
+              "color": "#0ea3e1",
+              "description": "<p>Fresh linen embodies a clean, crisp scent that's airy and inviting. It suggests pristine laundry, line-dried in the sun with a gentle breeze. There's a subtle floral sweetness within its airy freshness, often reminiscent of delicate blossoms. A hint of powder evokes a sense of softness and comfort.</p><p>The scent of fresh linen carries connotations of both cleanliness and tranquility. It evokes images of crisp white sheets and the simple pleasure of a freshly made bed. This classic scent is widely used in home fragrance products to create a sense of order and welcoming comfort throughout a space.</p>",
+              "createdAt": "2024-03-13T23:22:11.503Z",
+              "updatedAt": "2024-03-31T17:35:36.877Z"
+            }
+          }
+        ]
+      },
+      "labels": {
+        "data": []
+      },
+      "mainCategories": {
+        "data": []
+      },
+      "productBenefits": {
+        "data": []
+      },
+      "types": {
+        "data": []
+      },
+      "whereSolds": {
+        "data": []
+      }
+    }
+  },
+  "meta": {}
+}

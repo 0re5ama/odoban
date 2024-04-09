@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
+  SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
   TitleTextCardComponentModel,
@@ -21,6 +22,7 @@ import { DomSanitizer } from '@angular/platform-browser';
   styleUrls: ['./home-page.component.scss'],
 })
 export class HomePageComponent {
+  readonly SliderFooter = SliderFooter;
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [
@@ -142,7 +144,7 @@ export class HomePageComponent {
           description: this.sanitizer.bypassSecurityTrustHtml(
             fragrance.description ?? ''
           ),
-          bannerPicture: fragrance.image?.data?.attributes?.url,
+          bannerPicture: fragrance.image,
           products: fragrance.products.data.map(product => {
             return {
               productId: product.id,
