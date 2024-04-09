@@ -1,7 +1,7 @@
 import { Component, ViewEncapsulation } from '@angular/core';
 import { Select, Store } from '@ngxs/store';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
-import { Observable } from 'rxjs';
+import { Observable, combineLatest } from 'rxjs';
 import { Fragrance } from '../../model/fragrance.model';
 import {
   CarouselComponentModel,
@@ -16,6 +16,8 @@ import { ProductHomePage } from '../../model/product-home-page.model';
 import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { CategoryState } from '../../store/category/category.state';
+import { Category } from '../../model/category.model';
 
 @Component({
   selector: 'odoban-web-experience-product-home-page',
@@ -61,6 +63,8 @@ export class ProductHomePageComponent {
     // Add more data as needed
   ];
 
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
   // @ts-ignore
   @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
 
@@ -126,4 +130,29 @@ export class ProductHomePageComponent {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [],
   };
+
+  ngOnInit(): void {
+    combineLatest([this.categories$, this.productHomePage$]).subscribe(
+      ([categories, productHomePage]) => {
+        if (!categories || categories.length == 0) return;
+        const cards = [
+          {
+            title: productHomePage.productSlider.allProductsLabel,
+            imageUrl:
+              productHomePage.productSlider.allProductsImage.data.attributes
+                .formats.thumbnail.url,
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
+  }
 }
