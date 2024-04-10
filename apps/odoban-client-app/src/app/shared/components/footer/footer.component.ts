@@ -1,5 +1,10 @@
 import { Component } from '@angular/core';
 import { FooterLinkModel } from './footer-link.model';
+import { FooterState } from '../../../store/footer/footer.state';
+import { Select, Store } from '@ngxs/store';
+import * as FooterActions from '../../../store/footer/footer.actions';
+import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { Footer } from '../../../model/footer.model';
 
 @Component({
   selector: 'odoban-web-experience-footer',
@@ -7,6 +12,8 @@ import { FooterLinkModel } from './footer-link.model';
   styleUrls: ['./footer.component.scss'],
 })
 export class FooterComponent {
+  // @ts-ignore
+  @Select(FooterState.footer) footer$: Observable<Footer>;
   footerMenu: (
     | { title: string; items: FooterLinkModel[] }
     | { title: string; items: FooterLinkModel[] }
@@ -91,4 +98,19 @@ export class FooterComponent {
     'assets/footer-nonatz.png',
     'assets/footer-petrule.png',
   ];
+  footer = {} as Footer;
+  readonly ImageSize = ImageSize;
+  constructor(private store: Store) {
+    this.initData();
+    this.setData();
+  }
+  initData() {
+    this.store.dispatch(new FooterActions.FetchAll());
+  }
+
+  setData() {
+    this.footer$.subscribe((footer: Footer) => {
+      this.footer = footer;
+    });
+  }
 }

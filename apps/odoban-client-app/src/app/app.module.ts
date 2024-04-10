@@ -69,6 +69,7 @@ import { ProductBenefitState } from './store/product-benefit/product-benefit.sta
 import { ApplicationLandingState } from './store/application-landing/application-landing.state';
 import { CategoryState } from './store/category/category.state';
 import { ProductHomePageState } from './store/product-home-page/product-home-page.state';
+import { FooterState } from './store/footer/footer.state';
 
 @NgModule({
   declarations: [
@@ -132,12 +133,13 @@ import { ProductHomePageState } from './store/product-home-page/product-home-pag
         FAQState,
         AboutState,
         WhereToBuyState,
+        FooterState,
         WhereSoldState,
         ExclusionState,
         SortState,
         LabelState,
         TypeState,
-        ProductBenefitState
+        ProductBenefitState,
       ],
       {
         developmentMode: !environment.production,

@@ -1,22 +1,14 @@
 <div id="footer-images" class="flex gap-3 flex-grow-1 align-items-center">
-  <div
-    *ngFor="let footerImage of footerImages"
-    class="flex footer-image-container"
-  >
+  <div *ngFor="let footerImage of footerImages" class="flex footer-image-container">
     <img src="{{ footerImage }}" alt="footer-logo" class="footer-image" />
   </div>
 </div>
 <div id="footer">
   <div class="flex footer-main-section">
     <div class="flex footer-menu">
-      <div
-        *ngFor="let footerMenuItem of footerMenu"
-        class="flex flex-column footer-menu-group"
-      >
+      <div *ngFor="let footerMenuItem of footerMenu" class="flex flex-column footer-menu-group">
         <div class="flex flex-column">
-          <span
-            ><b>{{ footerMenuItem.title }}</b></span
-          >
+          <span><b>{{ footerMenuItem.title }}</b></span>
           <div *ngFor="let item of footerMenuItem.items" class="py-1">
             <a [routerLink]="item.url" class="footer-link text-xs">{{ item.title }}</a>
           </div>
@@ -39,20 +31,19 @@
           <i class="pi pi-twitter social-media-icon"></i>
           <i class="pi pi-linkedin social-media-icon"></i>
         </div>
-        <owe-button
-          label="Contact Us"
-          [styleClass]="'secondary-button'"
-        ></owe-button>
+        <owe-button label="Contact Us" [styleClass]="'secondary-button'"></owe-button>
       </div>
     </div>
   </div>
   <div id="footer-bottom-section" class="flex">
     <div class="flex footer-logo-section">
       <div class="flex footer-logo-container">
+        <owe-image [image]="footer.footerMainLogo" [imageSize]="ImageSize.thumbnail" class="gridItem" />
+
         <img src="./assets/footer-logo.png" alt="Odoban Footer Logo Image" />
       </div>
       <div class="text-sm pt-2">
-        <span>2023 Clean Control Corporation. All Rights Reserved</span>
+        <span>{{footer.copyrightDescription}} 2023 Clean Control Corporation. All Rights Reserved</span>
       </div>
     </div>
     <div class="flex footer-sub-menu">
@@ -75,20 +66,12 @@
       <i class="pi pi-twitter social-media-icon"></i>
       <i class="pi pi-linkedin social-media-icon"></i>
     </div>
-    <owe-button
-      label="Contact Us"
-      [styleClass]="'secondary-button'"
-    ></owe-button>
+    <owe-button label="Contact Us" [styleClass]="'secondary-button'"></owe-button>
   </div>
   <div class="flex flex-row footer-menu">
-    <div
-      *ngFor="let footerMenuItem of footerMenu"
-      class="flex flex-column footer-menu-group"
-    >
+    <div *ngFor="let footerMenuItem of footerMenu" class="flex flex-column footer-menu-group">
       <div class="flex flex-column">
-        <span
-          ><b>{{ footerMenuItem.title }}</b></span
-        >
+        <span><b>{{ footerMenuItem.title }}</b></span>
         <div *ngFor="let item of footerMenuItem.items" class="py-1">
           <a [routerLink]="item.url" class="footer-link text-xs">{{ item.title }}</a>
         </div>
