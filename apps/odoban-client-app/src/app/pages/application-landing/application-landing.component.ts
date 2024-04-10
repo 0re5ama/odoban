@@ -7,7 +7,6 @@ import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
 import { Observable, combineLatest } from 'rxjs';
 import { Select, Store } from '@ngxs/store';
-import * as CategoryActions from '../../store/category/category.actions';
 import * as ApplicationLandingActions from '../../store/application-landing/application-landing.actions';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { ApplicationLandingState } from '../../store/application-landing/application-landing.state';
@@ -38,6 +37,7 @@ export class ApplicationLandingComponent {
   readonly ImageSize = ImageSize;
 
   constructor(private store: Store) {
+    this.initData();
     this.setData();
   }
   initData() {
@@ -52,9 +52,7 @@ export class ApplicationLandingComponent {
     );
 
     this.applications$.subscribe((applications: Application[]) => {
-      this.applications = applications.filter(
-        (x) => x.icon.data && x.products.data.length > 0
-      );
+      this.applications = applications;
     });
   }
 
