@@ -70,6 +70,7 @@ import { ApplicationLandingState } from './store/application-landing/application
 import { CategoryState } from './store/category/category.state';
 import { ProductHomePageState } from './store/product-home-page/product-home-page.state';
 import { CategoryPageState } from './store/category-page/category-page.state';
+import { FooterState } from './store/footer/footer.state';
 
 @NgModule({
   declarations: [
@@ -134,12 +135,13 @@ import { CategoryPageState } from './store/category-page/category-page.state';
         FAQState,
         AboutState,
         WhereToBuyState,
+        FooterState,
         WhereSoldState,
         ExclusionState,
         SortState,
         LabelState,
         TypeState,
-        ProductBenefitState
+        ProductBenefitState,
       ],
       {
         developmentMode: !environment.production,
