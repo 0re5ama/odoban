@@ -12,6 +12,10 @@
       padding: 15px;
       background-color: #ececec;
       column-gap: 20px;
+      min-height: 442px;
+      @media (max-width: 767px) {
+        min-height: 242px;
+      }
     }
     .p-card-body {
       padding: 0;

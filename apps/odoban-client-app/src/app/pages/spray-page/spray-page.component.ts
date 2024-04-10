@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselOption,
   CarouselComponentModel,
@@ -21,6 +21,7 @@ import { ProductImageCard } from 'libs/odoban-ui-library/src/lib/product-image-c
   selector: 'odoban-web-experience-spray-page',
   templateUrl: './spray-page.component.html',
   styleUrl: './spray-page.component.scss',
+  encapsulation: ViewEncapsulation.None,
 })
 export class SprayPageComponent {
   // @ts-ignore

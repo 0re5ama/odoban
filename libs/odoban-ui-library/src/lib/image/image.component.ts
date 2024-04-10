@@ -10,7 +10,7 @@ import { ImageModel, ImageSize } from './image.model';
 })
 export class ImageComponent implements OnChanges {
   @Input() image: ImageModel = {} as ImageModel;
-  @Input() class: string = '';
+  @Input() className: string = '';
   @Input() imageSize?: ImageSize;
 
   src: string = '';
