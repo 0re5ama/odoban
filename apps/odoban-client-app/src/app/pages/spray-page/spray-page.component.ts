@@ -1,10 +1,21 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import {
   CarouselOption,
   CarouselComponentModel,
 } from '@odoban-web-experience/odoban-ui-library';
 import { InfoBannerModel } from '../../shared/components/info-banner/info-banner.model';
+import { ApplicationState } from '../../store/application/application.state';
+import { Select, Store } from '@ngxs/store';
+import { Application } from '../../model/application.model';
+import { Observable } from 'rxjs';
+import * as CategoryPageActions from '../../store/category-page/category-page.actions';
+import { CategoryPage } from '../../model/category-page.model';
+import { CategoryState } from '../../store/category/category.state';
+import { CategoryPageState } from '../../store/category-page/category-page.state';
+import { Category } from '../../model/category.model';
+import { ActivatedRoute, Router } from '@angular/router';
+import { Product } from '../../model/product.model';
+import { ProductImageCard } from 'libs/odoban-ui-library/src/lib/product-image-card/product-image-card.model';
 
 @Component({
   selector: 'odoban-web-experience-spray-page',
@@ -12,6 +23,78 @@ import { InfoBannerModel } from '../../shared/components/info-banner/info-banner
   styleUrl: './spray-page.component.scss',
 })
 export class SprayPageComponent {
+  // @ts-ignore
+  @Select(ApplicationState.applications) applications$: Observable<
+    Application[]
+  >;
+
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
+
+  @Select(CategoryPageState.categoryPage)
+  // @ts-ignore
+  categoryPage$: Observable<CategoryPage>;
+
+  applications = [] as string[];
+  category = {} as Category;
+  categoryPage = {} as CategoryPage;
+  families = [] as ProductImageCard[];
+
+  constructor(
+    private route: ActivatedRoute,
+    private router: Router,
+    private store: Store
+  ) {
+    this.initData();
+    this.setData();
+  }
+
+  initData() {
+    this.store.dispatch(new CategoryPageActions.FetchAll());
+  }
+
+  setData() {
+    const categoryId = this.route.snapshot.paramMap.get('id');
+    this.categoryPage$.subscribe((categoryPage: CategoryPage) => {
+      this.categoryPage = categoryPage;
+    });
+
+    this.categories$.subscribe((categories: Category[]) => {
+      this.category =
+        categories.find((x) => x.categoryId === +(categoryId || 0)) ??
+        ({} as Category);
+      console.log('familllll', this.category);
+      this.families = [
+        ...[
+          ...new Set(
+            this.category.products?.data.map((y) => y.attributes.familyCode)
+          ),
+        ].map((fam) => ({
+          familyCode: fam,
+          selectedIndex: 0,
+          products: this.category.products?.data
+            .filter((prod) => prod.attributes.familyCode === fam)
+            .map((prod) => prod.attributes)
+            .slice(0, 4),
+        })),
+        ...this.category.products?.data
+          .filter((prod) => !prod.attributes.familyCode)
+          .map((p) => ({
+            familyCode: '',
+            selectedIndex: 0,
+            products: [p.attributes],
+          })),
+      ];
+      console.log('familllll', this.families);
+    });
+
+    this.applications$.subscribe((applications: Application[]) => {
+      this.applications = applications
+        .filter((x) => x.icon.data && x.products.data.length > 0)
+        .map((app) => app.name);
+    });
+  }
+
   infoBannerContent: InfoBannerModel = {
     title: 'Easy to use Spray ',
     description: [

@@ -22,7 +22,7 @@ export class HeaderComponent implements OnInit {
         {
           label: 'Sprays',
           img: 'http://localhost:4200/assets/product-3.png',
-          url: '/spray',
+          url: '/spray/9251012',
         },
         {
           label: 'Gallons',
