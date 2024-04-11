@@ -51,6 +51,7 @@ export class ApplicationsPageComponent {
     this.applicationId = id ? +id : this.applications[0].applicationId;
 
     this.applicationPage$.subscribe((applicationPage: ApplicationPage) => {
+      if (!applicationPage.blog) return;
       this.applicationPage = applicationPage;
       this.sidebar.title = applicationPage.sideMenuLabel;
       this.cardDataList = applicationPage.blog.postCategories.data.map(
@@ -133,13 +134,16 @@ export class ApplicationsPageComponent {
 
     combineLatest([this.categories$, this.applicationPage$]).subscribe(
       ([categories, applicationPage]) => {
-        if (!categories || categories.length == 0) return;
+        if (!applicationPage || !categories || categories.length == 0) return;
         let cards = [
           {
-            title: applicationPage.productSlider.allProductsLabel,
-            imageUrl:
-              applicationPage.productSlider.allProductsImage.data.attributes
-                .formats.thumbnail.url,
+            title: applicationPage.productSlider
+              ? applicationPage.productSlider.allProductsLabel
+              : '',
+            imageUrl: applicationPage.productSlider
+              ? applicationPage.productSlider.allProductsImage.data.attributes
+                  .formats.thumbnail.url
+              : '',
           },
         ];
         categories.forEach((cat) => {

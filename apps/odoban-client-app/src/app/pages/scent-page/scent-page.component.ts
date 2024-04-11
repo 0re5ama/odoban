@@ -17,6 +17,7 @@ import { Scent } from '../../model/scent.model';
 import { ScentState } from '../../store/scent/scent.state';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
+import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 
 @Component({
   selector: 'odoban-web-experience-scent-page',
@@ -33,6 +34,8 @@ export class ScentPageComponent {
   scentPage = {} as Scent;
   fragrances = [] as Fragrance[];
   fragranceId: number = 0;
+
+  readonly ImageSize = ImageSize;
 
   constructor(
     private route: ActivatedRoute,

@@ -19,6 +19,7 @@ import { ApplicationState } from '../../store/application/application.state';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
+import { BlogModel } from '../../model/blog.model';
 
 @Component({
   selector: 'odoban-web-experience-product-home-page',
@@ -36,7 +37,7 @@ export class ProductHomePageComponent {
     Application[]
   >;
 
-  productHomePage = {} as ProductHomePage;
+  productHomePage = { blog: {} as BlogModel } as ProductHomePage;
   applications = [] as Application[];
 
   readonly ImageSize = ImageSize;
@@ -139,10 +140,13 @@ export class ProductHomePageComponent {
         if (!categories || categories.length == 0) return;
         const cards = [
           {
-            title: productHomePage.productSlider.allProductsLabel,
-            imageUrl:
-              productHomePage.productSlider.allProductsImage.data.attributes
-                .formats.thumbnail.url,
+            title: productHomePage.productSlider
+              ? productHomePage.productSlider.allProductsLabel
+              : '',
+            imageUrl: productHomePage.productSlider
+              ? productHomePage.productSlider.allProductsImage.data.attributes
+                  .formats.thumbnail.url
+              : '',
           },
         ];
         categories.forEach((cat) => {

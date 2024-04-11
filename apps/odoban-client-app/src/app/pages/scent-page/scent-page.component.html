@@ -1,6 +1,6 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner
-  [src]="scentPage.headerBannerImage.data.attributes.url"
+  [image]="scentPage.headerBannerImage"
 ></odoban-web-experience-header-banner>
 <div class="scent-page">
   <img class="background-art" [src]="scentProductCard.pageBackgroundArt" />
@@ -29,9 +29,9 @@
     <div class="carousel pt-1 mb-4 md:mb-0">
       <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
     </div>
-    <img
-      [src]="scentPage.footerBannerImage.data.attributes.url"
-      class="cta-banner hidden md:block"
+    <owe-image
+      [image]="scentPage.footerBannerImage"
+      className="cta-banner hidden md:block"
     />
   </div>
 </div>

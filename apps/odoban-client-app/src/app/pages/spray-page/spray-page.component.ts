@@ -75,6 +75,8 @@ export class SprayPageComponent {
           'The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting.',
       };
 
+      if (!this.category.products.data) this.category.products.data = [];
+
       this.families = [
         ...[
           ...new Set(
@@ -84,7 +86,7 @@ export class SprayPageComponent {
           familyCode: fam,
           selectedIndex: 0,
           products: this.category.products?.data
-            .filter((prod) => prod.attributes.familyCode === fam)
+            ?.filter((prod) => prod.attributes.familyCode === fam)
             .map((prod) => prod.attributes)
             .slice(0, 4),
         })),

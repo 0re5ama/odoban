@@ -64,13 +64,17 @@ export class ApplicationLandingComponent {
   ngOnInit(): void {
     combineLatest([this.categories$, this.applicationLanding$]).subscribe(
       ([categories, applicationLanding]) => {
-        if (!applicationLanding || !categories || categories.length == 0) return;
+        if (!applicationLanding || !categories || categories.length == 0)
+          return;
         let cards = [
           {
-            title: applicationLanding.productSlider.allProductsLabel,
-            imageUrl:
-              applicationLanding.productSlider.allProductsImage.data.attributes
-                .formats.thumbnail.url,
+            title: applicationLanding.productSlider
+              ? applicationLanding.productSlider.allProductsLabel
+              : '',
+            imageUrl: applicationLanding.productSlider
+              ? applicationLanding.productSlider.allProductsImage.data
+                  .attributes.formats.thumbnail.url
+              : '',
           },
         ];
         categories.forEach((cat) => {

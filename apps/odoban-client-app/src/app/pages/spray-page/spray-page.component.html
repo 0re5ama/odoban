@@ -1,15 +1,21 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner
-  [src]="categoryPage.headerBannerImage.data.attributes.url"
+  [image]="categoryPage.headerBannerImage"
 ></odoban-web-experience-header-banner>
 <owe-filter-hero [applications]="applications"></owe-filter-hero>
 <div class="owe-container">
   <div class="product-list">
-    <owe-product-image-card *ngFor="let fam of families" [card]="fam"></owe-product-image-card>
+    <owe-product-image-card
+      *ngFor="let fam of families"
+      [card]="fam"
+    ></owe-product-image-card>
   </div>
 </div>
 <div id="spray-banner">
-  <odoban-web-experience-info-banner [list]="true" [infoBanner]="infoBannerContent">
+  <odoban-web-experience-info-banner
+    [list]="true"
+    [infoBanner]="infoBannerContent"
+  >
   </odoban-web-experience-info-banner>
 </div>
 <div class="owe-container">
