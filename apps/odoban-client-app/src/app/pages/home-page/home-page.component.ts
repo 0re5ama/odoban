@@ -102,21 +102,7 @@ export class HomePageComponent {
     fontColor: '#ffffff',
   };
 
-  infoBannerContent: InfoBannerModel = {
-    title: 'FRESHNESS FOR ALL',
-    description: [
-      "We're serious about freshness. That's why we make the best, American-made cleaners, disinfectants and odor eliminators on the market.",
-      'As an independently-owned company, we take great pride in what we make. Every OdoBan product is backed by our 100% Satisfaction Guarantee.',
-    ],
-    buttonText: 'Our Products',
-    productImageUrl: 'assets/info-banner.png',
-    bgColor: '#4CAF50',
-    titleColor: '#368D42FF',
-    descriptionColor: '#626262',
-    mobileDescription: [
-      'The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting.',
-    ],
-  };
+  infoBannerContent = {} as InfoBannerModel;
 
   // @ts-ignore
   @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
@@ -145,14 +131,16 @@ export class HomePageComponent {
             fragrance.description ?? ''
           ),
           bannerPicture: fragrance.image,
-          products: fragrance.products.data.map(product => {
+          products: fragrance.products.data.map((product) => {
             return {
               productId: product.id,
-              productImage: product.attributes.productImage.data.attributes.formats.thumbnail.url,
-              productTitle: product.attributes.title
-            }
-          })
-        }
+              productImage:
+                product.attributes.productImage.data.attributes.formats
+                  .thumbnail.url,
+              productTitle: product.attributes.title,
+            };
+          }),
+        };
         return sliderMenuItem;
       }
     );

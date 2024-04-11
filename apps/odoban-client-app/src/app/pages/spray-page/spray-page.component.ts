@@ -7,14 +7,13 @@ import { InfoBannerModel } from '../../shared/components/info-banner/info-banner
 import { ApplicationState } from '../../store/application/application.state';
 import { Select, Store } from '@ngxs/store';
 import { Application } from '../../model/application.model';
-import { Observable } from 'rxjs';
+import { Observable, combineLatest } from 'rxjs';
 import * as CategoryPageActions from '../../store/category-page/category-page.actions';
 import { CategoryPage } from '../../model/category-page.model';
 import { CategoryState } from '../../store/category/category.state';
 import { CategoryPageState } from '../../store/category-page/category-page.state';
 import { Category } from '../../model/category.model';
 import { ActivatedRoute, Router } from '@angular/router';
-import { Product } from '../../model/product.model';
 import { ProductImageCard } from 'libs/odoban-ui-library/src/lib/product-image-card/product-image-card.model';
 
 @Component({
@@ -64,7 +63,18 @@ export class SprayPageComponent {
       this.category =
         categories.find((x) => x.categoryId === +(categoryId || 0)) ??
         ({} as Category);
-      console.log('familllll', this.category);
+
+      this.infoBannerContent = {
+        title: this.category.pageBannerTitle,
+        description: this.category.pageBannerdescription,
+        productImage: this.category.categoryImage,
+        bgColor: '#4CAF50',
+        titleColor: '#368D42FF',
+        descriptionColor: '#626262',
+        mobileDescription:
+          'The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting.',
+      };
+
       this.families = [
         ...[
           ...new Set(
@@ -86,7 +96,6 @@ export class SprayPageComponent {
             products: [p.attributes],
           })),
       ];
-      console.log('familllll', this.families);
     });
 
     this.applications$.subscribe((applications: Application[]) => {
@@ -96,69 +105,35 @@ export class SprayPageComponent {
     });
   }
 
-  infoBannerContent: InfoBannerModel = {
-    title: 'Easy to use Spray ',
-    description: [
-      'Our easy-to-use spray air freshener is a product that is designed to quickly and easily freshen up the air in a room or other enclosed space. Typically, it comes in a canister or spray bottle that can be activated with the press of a button or trigger, releasing a fine mist or spray of scented liquid into the air. ',
-      'On an air freshener website, the description of an easy-to-use spray might highlight its convenience and simplicity of use. It might emphasize that the product is perfect for busy individuals who want to freshen up their home or workspace quickly and easily, without having to fuss with complicated or time-consuming products.',
-    ],
-    buttonText: 'Our Products',
-    productImageUrl: 'assets/info-banner.png',
-    bgColor: '#4CAF50',
-    titleColor: '#368D42FF',
-    descriptionColor: '#626262',
-    mobileDescription: [
-      'The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting.',
-    ],
-  };
+  infoBannerContent = {} as InfoBannerModel;
 
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
+
+  ngOnInit(): void {
+    combineLatest([this.categories$, this.categoryPage$]).subscribe(
+      ([categories, categoryPage]) => {
+        if (!categories || categories.length == 0) return;
+        let cards = [
+          {
+            title: categoryPage.productSlider.allProductsLabel,
+            imageUrl:
+              categoryPage.productSlider.allProductsImage.data.attributes
+                .formats.thumbnail.url,
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
+  }
 }
