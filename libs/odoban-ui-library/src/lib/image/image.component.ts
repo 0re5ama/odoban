@@ -16,7 +16,7 @@ export class ImageComponent implements OnChanges {
   src: string = '';
 
   ngOnChanges() {
-    console.log('init image', this.imageSize, this.image);
+    if (!this.image) return;
     switch (this.imageSize) {
       case ImageSize.thumbnail:
         this.src =

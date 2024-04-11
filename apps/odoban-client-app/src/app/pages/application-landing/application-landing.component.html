@@ -1,6 +1,10 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner
-  [src]="applicationLanding.headerBannerImage.data.attributes.url"
+  [src]="
+    applicationLanding.headerBannerImage
+      ? applicationLanding.headerBannerImage.data.attributes.url
+      : ''
+  "
 ></odoban-web-experience-header-banner>
 <div class="green-bg">
   <div class="owe-container">

@@ -64,7 +64,7 @@ export class ApplicationLandingComponent {
   ngOnInit(): void {
     combineLatest([this.categories$, this.applicationLanding$]).subscribe(
       ([categories, applicationLanding]) => {
-        if (!categories || categories.length == 0) return;
+        if (!applicationLanding || !categories || categories.length == 0) return;
         let cards = [
           {
             title: applicationLanding.productSlider.allProductsLabel,
