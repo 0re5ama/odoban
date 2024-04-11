@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
@@ -23,6 +23,7 @@ import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
   selector: 'odoban-web-experience-scent-page',
   templateUrl: './scent-page.component.html',
   styleUrl: './scent-page.component.scss',
+  encapsulation: ViewEncapsulation.None,
 })
 export class ScentPageComponent {
   // @ts-ignore
@@ -153,8 +154,8 @@ export class ScentPageComponent {
           {
             title: scentPage.productSlider.allProductsLabel,
             imageUrl:
-              scentPage.productSlider.allProductsImage.data.attributes
-                .formats.thumbnail.url,
+              scentPage.productSlider.allProductsImage.data.attributes.formats
+                .thumbnail.url,
           },
         ];
         categories.forEach((cat) => {
