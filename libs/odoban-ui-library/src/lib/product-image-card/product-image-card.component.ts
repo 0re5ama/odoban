@@ -21,4 +21,6 @@ export class ProductImageCardComponent {
   setactive() {
     this.setActiveClass = true;
   }
+
+  selectProduct(index: number) {}
 }

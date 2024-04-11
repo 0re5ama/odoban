@@ -1,6 +1,7 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-
-<odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+<odoban-web-experience-header-banner
+  [src]="categoryPage.headerBannerImage.data.attributes.url"
+></odoban-web-experience-header-banner>
 <owe-filter-hero [applications]="applications"></owe-filter-hero>
 <div class="owe-container">
   <div class="product-list">

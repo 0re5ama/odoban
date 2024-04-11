@@ -1,10 +1,12 @@
+import { ImageModel } from "libs/odoban-ui-library/src/lib/image/image.model";
+
 export interface InfoBannerModel {
   title: string;
-  description: string[];
-  buttonText: string;
-  productImageUrl: string;
+  description: string;
+  buttonText?: string;
+  productImage: ImageModel;
   bgColor?: string;
   descriptionColor?: string;
   titleColor?: string;
-  mobileDescription?:string[];
+  mobileDescription?:string;
 }
