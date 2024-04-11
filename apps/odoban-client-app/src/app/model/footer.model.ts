@@ -25,11 +25,12 @@ export interface Footer {
   otherLinks: MenuItemModel[];
   quickLinks: MenuItemModel[];
   footerMainLogo: ImageModel;
-  footerLogos: ImageModel;
+  footerLogos: MenuItemModel[];
 }
 
 export interface MenuItemModel {
   id: number;
   menuItemTitle: string;
   menuItemURL: string;
+  menuItemIcon?: ImageModel;
 }

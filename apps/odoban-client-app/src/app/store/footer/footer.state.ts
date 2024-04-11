@@ -1,6 +1,6 @@
 import { Action, Selector, State, StateContext, StateToken } from '@ngxs/store';
 import { Injectable } from '@angular/core';
-// import * as FragranceActions from './footer.actions';
+import * as FooterActions from './footer.actions';
 import { tap } from 'rxjs';
 import { Footer } from '../../model/footer.model';
 import { FooterService } from '../../services/footer.service';
@@ -26,7 +26,7 @@ export class FooterState {
     return state.footer;
   }
 
-  // @Action(FragranceActions.FetchAll)
+  @Action(FooterActions.FetchAll)
   fetchAll(ctx: StateContext<FooterStateModel>) {
     return this.footerService.fetchFooter().pipe(
       tap((result) => {
