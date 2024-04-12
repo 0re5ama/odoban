@@ -50,19 +50,9 @@
   </div>
   <div class="owe-container">
     <div class="no-natz-section pt-7 flex align-items-center flex-column">
-      <owe-image [image]="about.awardDetailCardTwoImage" [imageSize]="ImageSize.thumbnail" />
-      <div class="no-natz-content p-4 md:p-7 mt-4 text-center">
-        <p>In 2022, Clean Control Corporation acquired NoNatz, Inc., makers
-          of natural botanical, deet-free insect repellents.
-        </p>
-        <p>
-          The No Natz line of products was developed by David Damino and his family in Dublin, Georgia. Originally made
-          for
-          friends and family, No Natz quickly became a best-selling botanical bug spray in the United States. The
-          product
-          line includes bug sprays for gnats and mosquitos, and insect repelling candles. For more info on No Natz
-          products,
-          please visit https://nonatz.com.</p>
+      <owe-image [image]="about.noNatzLogo" [imageSize]="ImageSize.thumbnail" />
+      <div class="no-natz-content p-4 md:p-7 mt-4 text-center" [innerHTML]="about.noNatzDescription">
+
       </div>
     </div>
   </div>
