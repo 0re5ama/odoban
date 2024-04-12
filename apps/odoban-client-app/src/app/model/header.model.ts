@@ -24,6 +24,6 @@ export interface Header {
   publishedAt: string;
   productsItems: MenuItemModel;
   applicationsItems: MenuItemModel;
-  fragranceItems: MenuItemModel;
+  fragrancesItems: MenuItemModel;
   learnItems: MenuItemModel[];
 }

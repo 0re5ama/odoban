@@ -71,6 +71,7 @@ import { CategoryState } from './store/category/category.state';
 import { ProductHomePageState } from './store/product-home-page/product-home-page.state';
 import { CategoryPageState } from './store/category-page/category-page.state';
 import { FooterState } from './store/footer/footer.state';
+import { HeaderState } from './store/header/header.state';
 
 @NgModule({
   declarations: [
@@ -135,6 +136,7 @@ import { FooterState } from './store/footer/footer.state';
         FAQState,
         AboutState,
         WhereToBuyState,
+        HeaderState,
         FooterState,
         WhereSoldState,
         ExclusionState,

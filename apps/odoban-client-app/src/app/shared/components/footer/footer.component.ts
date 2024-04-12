@@ -1,13 +1,13 @@
 import { Component, ViewEncapsulation } from '@angular/core';
-import { FooterLinkModel } from './footer-link.model';
 import { FooterState } from '../../../store/footer/footer.state';
 import { Select, Store } from '@ngxs/store';
 import * as FooterActions from '../../../store/footer/footer.actions';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
-import { Footer, MenuItemModel } from '../../../model/footer.model';
+import { Footer } from '../../../model/footer.model';
 import { CategoryState } from '../../../store/category/category.state';
 import { Category } from '../../../model/category.model';
 import { Observable, combineLatest } from 'rxjs';
+import { MenuItemModel } from '../../../model/menu-item.model';
 
 @Component({
   selector: 'odoban-web-experience-footer',
@@ -27,7 +27,6 @@ export class FooterComponent {
     this.initData();
   }
   initData() {
-    console.log('this is the footer');
     this.store.dispatch(new FooterActions.FetchAll());
   }
 
@@ -40,7 +39,7 @@ export class FooterComponent {
           menuItemTitle: x.name,
           menuItemURL: '/spray/' + x.categoryId,
         }));
-        this.productLinks = [...this.footer.products, ...cats];
+        this.productLinks = [...this.footer?.products || [], ...cats];
       }
     );
   }

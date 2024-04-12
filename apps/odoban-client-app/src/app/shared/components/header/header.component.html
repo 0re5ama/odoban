@@ -1,16 +1,26 @@
-<div [ngClass]="{
-  'header--theme-light': isHomePage,
-  'header--theme-brand': !isHomePage
-}" class="header">
+<div
+  [ngClass]="{
+    'header--theme-light': isHomePage,
+    'header--theme-brand': !isHomePage
+  }"
+  class="header"
+>
   <div class="owe-container">
     <div class="flex flex-column md:flex-row align-items-center py-3 md:py-4">
       <div class="flex justify-content-center pb-3 md:pb-0">
         <a href="/home">
-          <img src="./assets/odoban-logo-web.png" alt="Odoban Logo Image" class="header__logo-image" />
+          <img
+            src="./assets/odoban-logo-web.png"
+            alt="Odoban Logo Image"
+            class="header__logo-image"
+          />
         </a>
       </div>
       <div class="flex flex-grow-1 flex-row md:flex-column w-12">
-        <div class="flex pr-3 hamburger-menu md:hidden" (click)="sidebarVisible = true">
+        <div
+          class="flex pr-3 hamburger-menu md:hidden"
+          (click)="sidebarVisible = true"
+        >
           <span class="hamburger-menu__bar hamburger-menu__bar--long"></span>
           <span class="hamburger-menu__bar hamburger-menu__bar--short"></span>
           <span class="hamburger-menu__bar hamburger-menu__bar--long"></span>
@@ -24,7 +34,10 @@
           </p-sidebar>
         </div>
         <div class="flex px-0 md:px-5 lg:px-8 header__search flex-grow-1">
-          <owe-search-bar class="w-full"></owe-search-bar>
+          <owe-search-bar
+            class="w-full"
+            [placeholder]="header.searchBarLabel"
+          ></owe-search-bar>
         </div>
       </div>
     </div>
