@@ -105,6 +105,7 @@ export class FooterComponent {
     this.setData();
   }
   initData() {
+    console.log('this is the footer');
     this.store.dispatch(new FooterActions.FetchAll());
   }
 
