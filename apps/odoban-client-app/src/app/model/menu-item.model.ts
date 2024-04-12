@@ -4,5 +4,5 @@ export interface MenuItemModel {
   id: number;
   menuItemTitle: string;
   menuItemURL: string;
-  menuItemIcon: ImageModel;
+  menuItemIcon?: ImageModel;
 }

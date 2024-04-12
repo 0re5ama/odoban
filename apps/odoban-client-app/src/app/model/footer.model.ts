@@ -26,5 +26,5 @@ export interface Footer {
   otherLinks: MenuItemModel[];
   quickLinks: MenuItemModel[];
   footerMainLogo: ImageModel;
-  footerLogos: ImageModel;
+  footerLogos: MenuItemModel[];
 }

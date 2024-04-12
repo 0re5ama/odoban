@@ -1,117 +1,47 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import { FooterLinkModel } from './footer-link.model';
 import { FooterState } from '../../../store/footer/footer.state';
 import { Select, Store } from '@ngxs/store';
 import * as FooterActions from '../../../store/footer/footer.actions';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
-import { Footer } from '../../../model/footer.model';
+import { Footer, MenuItemModel } from '../../../model/footer.model';
+import { CategoryState } from '../../../store/category/category.state';
+import { Category } from '../../../model/category.model';
+import { Observable, combineLatest } from 'rxjs';
 
 @Component({
   selector: 'odoban-web-experience-footer',
   templateUrl: './footer.component.html',
   styleUrls: ['./footer.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class FooterComponent {
   // @ts-ignore
   @Select(FooterState.footer) footer$: Observable<Footer>;
-  footerMenu: (
-    | { title: string; items: FooterLinkModel[] }
-    | { title: string; items: FooterLinkModel[] }
-    | { title: string; items: FooterLinkModel[] }
-  )[] = [
-    {
-      title: 'Our Products',
-      items: [
-        {
-          title: 'All Products',
-          url: '/all-products',
-        },
-        {
-          title: 'Spray',
-          url: '/spray',
-        },
-        {
-          title: 'Gallon',
-          url: '#',
-        },
-        {
-          title: 'Cleaners',
-          url: '#',
-        },
-        {
-          title: 'Odor Absorber',
-          url: '#',
-        },
-        {
-          title: 'Specialty',
-          url: '#',
-        },
-      ],
-    },
-    {
-      title: 'Company',
-      items: [
-        {
-          title: 'Our Story',
-          url: '/our-story',
-        },
-        {
-          title: 'The OdoShow',
-          url: '/odoshow',
-        },
-        {
-          title: 'OdoBandits',
-          url: '/odobandits',
-        },
-        {
-          title: 'Tips & Tricks',
-          url: '/blog',
-        },
-        {
-          title: 'Press Release',
-          url: '#',
-        },
-      ],
-    },
-    {
-      title: 'Quick Links',
-      items: [
-        {
-          title: 'Careers',
-          url: '#',
-        },
-        {
-          title: 'FAQ',
-          url: '/faq',
-        },
-        {
-          title: 'Find a Store',
-          url: '#',
-        },
-      ],
-    },
-  ];
-
-  footerImages: string[] = [
-    'assets/footer-lethal.png',
-    'assets/footer-odoban.png',
-    'assets/footer-nonatz.png',
-    'assets/footer-petrule.png',
-  ];
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
   footer = {} as Footer;
+  productLinks = [] as MenuItemModel[];
   readonly ImageSize = ImageSize;
   constructor(private store: Store) {
     this.initData();
-    this.setData();
   }
   initData() {
     console.log('this is the footer');
     this.store.dispatch(new FooterActions.FetchAll());
   }
 
-  setData() {
-    this.footer$.subscribe((footer: Footer) => {
-      this.footer = footer;
-    });
+  ngOnInit(): void {
+    combineLatest([this.footer$, this.categories$]).subscribe(
+      ([footer, categories]) => {
+        this.footer = footer;
+        const cats = categories.map((x) => ({
+          id: x.categoryId,
+          menuItemTitle: x.name,
+          menuItemURL: '/spray/' + x.categoryId,
+        }));
+        this.productLinks = [...this.footer.products, ...cats];
+      }
+    );
   }
 }
