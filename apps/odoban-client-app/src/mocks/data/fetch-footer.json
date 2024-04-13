@@ -4,81 +4,27 @@
     "attributes": {
       "newsletterTitle": "Subscribe",
       "newsletterDescription": "Get special offers, tips & tricks and more",
-      "newsletterButtonLabel": "Contact Us",
+      "newsletterButtonLabel": "Click to Subscribe",
       "contactButtonLabel": "Contact Us",
       "createdAt": "2024-04-09T00:52:51.268Z",
-      "updatedAt": "2024-04-09T01:27:09.102Z",
+      "updatedAt": "2024-04-13T00:36:54.394Z",
       "publishedAt": "2024-04-09T01:04:52.099Z",
       "copyrightDescription": "2023 Clean Control Corporation. All Rights Reserved",
-      "productsTitle": "Our Products",
-      "companyTitle": "Company",
-      "quickLinksTitle": "Quick Links",
-      "products": [
-        {
-          "id": 9,
-          "menuItemTitle": "All Products",
-          "menuItemURL": null
-        }
-      ],
-      "company": [
-        {
-          "id": 10,
-          "menuItemTitle": "Our Story",
-          "menuItemURL": null
-        },
-        {
-          "id": 11,
-          "menuItemTitle": "The OdoShow",
-          "menuItemURL": null
-        },
-        {
-          "id": 12,
-          "menuItemTitle": "OdoBandits",
-          "menuItemURL": null
-        },
-        {
-          "id": 13,
-          "menuItemTitle": "Tips & Tricks",
-          "menuItemURL": null
-        },
-        {
-          "id": 14,
-          "menuItemTitle": "Press & Media",
-          "menuItemURL": null
-        }
-      ],
       "otherLinks": [
         {
-          "id": 18,
-          "menuItemTitle": "Privacy Notice",
-          "menuItemURL": "https://www.cleancontrol.com/privacy"
+          "id": 39,
+          "menuSubItemLabel": "Privacy Notice",
+          "menuSubItemURL": "https:/www.cleancontrol.com/privacy"
         },
         {
-          "id": 19,
-          "menuItemTitle": "Warranty/Resale Policy",
-          "menuItemURL": "https://www.cleancontrol.com/warranty-resale-policy/"
+          "id": 40,
+          "menuSubItemLabel": "Warranty/Resale Policy",
+          "menuSubItemURL": "https:/www.cleancontrol.com/warranty-resale-policy"
         },
         {
-          "id": 20,
-          "menuItemTitle": "SDSs",
-          "menuItemURL": "https://www.cleancontrol.com/brands/ingredients-sds/"
-        }
-      ],
-      "quickLinks": [
-        {
-          "id": 15,
-          "menuItemTitle": "Careers",
-          "menuItemURL": "https://www.indeed.com/cmp/Clean-Control-Corporation/"
-        },
-        {
-          "id": 16,
-          "menuItemTitle": "FAQ",
-          "menuItemURL": null
-        },
-        {
-          "id": 17,
-          "menuItemTitle": "Find a Store",
-          "menuItemURL": null
+          "id": 41,
+          "menuSubItemLabel": "SDSs",
+          "menuSubItemURL": "https:/www.cleancontrol.com/brands/ingredients-sds"
         }
       ],
       "footerMainLogo": {
@@ -118,72 +64,50 @@
       },
       "footerLogos": [
         {
-          "id": 1,
-          "menuItemTitle": "All Products",
-          "menuItemURL": null,
-          "menuItemIcon": {
+          "id": 42,
+          "menuSubItemLabel": "Lethal",
+          "menuSubItemURL": "https://www.lethalproducts.com/",
+          "menuSubItemIcon": {
             "data": {
-              "id": 1,
+              "id": 797,
               "attributes": {
-                "name": "All Products.png",
+                "name": "footer-lethal.png",
                 "alternativeText": null,
                 "caption": null,
-                "width": 748,
-                "height": 828,
+                "width": 162,
+                "height": 162,
                 "formats": {
                   "thumbnail": {
-                    "name": "thumbnail_All Products.png",
-                    "hash": "thumbnail_All_Products_4f2e14f2a7",
+                    "name": "thumbnail_footer-lethal.png",
+                    "hash": "thumbnail_footer_lethal_a1d6c88e4a",
                     "ext": ".png",
                     "mime": "image/png",
                     "path": null,
-                    "width": 141,
+                    "width": 156,
                     "height": 156,
-                    "size": 40.66,
-                    "url": "/uploads/thumbnail_All_Products_4f2e14f2a7.png"
-                  },
-                  "small": {
-                    "name": "small_All Products.png",
-                    "hash": "small_All_Products_4f2e14f2a7",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "path": null,
-                    "width": 452,
-                    "height": 500,
-                    "size": 292.34,
-                    "url": "/uploads/small_All_Products_4f2e14f2a7.png"
-                  },
-                  "medium": {
-                    "name": "medium_All Products.png",
-                    "hash": "medium_All_Products_4f2e14f2a7",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "path": null,
-                    "width": 678,
-                    "height": 750,
-                    "size": 582.44,
-                    "url": "/uploads/medium_All_Products_4f2e14f2a7.png"
+                    "size": 3.46,
+                    "url": "/uploads/thumbnail_footer_lethal_a1d6c88e4a.png"
                   }
                 },
-                "hash": "All_Products_4f2e14f2a7",
+                "hash": "footer_lethal_a1d6c88e4a",
                 "ext": ".png",
                 "mime": "image/png",
-                "size": 135.64,
-                "url": "/uploads/All_Products_4f2e14f2a7.png",
+                "size": 0.75,
+                "url": "/uploads/footer_lethal_a1d6c88e4a.png",
                 "previewUrl": null,
                 "provider": "local",
                 "provider_metadata": null,
-                "createdAt": "2024-03-14T01:55:25.437Z",
-                "updatedAt": "2024-04-08T22:52:42.241Z"
+                "createdAt": "2024-04-09T00:51:06.613Z",
+                "updatedAt": "2024-04-09T00:51:06.613Z"
               }
             }
           }
         },
         {
-          "id": 21,
-          "menuItemTitle": "OdoBan Pro",
-          "menuItemURL": "http://www.odobanprofessional.com/",
-          "menuItemIcon": {
+          "id": 43,
+          "menuSubItemLabel": "Odoban Pro",
+          "menuSubItemURL": "http://www.odobanprofessional.com/",
+          "menuSubItemIcon": {
             "data": {
               "id": 796,
               "attributes": {
@@ -220,10 +144,10 @@
           }
         },
         {
-          "id": 22,
-          "menuItemTitle": "No Natz",
-          "menuItemURL": "https://www.nonatz.com/",
-          "menuItemIcon": {
+          "id": 44,
+          "menuSubItemLabel": "No Natz",
+          "menuSubItemURL": "https://www.nonatz.com/",
+          "menuSubItemIcon": {
             "data": {
               "id": 246,
               "attributes": {
@@ -260,10 +184,10 @@
           }
         },
         {
-          "id": 23,
-          "menuItemTitle": "Pets Rule",
-          "menuItemURL": null,
-          "menuItemIcon": {
+          "id": 45,
+          "menuSubItemLabel": "Pets Rule",
+          "menuSubItemURL": null,
+          "menuSubItemIcon": {
             "data": {
               "id": 795,
               "attributes": {
@@ -298,6 +222,99 @@
               }
             }
           }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": 37,
+          "menuItemURL": null,
+          "menuItemLabel": "Our Products",
+          "menuSubItems": [
+            {
+              "id": 25,
+              "menuSubItemLabel": "All Products",
+              "menuSubItemURL": "http://localhost:4200/all-products"
+            },
+            {
+              "id": 26,
+              "menuSubItemLabel": "Sprays",
+              "menuSubItemURL": "http://localhost:4200/categories/sprays"
+            },
+            {
+              "id": 27,
+              "menuSubItemLabel": "Gallons",
+              "menuSubItemURL": "http://localhost:4200/categories/gallons"
+            },
+            {
+              "id": 28,
+              "menuSubItemLabel": "Odor Absorbers",
+              "menuSubItemURL": "http://localhost:4200/categories/odor-absorbers"
+            },
+            {
+              "id": 29,
+              "menuSubItemLabel": "Cleaners",
+              "menuSubItemURL": "http://localhost:4200/categories/cleaners"
+            },
+            {
+              "id": 30,
+              "menuSubItemLabel": "Speciality",
+              "menuSubItemURL": "http://localhost:4200/categories/speciality"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "menuItemURL": null,
+          "menuItemLabel": "Company",
+          "menuSubItems": [
+            {
+              "id": 31,
+              "menuSubItemLabel": "Our Story",
+              "menuSubItemURL": "http://localhost:4200/our-story"
+            },
+            {
+              "id": 32,
+              "menuSubItemLabel": "The Odoshow",
+              "menuSubItemURL": "http://localhost:4200/odoshow"
+            },
+            {
+              "id": 33,
+              "menuSubItemLabel": "OdoBandits",
+              "menuSubItemURL": "http://localhost:4200/odobandit"
+            },
+            {
+              "id": 34,
+              "menuSubItemLabel": "Tips & Tricks",
+              "menuSubItemURL": "http://localhost:4200/blog"
+            },
+            {
+              "id": 35,
+              "menuSubItemLabel": "Press & Media",
+              "menuSubItemURL": "https://www.cleancontrol.com/brands/press-media/"
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "menuItemURL": null,
+          "menuItemLabel": "Quick Links",
+          "menuSubItems": [
+            {
+              "id": 36,
+              "menuSubItemLabel": "Careers",
+              "menuSubItemURL": "https://www.indeed.com/cmp/Clean-Control-Corporation/"
+            },
+            {
+              "id": 37,
+              "menuSubItemLabel": "FAQ",
+              "menuSubItemURL": "http://localhost:4200/faq"
+            },
+            {
+              "id": 38,
+              "menuSubItemLabel": "Find a Store",
+              "menuSubItemURL": "http://localhost:4200/where-to-buy"
+            }
+          ]
         }
       ]
     }
