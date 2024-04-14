@@ -36,10 +36,9 @@ export class FooterComponent {
         this.footer = footer;
         const cats = categories.map((x) => ({
           id: x.categoryId,
-          menuItemTitle: x.name,
+          menuItemLabel: x.name,
           menuItemURL: '/spray/' + x.categoryId,
         }));
-        this.productLinks = [...this.footer?.products || [], ...cats];
       }
     );
   }

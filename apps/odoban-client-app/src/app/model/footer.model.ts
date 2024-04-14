@@ -1,6 +1,6 @@
 import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { ResponseModel } from './response.model';
-import { MenuItemModel } from './menu-item.model';
+import { MenuItemModel, MenuSubItemModel } from './menu-item.model';
 
 export interface FetchFooterResponseModel
   extends ResponseModel<FooterResponseModel> {
@@ -18,13 +18,8 @@ export interface Footer {
   newsletterButtonLabel: string;
   contactButtonLabel: string;
   copyrightDescription: string;
-  productsTitle: string;
-  companyTitle: string;
-  quickLinksTitle: string;
-  products: MenuItemModel[];
-  company: MenuItemModel[];
-  otherLinks: MenuItemModel[];
-  quickLinks: MenuItemModel[];
+  otherLinks: MenuSubItemModel[];
   footerMainLogo: ImageModel;
-  footerLogos: MenuItemModel[];
+  footerLogos: MenuSubItemModel[];
+  menuItems: MenuItemModel[];
 }

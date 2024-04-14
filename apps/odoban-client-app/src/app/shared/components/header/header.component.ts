@@ -51,7 +51,7 @@ export class HeaderComponent implements OnInit {
   private mapMegaMenu(menu: MenuItemModel) {
     if (!menu) return {} as MegaMenuItem;
     return {
-      label: menu.menuItemTitle,
+      label: menu.menuItemLabel,
       img: menu.menuItemIcon?.data?.attributes?.formats?.thumbnail?.url,
       url: menu.menuItemURL,
       items: [],
@@ -74,58 +74,16 @@ export class HeaderComponent implements OnInit {
       this.fragrances$,
     ]).subscribe(([header, categories, applications, fragrances]) => {
       this.header = header;
-      this.megaMenu = [
-        {
-          label: header.productsLabel,
-          url: '/product-home',
-          items: [
-            this.mapMegaMenu(header.productsItems),
-            ...categories.map((cat) => ({
-              label: cat.name,
-              img: cat.categoryImage.data.attributes.formats.thumbnail.url,
-              url: `/spray/${cat.categoryId}`,
-            })),
-          ],
-        },
-        {
-          label: header.applicationsLabel,
-          url: '/application-landing',
-          items: [
-            ...applications
-              .map((app) => ({
-                label: app.name,
-                img: app.icon.data.attributes.formats.thumbnail.url,
-                url: `/applications/${app.applicationId}`,
-              }))
-              .slice(0, 5),
-            this.mapMegaMenu(header.applicationsItems),
-          ],
-        },
-        {
-          label: header.fragrancesLabel,
-          url: '/scent-landing',
-          items: [
-            ...fragrances
-              .map((frag) => ({
-                label: frag.name,
-                img: frag.icon.data.attributes.formats.thumbnail.url,
-                url: `/scents/${frag.fragranceId}`,
-              }))
-              .slice(0, 5),
-            this.mapMegaMenu(header.fragrancesItems),
-          ],
-        },
-        {
-          label: header.learnLabel,
-          url: '/blog',
-          items: header.learnItems?.map((item) => this.mapMegaMenu(item)) || [],
-        },
-        {
-          label: header.whereSoldLabel,
-          items: [],
-          url: '/where-to-buy',
-        },
-      ];
+      this.megaMenu = (header.menuItems|| []).map((x) => ({
+        label: x.menuItemLabel,
+        url: x.menuItemURL,
+        img: x.menuItemIcon?.data?.attributes?.formats?.thumbnail?.url,
+        items: (x.menuSubItems || []).map((sub) => ({
+          label: sub.menuSubItemLabel,
+          url: sub.menuSubItemURL,
+          img: sub.menuSubItemIcon?.data?.attributes?.formats?.thumbnail?.url,
+        })),
+      }));
     });
   }
 

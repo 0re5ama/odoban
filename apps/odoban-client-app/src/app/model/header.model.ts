@@ -13,17 +13,9 @@ export interface HeaderResponseModel {
 }
 
 export interface Header {
-  productsLabel: string;
-  applicationsLabel: string;
-  fragrancesLabel: string;
-  learnLabel: string;
-  whereSoldLabel: string;
   searchBarLabel: string;
   createdAt: string;
   updatedAt: string;
   publishedAt: string;
-  productsItems: MenuItemModel;
-  applicationsItems: MenuItemModel;
-  fragrancesItems: MenuItemModel;
-  learnItems: MenuItemModel[];
+  menuItems: MenuItemModel[];
 }

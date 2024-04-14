@@ -67,22 +67,28 @@ export class SprayPageComponent {
   }
 
   loadCat(categoryId: number, categories: Category[]) {
-    this.category =
+    const currCat =
       categories.find((x) => x.categoryId === +(categoryId || 0)) ??
       ({} as Category);
 
+    this.category = currCat;
+
+    if (!this.category) return;
+
     this.infoBannerContent = {
-      title: this.category.pageBannerTitle,
-      description: this.category.pageBannerdescription,
-      productImage: this.category.categoryImage,
+      title: currCat.pageBannerTitle,
+      description: currCat.pageBannerDescription,
+      productImage: currCat.categoryImage,
       bgColor: '#4CAF50',
       titleColor: '#368D42FF',
       descriptionColor: '#626262',
-      mobileDescription: this.category.pageBannerdescription,
+      mobileDescription: currCat.pageBannerDescription,
     };
-    console.log('bannnnnnnnner', this.infoBannerContent, this.category);
 
-    if (!this.category.products.data) this.category.products.data = [];
+    console.log('bannner', currCat, this.infoBannerContent);
+
+    if (!this.category.products?.data)
+      this.category.products = { id: 0, data: [] };
 
     this.families = [
       ...[
