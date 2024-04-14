@@ -141,7 +141,7 @@ export class ScentPageComponent {
 
   ngOnInit(): void {
     combineLatest([this.route.params, this.fragrances$]).subscribe(
-      ([params, fragrances]) => {
+      ([params]) => {
         const fragranceId: number = params['id'];
         this.loadScent(fragranceId);
       }

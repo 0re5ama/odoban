@@ -1,18 +1,24 @@
 <p-card header="Ready-to-Use Spray" class="owe-product-card product-card-image">
   <ng-template pTemplate="header">
-    <div class="product-card-image__image-thumb flex flex-column" *ngIf="card.products.length > 1">
-      <owe-image *ngFor="let prod of card?.products; let i = index" [image]="prod.productImage"
+    <div
+      class="product-card-image__image-thumb flex flex-column"
+      *ngIf="card.products.length > 1"
+    >
+      <owe-image
+        *ngFor="let prod of card?.products; let i = index"
+        [image]="prod.productImage"
         [imageSize]="ImageSize.thumbnail"
-        [className]="'product-card__image' + (i === card.selectedIndex ? ' active' : '')" />
+        (click)="selectProduct(i)"
+        [className]="
+          'product-card__image' + (i === selectedIndex ? ' active' : '')
+        "
+      />
     </div>
     <div class="text-center product-card-image__image-container flex-grow-1">
-      <img src="/assets/scent-11.png" alt="Product Card Image" class="product-card__image" />
+      <owe-image [image]="image" [imageSize]="ImageSize.thumbnail" />
     </div>
   </ng-template>
-  <p>
-    OdoBan® Ready-to-Use Continuous Spray is our original multi-purpose formula.
-    OdoBan® disinfects & sanitizes.
-  </p>
+  <p>{{ desc }}</p>
   <ng-template pTemplate="footer">
     <div class="flex justify-content-center">
       <p-button label="Learn More"> </p-button>

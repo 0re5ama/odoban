@@ -36,6 +36,7 @@ export class SprayPageComponent {
   categoryPage$: Observable<CategoryPage>;
 
   applications = [] as string[];
+  categories = [] as Category[];
   category = {} as Category;
   categoryPage = {} as CategoryPage;
   families = [] as ProductImageCard[];
@@ -54,50 +55,8 @@ export class SprayPageComponent {
   }
 
   setData() {
-    const categoryId = this.route.snapshot.paramMap.get('id');
     this.categoryPage$.subscribe((categoryPage: CategoryPage) => {
       this.categoryPage = categoryPage;
-    });
-
-    this.categories$.subscribe((categories: Category[]) => {
-      this.category =
-        categories.find((x) => x.categoryId === +(categoryId || 0)) ??
-        ({} as Category);
-
-      this.infoBannerContent = {
-        title: this.category.pageBannerTitle,
-        description: this.category.pageBannerdescription,
-        productImage: this.category.categoryImage,
-        bgColor: '#4CAF50',
-        titleColor: '#368D42FF',
-        descriptionColor: '#626262',
-        mobileDescription:
-          'The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting.',
-      };
-
-      if (!this.category.products.data) this.category.products.data = [];
-
-      this.families = [
-        ...[
-          ...new Set(
-            this.category.products?.data.map((y) => y.attributes.familyCode)
-          ),
-        ].map((fam) => ({
-          familyCode: fam,
-          selectedIndex: 0,
-          products: this.category.products?.data
-            ?.filter((prod) => prod.attributes.familyCode === fam)
-            .map((prod) => prod.attributes)
-            .slice(0, 4),
-        })),
-        ...this.category.products?.data
-          .filter((prod) => !prod.attributes.familyCode)
-          .map((p) => ({
-            familyCode: '',
-            selectedIndex: 0,
-            products: [p.attributes],
-          })),
-      ];
     });
 
     this.applications$.subscribe((applications: Application[]) => {
@@ -105,6 +64,47 @@ export class SprayPageComponent {
         .filter((x) => x.icon.data && x.products.data.length > 0)
         .map((app) => app.name);
     });
+  }
+
+  loadCat(categoryId: number, categories: Category[]) {
+    this.category =
+      categories.find((x) => x.categoryId === +(categoryId || 0)) ??
+      ({} as Category);
+
+    this.infoBannerContent = {
+      title: this.category.pageBannerTitle,
+      description: this.category.pageBannerdescription,
+      productImage: this.category.categoryImage,
+      bgColor: '#4CAF50',
+      titleColor: '#368D42FF',
+      descriptionColor: '#626262',
+      mobileDescription: this.category.pageBannerdescription,
+    };
+    console.log('bannnnnnnnner', this.infoBannerContent, this.category);
+
+    if (!this.category.products.data) this.category.products.data = [];
+
+    this.families = [
+      ...[
+        ...new Set(
+          this.category.products?.data.map((y) => y.attributes.familyCode)
+        ),
+      ].map((fam) => ({
+        familyCode: fam,
+        selectedIndex: 0,
+        products: this.category.products?.data
+          ?.filter((prod) => prod.attributes.familyCode === fam)
+          .map((prod) => prod.attributes)
+          .slice(0, 4),
+      })),
+      ...this.category.products?.data
+        .filter((prod) => !prod.attributes.familyCode)
+        .map((p) => ({
+          familyCode: '',
+          selectedIndex: 0,
+          products: [p.attributes],
+        })),
+    ];
   }
 
   infoBannerContent = {} as InfoBannerModel;
@@ -115,6 +115,13 @@ export class SprayPageComponent {
   };
 
   ngOnInit(): void {
+    combineLatest([this.route.params, this.categories$]).subscribe(
+      ([params, categories]) => {
+        const catId = params['id'];
+        this.loadCat(catId, categories);
+      }
+    );
+
     combineLatest([this.categories$, this.categoryPage$]).subscribe(
       ([categories, categoryPage]) => {
         if (!categories || categories.length == 0) return;
