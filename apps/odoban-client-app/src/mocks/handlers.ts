@@ -102,6 +102,18 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/reviews', async () => {
+    const data = await fetch(`mocks/data/fetch-reviews.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/personalization', async () => {
+    const data = await fetch(`mocks/data/fetch-personalization.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
   http.get('*/api/contact-page', async () => {
     const data = await fetch(`mocks/data/fetch-contact-page.json`).then(
       (response) => response.json()
@@ -188,6 +200,12 @@ export const handlers = [
   }),
   http.get('*/api/blog-page', async () => {
     const data = await fetch(`mocks/data/fetch-blog-page.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
+  http.get('*/api/product-page', async () => {
+    const data = await fetch(`mocks/data/fetch-product-page.json`).then(
       (response) => response.json()
     );
     return HttpResponse.json(data);

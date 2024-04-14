@@ -1,0 +1,51 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "attributes": {
+        "name": "Dawn",
+        "productId": "14184263",
+        "description": "<p>I discovered OdoBan Eucalyptus Disinfectant Spray as a odor/fabric refresher for household fabrics and upholstery that can’t be machine washed or not washed often. A replacement for more toxic and stronger smelling products. Then for pets (dogs/cat) disinfectant/odor cleaning. Now, safe cleaner on my new wood flooring. My first choice for weekly/bi-weekly cleaning, refreshing fabrics, and leaving a household fresh scent. A must have especially with microorganisms lately. I believe our immune systems need to be exposed (to a certain extent) to be healthy overall. But, when something causes infections or illness in your home it needs to be controlled/prevented –this is my first choice. As with most things, moderate use is best.</p>",
+        "rating": 4,
+        "title": "I Love It!!!!",
+        "createdAt": "2024-04-13T01:02:51.575Z",
+        "updatedAt": "2024-04-13T01:02:55.508Z",
+        "publishedAt": "2024-04-13T01:02:55.504Z"
+      }
+    },
+    {
+      "id": 2,
+      "attributes": {
+        "name": "John Mango",
+        "productId": "14188831",
+        "description": "<p>It’s perfect for what I needed it for. It takes the odors out of the air and disinfects the floors and it makes the furniture fresh! It works great! I just wish I could find it in more places</p>",
+        "rating": 5,
+        "title": "Amazing!!",
+        "createdAt": "2024-04-13T01:04:43.969Z",
+        "updatedAt": "2024-04-13T01:04:44.982Z",
+        "publishedAt": "2024-04-13T01:04:44.980Z"
+      }
+    },
+    {
+      "id": 3,
+      "attributes": {
+        "name": "Barry Allen",
+        "productId": "14188831",
+        "description": "<p>It’s perfect for what I needed it for. It takes the odors out of the air and disinfects the floors and it makes the furniture fresh! It works great! I just wish I could find it in more places.</p>",
+        "rating": 3,
+        "title": "Excellent Product!!",
+        "createdAt": "2024-04-13T01:05:41.287Z",
+        "updatedAt": "2024-04-13T01:05:42.587Z",
+        "publishedAt": "2024-04-13T01:05:42.585Z"
+      }
+    }
+  ],
+  "meta": {
+    "pagination": {
+      "page": 1,
+      "pageSize": 25,
+      "pageCount": 1,
+      "total": 3
+    }
+  }
+}

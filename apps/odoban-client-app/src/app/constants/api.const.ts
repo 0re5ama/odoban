@@ -33,6 +33,10 @@ export class APIConstants {
 
   public static fetchFooterUrl = APIConstants.rootPath + '/footer';
 
+  public static fetchReviewsUrl = APIConstants.rootPath + '/reviews';
+  
+  public static fetchPersonalizationUrl = APIConstants.rootPath + '/personalization';
+
   public static fetchContactUrl = APIConstants.rootPath + '/contact-page';
 
   public static fetchFanPageUrl = APIConstants.rootPath + '/fan-page';
@@ -62,4 +66,6 @@ export class APIConstants {
   public static fetchMainCategoriesPageUrl = APIConstants.rootPath + '/main-categories-page';
 
   public static fetchBlogPageUrl = APIConstants.rootPath + '/main-categories-page';
+
+  public static fetchProductPageUrl = APIConstants.rootPath + '/main-categories-page';
 }
