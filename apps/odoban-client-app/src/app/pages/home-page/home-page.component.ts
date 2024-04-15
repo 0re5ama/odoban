@@ -22,6 +22,10 @@ import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { CategoryState } from '../../store/category/category.state';
 import { InfoCoupleCardsComponentModel } from 'libs/odoban-ui-library/src/lib/info-couple-cards/info-couple-cards.component.model';
 import { PostCategoryModel } from '../../model/blog.model';
+import {
+  TabCardComponentModel,
+  TabItem,
+} from 'libs/odoban-ui-library/src/lib/tab-card/tab-card.component.model';
 
 @Component({
   standalone: false,
@@ -123,6 +127,9 @@ export class HomePageComponent {
   sliderMenu: SliderMenuCardComponentModel = {
     menuItems: [],
   };
+  tabMenu: TabCardComponentModel = {
+    menuItems: [],
+  };
 
   coupleCard = {} as InfoCoupleCardsComponentModel;
   constructor(private store: Store, private sanitizer: DomSanitizer) {
@@ -185,9 +192,34 @@ export class HomePageComponent {
       }
     );
 
+    const tabMenuItems: TabItem[] = fragrances.map((fragrance: Fragrance) => {
+      const tabMenuItem: TabItem = {
+        id: fragrance.fragranceId,
+        label: fragrance.name,
+        description: this.sanitizer.bypassSecurityTrustHtml(
+          fragrance.description ?? ''
+        ),
+        blogs: fragrance.products.data.map((product) => {
+          return {
+            blogId: product.id,
+            blogImage:
+              product.attributes.productImage.data.attributes.formats.thumbnail
+                .url,
+            blogTitle: product.attributes.title,
+          };
+        }),
+      };
+      return tabMenuItem;
+    });
+
     this.sliderMenu = {
       menuItems: sliderMenuItems ?? [],
       productListTitle: 'Available Products',
+    };
+
+    this.tabMenu = {
+      menuItems: tabMenuItems ?? [],
+      blogListTitle: 'Available Products',
     };
   }
 
