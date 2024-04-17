@@ -1,5 +1,5 @@
 <img
-  [class]="class"
+  [class]="className"
   [src]="src"
-  [alt]="image.data.attributes.alternativeText"
+  [alt]="image ? image.data.attributes.alternativeText : ''"
 />

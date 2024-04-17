@@ -1,5 +1,8 @@
+import { ImageModel } from '../image/image.model';
+
 export interface InfoCoupleCardsComponentModel {
   title: string;
   description: string;
-  actionButtonLabel: string;
+  buttonLabel: string;
+  image: ImageModel;
 }

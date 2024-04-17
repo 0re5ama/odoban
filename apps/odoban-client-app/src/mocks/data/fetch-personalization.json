@@ -1,0 +1,82 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "primaryColor": "#079549",
+      "createdAt": "2024-04-08T23:08:06.668Z",
+      "updatedAt": "2024-04-08T23:08:08.044Z",
+      "publishedAt": "2024-04-08T23:08:08.039Z",
+      "websiteLogo": {
+        "data": {
+          "id": 47,
+          "attributes": {
+            "name": "odoban-logo-web.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 320,
+            "height": 218,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_odoban-logo-web.png",
+                "hash": "thumbnail_odoban_logo_web_a477270f32",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 229,
+                "height": 156,
+                "size": 44,
+                "url": "/uploads/thumbnail_odoban_logo_web_a477270f32.png"
+              }
+            },
+            "hash": "odoban_logo_web_a477270f32",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 14.54,
+            "url": "/uploads/odoban_logo_web_a477270f32.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-03-24T21:33:07.039Z",
+            "updatedAt": "2024-03-24T21:33:07.039Z"
+          }
+        }
+      },
+      "websiteFavicon": {
+        "data": {
+          "id": 47,
+          "attributes": {
+            "name": "odoban-logo-web.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 320,
+            "height": 218,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_odoban-logo-web.png",
+                "hash": "thumbnail_odoban_logo_web_a477270f32",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 229,
+                "height": 156,
+                "size": 44,
+                "url": "/uploads/thumbnail_odoban_logo_web_a477270f32.png"
+              }
+            },
+            "hash": "odoban_logo_web_a477270f32",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 14.54,
+            "url": "/uploads/odoban_logo_web_a477270f32.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-03-24T21:33:07.039Z",
+            "updatedAt": "2024-03-24T21:33:07.039Z"
+          }
+        }
+      }
+    }
+  },
+  "meta": {}
+}

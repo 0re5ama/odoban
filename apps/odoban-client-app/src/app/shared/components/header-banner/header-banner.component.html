@@ -1,3 +1,3 @@
 <div class="header-banner-container">
-  <img [src]="src" alt="header-banner" />
+  <img [src]="image && image.data ? image.data.attributes.url : src" alt="header-banner" />
 </div>

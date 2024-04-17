@@ -10,13 +10,13 @@ import { ImageModel, ImageSize } from './image.model';
 })
 export class ImageComponent implements OnChanges {
   @Input() image: ImageModel = {} as ImageModel;
-  @Input() class: string = '';
+  @Input() className: string = '';
   @Input() imageSize?: ImageSize;
 
   src: string = '';
 
   ngOnChanges() {
-    console.log('init image', this.imageSize, this.image);
+    if (!this.image) return;
     switch (this.imageSize) {
       case ImageSize.thumbnail:
         this.src =

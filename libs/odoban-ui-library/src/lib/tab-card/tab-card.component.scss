@@ -1,0 +1,55 @@
+.tab-card-container {
+  .p-tabmenu-nav {
+    column-gap: 20px;
+    border-bottom: navajowhite;
+    margin: 15px 0px;
+    .p-tabmenuitem {
+      background: transparent;
+
+      .p-menuitem-link {
+        border: none;
+        border-radius: 100px;
+        background: #fff;
+        box-shadow: 0px 0.5px 11px 0px rgba(0, 0, 0, 0.15);
+        color: #4caf50;
+        padding: 1.25rem 2rem;
+      }
+
+      &.p-highlight {
+        .p-menuitem-link {
+          background: #4caf50;
+          color: white;
+        }
+      }
+    }
+  }
+}
+
+//  Navigation
+.p-tabmenu .p-tabmenu-nav-btn.p-link {
+  background: transparent;
+  color: #4caf50;
+  box-shadow: none !important;
+  svg {
+    width: 30px;
+    height: 30px;
+    path {
+      fill: #fff;
+    }
+  }
+}
+.p-tabmenu-nav-content {
+  margin: 0 40px;
+}
+.menu-card-image {
+  max-width: 50%;
+  @media (min-width: 767px) {
+    position: absolute;
+    right: 0;
+    top: 0;
+    max-width: 30%;
+  }
+  @media (min-width: 1024px) {
+    max-width: 25%;
+  }
+}

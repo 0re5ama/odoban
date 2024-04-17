@@ -39,7 +39,7 @@ const routes: Routes = [
   { path: 'application-landing', component: ApplicationLandingComponent },
   { path: 'applications', component: ApplicationsPageComponent },
   { path: 'applications/:id', component: ApplicationsPageComponent },
-  { path: 'spray', component: SprayPageComponent },
+  { path: 'spray/:id', component: SprayPageComponent },
   { path: 'blog', component: BlogPageComponent },
   { path: 'blog-detail', component: BlogDetailComponent },
   { path: 'contact-us', component: ContactUsComponent },

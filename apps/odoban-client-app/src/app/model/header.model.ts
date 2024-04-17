@@ -1,0 +1,21 @@
+import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { ResponseModel } from './response.model';
+import { MenuItemModel } from './menu-item.model';
+
+export interface FetchHeaderResponseModel
+  extends ResponseModel<HeaderResponseModel> {
+  data: HeaderResponseModel;
+}
+
+export interface HeaderResponseModel {
+  id: number;
+  attributes: Header;
+}
+
+export interface Header {
+  searchBarLabel: string;
+  createdAt: string;
+  updatedAt: string;
+  publishedAt: string;
+  menuItems: MenuItemModel[];
+}

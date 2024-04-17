@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component, Input, ViewEncapsulation } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
 @Component({
@@ -7,4 +7,6 @@ import { CommonModule } from '@angular/common';
   styleUrl: './filter-hero.component.scss',
   encapsulation: ViewEncapsulation.None,
 })
-export class FilterHeroComponent {}
+export class FilterHeroComponent {
+  @Input() applications: string[] = [];
+}

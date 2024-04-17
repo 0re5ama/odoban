@@ -25,11 +25,19 @@ export class APIConstants {
 
   public static fetchPostsUrl = APIConstants.rootPath + '/posts';
 
+  public static fetchPostCategoriesUrl = APIConstants.rootPath + '/post-categories';
+
   public static fetchExclusionUrl = APIConstants.rootPath + '/exclusion';
 
   public static fetchSortUrl = APIConstants.rootPath + '/sort';
 
   public static fetchHeaderUrl = APIConstants.rootPath + '/header';
+
+  public static fetchFooterUrl = APIConstants.rootPath + '/footer';
+
+  public static fetchReviewsUrl = APIConstants.rootPath + '/reviews';
+
+  public static fetchPersonalizationUrl = APIConstants.rootPath + '/personalization';
 
   public static fetchContactUrl = APIConstants.rootPath + '/contact-page';
 
@@ -60,4 +68,6 @@ export class APIConstants {
   public static fetchMainCategoriesPageUrl = APIConstants.rootPath + '/main-categories-page';
 
   public static fetchBlogPageUrl = APIConstants.rootPath + '/main-categories-page';
+
+  public static fetchProductPageUrl = APIConstants.rootPath + '/main-categories-page';
 }

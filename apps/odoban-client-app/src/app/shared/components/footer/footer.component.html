@@ -1,33 +1,47 @@
 <div id="footer-images" class="flex gap-3 flex-grow-1 align-items-center">
   <div
-    *ngFor="let footerImage of footerImages"
+    *ngFor="let footerLogo of footer.footerLogos"
     class="flex footer-image-container"
   >
-    <img src="{{ footerImage }}" alt="footer-logo" class="footer-image" />
+    <a [href]="footerLogo.menuSubItemURL">
+      <owe-image
+        *ngIf="footerLogo.menuSubItemIcon"
+        [image]="footerLogo.menuSubItemIcon"
+        [imageSize]="ImageSize.thumbnail"
+        className="footer-image"
+      />
+    </a>
   </div>
 </div>
 <div id="footer">
   <div class="flex footer-main-section">
     <div class="flex footer-menu">
       <div
-        *ngFor="let footerMenuItem of footerMenu"
         class="flex flex-column footer-menu-group"
+        *ngFor="let menu of footer.menuItems"
       >
         <div class="flex flex-column">
           <span
-            ><b>{{ footerMenuItem.title }}</b></span
+            ><b>{{ menu.menuItemLabel }}</b></span
           >
-          <div *ngFor="let item of footerMenuItem.items" class="py-1">
-            <a [routerLink]="item.url" class="footer-link text-xs">{{ item.title }}</a>
+          <div *ngFor="let item of menu.menuSubItems" class="py-1">
+            <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
+              item.menuSubItemLabel
+            }}</a>
           </div>
         </div>
       </div>
     </div>
     <div id="footer-media-group" class="flex">
       <div class="flex footer-newsletter">
-        <span><b>Subscribe</b></span>
-        <p>Get special offers, tips & tricks and more</p>
-        <owe-input-bar></owe-input-bar>
+        <span
+          ><b>{{ footer.newsletterTitle }}</b></span
+        >
+        <p>{{ footer.newsletterDescription }}</p>
+        <owe-button
+          [label]="footer.newsletterButtonLabel"
+          styleClass="footer-button-newsletter"
+        ></owe-button>
       </div>
       <div class="flex footer-social-media">
         <div class="flex social-media-icons">
@@ -40,8 +54,8 @@
           <i class="pi pi-linkedin social-media-icon"></i>
         </div>
         <owe-button
-          label="Contact Us"
-          [styleClass]="'secondary-button'"
+          [label]="footer.contactButtonLabel"
+          styleClass="footer-button-contact"
         ></owe-button>
       </div>
     </div>
@@ -49,16 +63,25 @@
   <div id="footer-bottom-section" class="flex">
     <div class="flex footer-logo-section">
       <div class="flex footer-logo-container">
-        <img src="./assets/footer-logo.png" alt="Odoban Footer Logo Image" />
+        <owe-image
+          [image]="footer.footerMainLogo"
+          [imageSize]="ImageSize.thumbnail"
+        />
       </div>
       <div class="text-sm pt-2">
-        <span>2023 Clean Control Corporation. All Rights Reserved</span>
+        <span>{{ footer.copyrightDescription }}</span>
       </div>
     </div>
     <div class="flex footer-sub-menu">
-      <span class="text-xs">Privacy Notice</span>
-      <span class="text-xs">Warranty/Resale Policy</span>
-      <span class="text-xs">SDSs</span>
+      <span
+        class="text-xs pb-2"
+        *ngFor="let item of footer.otherLinks"
+        class="py-1"
+      >
+        <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
+          item.menuSubItemLabel
+        }}</a>
+      </span>
     </div>
   </div>
 </div>
@@ -82,35 +105,35 @@
   </div>
   <div class="flex flex-row footer-menu">
     <div
-      *ngFor="let footerMenuItem of footerMenu"
       class="flex flex-column footer-menu-group"
+      *ngFor="let menu of footer.menuItems"
     >
       <div class="flex flex-column">
         <span
-          ><b>{{ footerMenuItem.title }}</b></span
+          ><b>{{ menu.menuItemLabel }}</b></span
         >
-        <div *ngFor="let item of footerMenuItem.items" class="py-1">
-          <a [routerLink]="item.url" class="footer-link text-xs">{{ item.title }}</a>
+        <div *ngFor="let item of menu.menuSubItems" class="py-1">
+          <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
+            item.menuSubItemLabel
+          }}</a>
         </div>
       </div>
     </div>
-    <div class="flex footer-sub-menu">
-      <b class="text-xs pb-2">Privacy Notice</b>
-      <b class="text-xs py-2">Warranty/Resale Policy</b>
-      <b class="text-xs py-2">SDSs</b>
-    </div>
   </div>
   <div class="flex footer-newsletter">
-    <h3>Subscribe</h3>
-    <p>Get special offers, tips & tricks and more</p>
-    <owe-input-bar></owe-input-bar>
+    <h3>{{ footer.newsletterTitle }}</h3>
+    <p>{{ footer.newsletterDescription }}</p>
+    <owe-button [label]="footer.newsletterButtonLabel"></owe-button>
   </div>
   <div class="flex footer-logo-section">
     <div class="flex footer-logo-container">
-      <img src="./assets/footer-logo.png" alt="Odoban Footer Logo Image" />
+      <owe-image
+        [image]="footer.footerMainLogo"
+        [imageSize]="ImageSize.thumbnail"
+      />
     </div>
     <div class="text-xs pt-2">
-      <p>2023 Clean Control Corporation. All Rights Reserved</p>
+      <p>{{ footer.copyrightDescription }}</p>
     </div>
   </div>
 </div>

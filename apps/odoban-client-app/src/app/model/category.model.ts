@@ -16,7 +16,7 @@ export interface Category {
   name: string;
   categoryId: number;
   pageBannerTitle: string;
-  pageBannerdescription: string;
+  pageBannerDescription: string;
   categoryImage: ImageModel;
   products: FetchProductResponseModel;
 }

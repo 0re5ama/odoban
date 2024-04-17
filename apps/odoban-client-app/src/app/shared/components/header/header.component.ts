@@ -1,6 +1,18 @@
 import { Component, OnInit } from '@angular/core';
 import { Router, NavigationEnd } from '@angular/router';
 import { MegaMenuItem } from '@odoban-web-experience/odoban-ui-library';
+import { Header } from '../../../model/header.model';
+import { Select, Store } from '@ngxs/store';
+import { HeaderState } from '../../../store/header/header.state';
+import { CategoryState } from '../../../store/category/category.state';
+import { Category } from '../../../model/category.model';
+import * as HeaderActions from '../../../store/header/header.actions';
+import { FragranceState } from '../../../store/fragrance/fragrance.state';
+import { Fragrance } from '../../../model/fragrance.model';
+import { ApplicationState } from '../../../store/application/application.state';
+import { Application } from '../../../model/application.model';
+import { Observable, combineLatest } from 'rxjs';
+import { MenuItemModel } from '../../../model/menu-item.model';
 
 @Component({
   selector: 'odoban-web-experience-header',
@@ -8,149 +20,43 @@ import { MegaMenuItem } from '@odoban-web-experience/odoban-ui-library';
   styleUrls: ['./header.component.scss'],
 })
 export class HeaderComponent implements OnInit {
+  // @ts-ignore
+  @Select(HeaderState.header) header$: Observable<Header>;
+  // @ts-ignore
+  @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
+  // @ts-ignore
+  @Select(ApplicationState.applications) applications$: Observable<
+    Application[]
+  >;
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
+
+  header = {} as Header;
+
+  constructor(private router: Router, private store: Store) {
+    this.initData();
+  }
+
+  initData() {
+    this.store.dispatch(new HeaderActions.FetchAll());
+  }
+
   sidebarVisible = false;
-  megaMenu: MegaMenuItem[] = [
-    {
-      label: 'Products',
-      url: '/product-home',
-      items: [
-        {
-          label: 'All Products',
-          img: 'http://localhost:4200/assets/product-1.png',
-          url: '/all-products',
-        },
-        {
-          label: 'Sprays',
-          img: 'http://localhost:4200/assets/product-3.png',
-          url: '/spray',
-        },
-        {
-          label: 'Gallons',
-          img: 'http://localhost:4200/assets/product-4.png',
-        },
-        {
-          label: 'Odor Absorber',
-          img: 'http://localhost:4200/assets/product-5.png',
-        },
-        {
-          label: 'Cleaners',
-          img: 'http://localhost:4200/assets/product-6.png',
-        },
-        {
-          label: 'Speciality',
-          img: 'http://localhost:4200/assets/product-4.png',
-        },
-      ],
-    },
-    {
-      label: 'Applications',
-      url: '/application-landing',
-      items: [
-        {
-          label: 'Pet',
-          img: 'http://localhost:4200/assets/application-1.png',
-        },
-        {
-          label: 'Bathroom',
-          img: 'http://localhost:4200/assets/application-2.png',
-        },
-        {
-          label: 'Carpet',
-          img: 'http://localhost:4200/assets/application-3.png',
-        },
-        {
-          label: 'Hard Floor',
-          img: 'http://localhost:4200/assets/application-4.png',
-        },
-        {
-          label: 'Laundry',
-          img: 'http://localhost:4200/assets/application-5.png',
-        },
-        {
-          label: '',
-          img: 'http://localhost:4200/assets/application-6.png',
-        },
-      ],
-    },
-    {
-      label: 'Scents',
-      url: '/scent-landing',
-      items: [
-        {
-          label: 'Eucalyptus',
-          img: 'http://localhost:4200/assets/scent-1.png',
-          url: '/scents',
-        },
-        {
-          label: 'Fresh Linen',
-          img: 'http://localhost:4200/assets/scent-2.png',
-          url: '/scents',
-        },
-        {
-          label: 'Lavendar',
-          img: 'http://localhost:4200/assets/scent-3.png',
-          url: '/scents',
-        },
-        {
-          label: 'Citrus',
-          img: 'http://localhost:4200/assets/scent-4.png',
-          url: '/scents',
-        },
-        {
-          label: 'Cotton Breeze',
-          img: 'http://localhost:4200/assets/scent-5.png',
-          url: '/scents',
-        },
-        {
-          label: 'More Scents',
-          img: 'http://localhost:4200/assets/scent-6.png',
-          url: '/scents',
-        },
-      ],
-    },
-    {
-      label: 'Learn',
-      url: '/blog',
-      items: [
-        {
-          label: 'Tips & Tricks',
-          img: 'http://localhost:4200/assets/learn-1.png',
-          url: '/blog',
-        },
-        {
-          label: 'Community',
-          img: 'http://localhost:4200/assets/learn-2.png',
-          url: '/community',
-        },
-        {
-          label: 'Our Story',
-          img: 'http://localhost:4200/assets/learn-3.png',
-          url: '/our-story',
-        },
-        {
-          label: 'FAQs',
-          img: 'http://localhost:4200/assets/learn-4.png',
-          url: '/faq',
-        },
-        {
-          label: 'Contact Us',
-          img: 'http://localhost:4200/assets/learn-5.png',
-          url: '/contact-us',
-        },
-      ],
-    },
-    {
-      label: 'Where to Buy?',
-      items: [],
-      url: '/where-to-buy',
-    },
-  ];
+  megaMenu: MegaMenuItem[] = [];
 
   isHomePage = true;
 
   menuTheme = 'primary-button';
 
-  constructor(private router: Router) {}
+  private mapMegaMenu(menu: MenuItemModel) {
+    if (!menu) return {} as MegaMenuItem;
+    return {
+      label: menu.menuItemLabel,
+      img: menu.menuItemIcon?.data?.attributes?.formats?.thumbnail?.url,
+      url: menu.menuItemURL,
+      items: [],
+    };
+  }
 
   ngOnInit() {
     this.updateHeaderBackground(this.router.url);
@@ -159,6 +65,25 @@ export class HeaderComponent implements OnInit {
       if (event instanceof NavigationEnd) {
         this.updateHeaderBackground(event.urlAfterRedirects);
       }
+    });
+
+    combineLatest([
+      this.header$,
+      this.categories$,
+      this.applications$,
+      this.fragrances$,
+    ]).subscribe(([header, categories, applications, fragrances]) => {
+      this.header = header;
+      this.megaMenu = (header.menuItems|| []).map((x) => ({
+        label: x.menuItemLabel,
+        url: x.menuItemURL,
+        img: x.menuItemIcon?.data?.attributes?.formats?.thumbnail?.url,
+        items: (x.menuSubItems || []).map((sub) => ({
+          label: sub.menuSubItemLabel,
+          url: sub.menuSubItemURL,
+          img: sub.menuSubItemIcon?.data?.attributes?.formats?.thumbnail?.url,
+        })),
+      }));
     });
   }
 

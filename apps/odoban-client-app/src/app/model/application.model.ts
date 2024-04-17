@@ -19,6 +19,7 @@ export interface Application {
   description: string;
   image: ImageModel;
   icon: ImageModel;
+  alternateIcon: ImageModel;
   pageBackgroundArt: ImageModel;
   products: FetchProductResponseModel;
 }

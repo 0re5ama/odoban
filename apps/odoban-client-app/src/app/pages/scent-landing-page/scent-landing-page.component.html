@@ -1,6 +1,6 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-header-banner
-  [src]="scentLanding.headerBannerImage.data.attributes.url"
+  [image]="scentLanding.headerBannerImage"
 ></odoban-web-experience-header-banner>
 <div class="green-bg">
   <div class="owe-container">
@@ -20,7 +20,11 @@
       </a>
     </div>
     <h3 class="section-title">
-      {{ scentLanding.productSlider.allProductsLabel }}
+      {{
+        scentLanding.productSlider
+          ? scentLanding.productSlider.allProductsLabel
+          : ''
+      }}
     </h3>
     <div class="pt-1 mb-4 md:mb-0">
       <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>

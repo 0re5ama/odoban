@@ -1,4 +1,6 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component, Input, ViewEncapsulation } from '@angular/core';
+import { InfoCoupleCardsComponentModel } from './info-couple-cards.component.model';
+import { ImageSize } from '../image/image.model';
 
 @Component({
   selector: 'owe-info-couple-cards',
@@ -7,4 +9,8 @@ import { Component, ViewEncapsulation } from '@angular/core';
   // TODO Find a solution to add back encapsulation.
   encapsulation: ViewEncapsulation.None,
 })
-export class InfoCoupleCardsComponent {}
+export class InfoCoupleCardsComponent {
+  readonly ImageSize = ImageSize;
+  @Input() card: InfoCoupleCardsComponentModel =
+    {} as InfoCoupleCardsComponentModel;
+}

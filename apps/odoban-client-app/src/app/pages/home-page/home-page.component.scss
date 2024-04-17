@@ -1,7 +1,6 @@
 @import 'apps/odoban-client-app/src/styles.scss';
 @import 'libs/odoban-ui-library/src/styles.scss';
 
-
 h3 {
   font-size: 2rem;
   color: $primary;
@@ -14,10 +13,26 @@ h3 {
 }
 
 #retailer-carousel {
-  background: #DEDEDE;
+  background: #dedede;
 }
 
 .p-carousel-indicators {
   display: none !important;
 }
 
+.card-list {
+  width: 100%;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 1fr 1fr;
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  @media (min-width: 992px) {
+    gap: 30px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  @media (min-width: 1600px) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}

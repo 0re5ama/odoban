@@ -2,7 +2,7 @@
   <odoban-web-experience-header></odoban-web-experience-header>
 </div>
 <div>
-  <odoban-web-experience-info-banner [infoBanner]="infoBannerContent">
+  <odoban-web-experience-info-banner [list]="false" [infoBanner]="infoBannerContent">
   </odoban-web-experience-info-banner>
 </div>
 <h3 class="pt-4">
@@ -12,16 +12,21 @@
   <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
 </div>
 <div class="pt-6 px-6">
-  <owe-info-couple-cards></owe-info-couple-cards>
+  <owe-info-couple-cards [card]="coupleCard"></owe-info-couple-cards>
 </div>
+<!-- <div class="owe-container my-3 md:my-8"> -->
+<h1>{{home.blog.sectionLabel}}</h1>
+<div class="card-list pt-3">
+  <owe-tab-card [tabCardModel]="tabMenu"></owe-tab-card>
+</div>
+<!-- </div> -->
 <div class="pt-6">
   <owe-slider-menu-card [sliderMenuCardModel]="sliderMenu" [sliderFooter]="SliderFooter.Products">
   </owe-slider-menu-card>
 </div>
 <div class="pt-6">
-  <owe-photo-banner
-    [imageUrl]="'assets/photo-banner-image.png'"
-    [buttonText]="'Become an OdoBandits member!'"></owe-photo-banner>
+  <owe-photo-banner [imageUrl]="home.photoBannerImage.data.attributes.url"
+    [buttonText]="home.photoBannerButtonLabel"></owe-photo-banner>
 </div>
 <h3 class='pt-4 pl-0' style='text-align: center'>
   Our Retail Partners

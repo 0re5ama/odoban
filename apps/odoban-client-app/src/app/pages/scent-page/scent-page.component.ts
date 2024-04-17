@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
@@ -17,11 +17,13 @@ import { Scent } from '../../model/scent.model';
 import { ScentState } from '../../store/scent/scent.state';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
+import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 
 @Component({
   selector: 'odoban-web-experience-scent-page',
   templateUrl: './scent-page.component.html',
   styleUrl: './scent-page.component.scss',
+  encapsulation: ViewEncapsulation.None,
 })
 export class ScentPageComponent {
   // @ts-ignore
@@ -33,6 +35,8 @@ export class ScentPageComponent {
   scentPage = {} as Scent;
   fragrances = [] as Fragrance[];
   fragranceId: number = 0;
+
+  readonly ImageSize = ImageSize;
 
   constructor(
     private route: ActivatedRoute,
@@ -137,7 +141,7 @@ export class ScentPageComponent {
 
   ngOnInit(): void {
     combineLatest([this.route.params, this.fragrances$]).subscribe(
-      ([params, fragrances]) => {
+      ([params]) => {
         const fragranceId: number = params['id'];
         this.loadScent(fragranceId);
       }
@@ -150,8 +154,8 @@ export class ScentPageComponent {
           {
             title: scentPage.productSlider.allProductsLabel,
             imageUrl:
-              scentPage.productSlider.allProductsImage.data.attributes
-                .formats.thumbnail.url,
+              scentPage.productSlider.allProductsImage.data.attributes.formats
+                .thumbnail.url,
           },
         ];
         categories.forEach((cat) => {

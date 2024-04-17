@@ -9,6 +9,7 @@ import * as TypeActions from './store/type/type.actions'
 import * as ProductBenefitActions from './store/product-benefit/product-benefit.actions'
 import * as WhereSoldActions from './store/where-sold/where-sold.actions'
 import * as CategoryActions from './store/category/category.actions'
+import * as FooterActions from './store/footer/footer.actions'
 
 @Component({
   standalone: false,
@@ -29,5 +30,6 @@ export class AppComponent implements OnInit {
     this.store.dispatch(new ProductBenefitActions.FetchAll());
     this.store.dispatch(new WhereSoldActions.FetchAll());
     this.store.dispatch(new CategoryActions.FetchAll());
+    this.store.dispatch(new FooterActions.FetchAll());
   }
 }

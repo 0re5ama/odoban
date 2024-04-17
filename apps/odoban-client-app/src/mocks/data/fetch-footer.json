@@ -1,0 +1,323 @@
+{
+  "data": {
+    "id": 1,
+    "attributes": {
+      "newsletterTitle": "Subscribe",
+      "newsletterDescription": "Get special offers, tips & tricks and more",
+      "newsletterButtonLabel": "Click to Subscribe",
+      "contactButtonLabel": "Contact Us",
+      "createdAt": "2024-04-09T00:52:51.268Z",
+      "updatedAt": "2024-04-13T00:36:54.394Z",
+      "publishedAt": "2024-04-09T01:04:52.099Z",
+      "copyrightDescription": "2023 Clean Control Corporation. All Rights Reserved",
+      "otherLinks": [
+        {
+          "id": 39,
+          "menuSubItemLabel": "Privacy Notice",
+          "menuSubItemURL": "https:/www.cleancontrol.com/privacy"
+        },
+        {
+          "id": 40,
+          "menuSubItemLabel": "Warranty/Resale Policy",
+          "menuSubItemURL": "https:/www.cleancontrol.com/warranty-resale-policy"
+        },
+        {
+          "id": 41,
+          "menuSubItemLabel": "SDSs",
+          "menuSubItemURL": "https:/www.cleancontrol.com/brands/ingredients-sds"
+        }
+      ],
+      "footerMainLogo": {
+        "data": {
+          "id": 798,
+          "attributes": {
+            "name": "footer-logo.png",
+            "alternativeText": null,
+            "caption": null,
+            "width": 250,
+            "height": 101,
+            "formats": {
+              "thumbnail": {
+                "name": "thumbnail_footer-logo.png",
+                "hash": "thumbnail_footer_logo_9e8807c83c",
+                "ext": ".png",
+                "mime": "image/png",
+                "path": null,
+                "width": 245,
+                "height": 99,
+                "size": 12.65,
+                "url": "/uploads/thumbnail_footer_logo_9e8807c83c.png"
+              }
+            },
+            "hash": "footer_logo_9e8807c83c",
+            "ext": ".png",
+            "mime": "image/png",
+            "size": 3.41,
+            "url": "/uploads/footer_logo_9e8807c83c.png",
+            "previewUrl": null,
+            "provider": "local",
+            "provider_metadata": null,
+            "createdAt": "2024-04-09T00:51:06.640Z",
+            "updatedAt": "2024-04-09T00:51:06.640Z"
+          }
+        }
+      },
+      "footerLogos": [
+        {
+          "id": 42,
+          "menuSubItemLabel": "Lethal",
+          "menuSubItemURL": "https://www.lethalproducts.com/",
+          "menuSubItemIcon": {
+            "data": {
+              "id": 797,
+              "attributes": {
+                "name": "footer-lethal.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 162,
+                "height": 162,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_footer-lethal.png",
+                    "hash": "thumbnail_footer_lethal_a1d6c88e4a",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 3.46,
+                    "url": "/uploads/thumbnail_footer_lethal_a1d6c88e4a.png"
+                  }
+                },
+                "hash": "footer_lethal_a1d6c88e4a",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 0.75,
+                "url": "/uploads/footer_lethal_a1d6c88e4a.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-09T00:51:06.613Z",
+                "updatedAt": "2024-04-09T00:51:06.613Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 43,
+          "menuSubItemLabel": "Odoban Pro",
+          "menuSubItemURL": "http://www.odobanprofessional.com/",
+          "menuSubItemIcon": {
+            "data": {
+              "id": 796,
+              "attributes": {
+                "name": "footer-odoban.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 162,
+                "height": 162,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_footer-odoban.png",
+                    "hash": "thumbnail_footer_odoban_ccab3a6bab",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 5.94,
+                    "url": "/uploads/thumbnail_footer_odoban_ccab3a6bab.png"
+                  }
+                },
+                "hash": "footer_odoban_ccab3a6bab",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 1.13,
+                "url": "/uploads/footer_odoban_ccab3a6bab.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-09T00:51:06.602Z",
+                "updatedAt": "2024-04-09T00:51:06.602Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 44,
+          "menuSubItemLabel": "No Natz",
+          "menuSubItemURL": "https://www.nonatz.com/",
+          "menuSubItemIcon": {
+            "data": {
+              "id": 246,
+              "attributes": {
+                "name": "No Natz Logo.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 485,
+                "height": 204,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_No Natz Logo.png",
+                    "hash": "thumbnail_No_Natz_Logo_3aa3cb5eff",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 245,
+                    "height": 103,
+                    "size": 22.43,
+                    "url": "/uploads/thumbnail_No_Natz_Logo_3aa3cb5eff.png"
+                  }
+                },
+                "hash": "No_Natz_Logo_3aa3cb5eff",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 13.41,
+                "url": "/uploads/No_Natz_Logo_3aa3cb5eff.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-03-31T17:00:55.261Z",
+                "updatedAt": "2024-03-31T17:00:55.261Z"
+              }
+            }
+          }
+        },
+        {
+          "id": 45,
+          "menuSubItemLabel": "Pets Rule",
+          "menuSubItemURL": null,
+          "menuSubItemIcon": {
+            "data": {
+              "id": 795,
+              "attributes": {
+                "name": "footer-petrule.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 162,
+                "height": 162,
+                "formats": {
+                  "thumbnail": {
+                    "name": "thumbnail_footer-petrule.png",
+                    "hash": "thumbnail_footer_petrule_e350af873b",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "path": null,
+                    "width": 156,
+                    "height": 156,
+                    "size": 6.37,
+                    "url": "/uploads/thumbnail_footer_petrule_e350af873b.png"
+                  }
+                },
+                "hash": "footer_petrule_e350af873b",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 1.27,
+                "url": "/uploads/footer_petrule_e350af873b.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2024-04-09T00:51:06.586Z",
+                "updatedAt": "2024-04-09T00:51:06.586Z"
+              }
+            }
+          }
+        }
+      ],
+      "menuItems": [
+        {
+          "id": 37,
+          "menuItemURL": null,
+          "menuItemLabel": "Our Products",
+          "menuSubItems": [
+            {
+              "id": 25,
+              "menuSubItemLabel": "All Products",
+              "menuSubItemURL": "http://localhost:4200/all-products"
+            },
+            {
+              "id": 26,
+              "menuSubItemLabel": "Sprays",
+              "menuSubItemURL": "http://localhost:4200/categories/sprays"
+            },
+            {
+              "id": 27,
+              "menuSubItemLabel": "Gallons",
+              "menuSubItemURL": "http://localhost:4200/categories/gallons"
+            },
+            {
+              "id": 28,
+              "menuSubItemLabel": "Odor Absorbers",
+              "menuSubItemURL": "http://localhost:4200/categories/odor-absorbers"
+            },
+            {
+              "id": 29,
+              "menuSubItemLabel": "Cleaners",
+              "menuSubItemURL": "http://localhost:4200/categories/cleaners"
+            },
+            {
+              "id": 30,
+              "menuSubItemLabel": "Speciality",
+              "menuSubItemURL": "http://localhost:4200/categories/speciality"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "menuItemURL": null,
+          "menuItemLabel": "Company",
+          "menuSubItems": [
+            {
+              "id": 31,
+              "menuSubItemLabel": "Our Story",
+              "menuSubItemURL": "http://localhost:4200/our-story"
+            },
+            {
+              "id": 32,
+              "menuSubItemLabel": "The Odoshow",
+              "menuSubItemURL": "http://localhost:4200/odoshow"
+            },
+            {
+              "id": 33,
+              "menuSubItemLabel": "OdoBandits",
+              "menuSubItemURL": "http://localhost:4200/odobandit"
+            },
+            {
+              "id": 34,
+              "menuSubItemLabel": "Tips & Tricks",
+              "menuSubItemURL": "http://localhost:4200/blog"
+            },
+            {
+              "id": 35,
+              "menuSubItemLabel": "Press & Media",
+              "menuSubItemURL": "https://www.cleancontrol.com/brands/press-media/"
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "menuItemURL": null,
+          "menuItemLabel": "Quick Links",
+          "menuSubItems": [
+            {
+              "id": 36,
+              "menuSubItemLabel": "Careers",
+              "menuSubItemURL": "https://www.indeed.com/cmp/Clean-Control-Corporation/"
+            },
+            {
+              "id": 37,
+              "menuSubItemLabel": "FAQ",
+              "menuSubItemURL": "http://localhost:4200/faq"
+            },
+            {
+              "id": 38,
+              "menuSubItemLabel": "Find a Store",
+              "menuSubItemURL": "http://localhost:4200/where-to-buy"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "meta": {}
+}

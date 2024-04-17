@@ -1,7 +1,7 @@
 import { Component, ViewEncapsulation } from '@angular/core';
 import { Select, Store } from '@ngxs/store';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
-import { Observable } from 'rxjs';
+import { Observable, combineLatest } from 'rxjs';
 import { Fragrance } from '../../model/fragrance.model';
 import {
   CarouselComponentModel,
@@ -17,6 +17,9 @@ import { ProductHomePage } from '../../model/product-home-page.model';
 import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { CategoryState } from '../../store/category/category.state';
+import { Category } from '../../model/category.model';
+import { BlogModel } from '../../model/blog.model';
 
 @Component({
   selector: 'odoban-web-experience-product-home-page',
@@ -34,7 +37,7 @@ export class ProductHomePageComponent {
     Application[]
   >;
 
-  productHomePage = {} as ProductHomePage;
+  productHomePage = { blog: {} as BlogModel } as ProductHomePage;
   applications = [] as Application[];
 
   readonly ImageSize = ImageSize;
@@ -64,6 +67,8 @@ export class ProductHomePageComponent {
   ];
 
   // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
+  // @ts-ignore
   @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
 
   sliderMenu: SliderMenuCardComponentModel = {
@@ -89,9 +94,9 @@ export class ProductHomePageComponent {
     });
 
     this.applications$.subscribe((applications: Application[]) => {
-      this.applications = applications.filter(
-        (x) => x.icon.data && x.products.data.length > 0
-      );
+      this.applications = applications
+        .filter((x) => x.icon.data && x.products.data.length > 0)
+        .slice(0, 10);
     });
   }
 
@@ -128,4 +133,32 @@ export class ProductHomePageComponent {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [],
   };
+
+  ngOnInit(): void {
+    combineLatest([this.categories$, this.productHomePage$]).subscribe(
+      ([categories, productHomePage]) => {
+        if (!categories || categories.length == 0) return;
+        const cards = [
+          {
+            title: productHomePage.productSlider
+              ? productHomePage.productSlider.allProductsLabel
+              : '',
+            imageUrl: productHomePage.productSlider
+              ? productHomePage.productSlider.allProductsImage.data.attributes
+                  .formats.thumbnail.url
+              : '',
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
+  }
 }

@@ -1,7 +1,8 @@
 <odoban-web-experience-header></odoban-web-experience-header>
-<div>
-  <owe-image [image]="productHomePage.headerBannerImage" />
-</div>
+<odoban-web-experience-header-banner
+  [image]="productHomePage.headerBannerImage"
+></odoban-web-experience-header-banner>
+
 <div class="owe-container banner-carousel">
   <div class="pt-1 mb-4 md:mb-0">
     <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
@@ -18,7 +19,7 @@
         class="image-link"
       >
         <owe-image
-          [image]="application.icon"
+          [image]="application.alternateIcon"
           [imageSize]="ImageSize.thumbnail"
         />
         <p class="image-link-text">{{ application.name }}</p>
@@ -29,7 +30,7 @@
     <owe-image
       [image]="productHomePage.applicationsBannerImage"
       [imageSize]="ImageSize.small"
-      class="application-section-2-image"
+      className="application-section-2-image"
     />
   </div>
 </div>
@@ -43,7 +44,7 @@
     <div class="container align-items-center">
       <div class="rounded-image-container mb-3">
         <owe-image
-          class="rounded-image"
+          className="rounded-image"
           [image]="productHomePage.applicationsDetailImage"
           [imageSize]="ImageSize.medium"
         />
@@ -59,14 +60,21 @@
       <h3>{{ productHomePage.scentsTitle }}</h3>
     </div>
 
-    <owe-slider-menu-card [sliderMenuCardModel]="sliderMenu" [sliderFooter]="SliderFooter.Link">
+    <owe-slider-menu-card
+      [sliderMenuCardModel]="sliderMenu"
+      [sliderFooter]="SliderFooter.Link"
+    >
     </owe-slider-menu-card>
   </div>
   <div class="owe-container my-3 md:my-8">
-    <h1>{{ productHomePage.blog.sectionLabel }}</h1>
+    <h1>{{ productHomePage.blog ? productHomePage.blog.sectionLabel : '' }}</h1>
     <div class="card-list pt-3">
       <odoban-web-experience-helpful-tips
-        *ngFor="let post of productHomePage.blog.postCategories.data"
+        *ngFor="
+          let post of productHomePage.blog
+            ? productHomePage.blog.postCategories.data
+            : []
+        "
       ></odoban-web-experience-helpful-tips>
     </div>
   </div>

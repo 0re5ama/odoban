@@ -36,6 +36,9 @@ export interface About {
   awardDetailCardTwoImage: ImageModel;
   goGreenCards: GoGreenCard[];
   newsletterForm: NewsletterComponentModel;
+
+  noNatzDescription: string;
+  noNatzLogo: ImageModel;
 }
 
 export interface GoGreenCard {

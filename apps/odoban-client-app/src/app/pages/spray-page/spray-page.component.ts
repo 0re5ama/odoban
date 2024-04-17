@@ -1,80 +1,154 @@
-import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselOption,
   CarouselComponentModel,
 } from '@odoban-web-experience/odoban-ui-library';
 import { InfoBannerModel } from '../../shared/components/info-banner/info-banner.model';
+import { ApplicationState } from '../../store/application/application.state';
+import { Select, Store } from '@ngxs/store';
+import { Application } from '../../model/application.model';
+import { Observable, combineLatest } from 'rxjs';
+import * as CategoryPageActions from '../../store/category-page/category-page.actions';
+import { CategoryPage } from '../../model/category-page.model';
+import { CategoryState } from '../../store/category/category.state';
+import { CategoryPageState } from '../../store/category-page/category-page.state';
+import { Category } from '../../model/category.model';
+import { ActivatedRoute, Router } from '@angular/router';
+import { ProductImageCard } from 'libs/odoban-ui-library/src/lib/product-image-card/product-image-card.model';
 
 @Component({
   selector: 'odoban-web-experience-spray-page',
   templateUrl: './spray-page.component.html',
   styleUrl: './spray-page.component.scss',
+  encapsulation: ViewEncapsulation.None,
 })
 export class SprayPageComponent {
-  infoBannerContent: InfoBannerModel = {
-    title: 'Easy to use Spray ',
-    description: [
-      'Our easy-to-use spray air freshener is a product that is designed to quickly and easily freshen up the air in a room or other enclosed space. Typically, it comes in a canister or spray bottle that can be activated with the press of a button or trigger, releasing a fine mist or spray of scented liquid into the air. ',
-      'On an air freshener website, the description of an easy-to-use spray might highlight its convenience and simplicity of use. It might emphasize that the product is perfect for busy individuals who want to freshen up their home or workspace quickly and easily, without having to fuss with complicated or time-consuming products.',
-    ],
-    buttonText: 'Our Products',
-    productImageUrl: 'assets/info-banner.png',
-    bgColor: '#4CAF50',
-    titleColor: '#368D42FF',
-    descriptionColor: '#626262',
-    mobileDescription: [
-      'The OdoBan® brand of products is recognized worldwide as a leading solution for odor elimination and disinfecting.',
-    ],
-  };
+  // @ts-ignore
+  @Select(ApplicationState.applications) applications$: Observable<
+    Application[]
+  >;
+
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
+
+  @Select(CategoryPageState.categoryPage)
+  // @ts-ignore
+  categoryPage$: Observable<CategoryPage>;
+
+  applications = [] as string[];
+  categories = [] as Category[];
+  category = {} as Category;
+  categoryPage = {} as CategoryPage;
+  families = [] as ProductImageCard[];
+
+  constructor(
+    private route: ActivatedRoute,
+    private router: Router,
+    private store: Store
+  ) {
+    this.initData();
+    this.setData();
+  }
+
+  initData() {
+    this.store.dispatch(new CategoryPageActions.FetchAll());
+  }
+
+  setData() {
+    this.categoryPage$.subscribe((categoryPage: CategoryPage) => {
+      this.categoryPage = categoryPage;
+    });
+
+    this.applications$.subscribe((applications: Application[]) => {
+      this.applications = applications
+        .filter((x) => x.icon.data && x.products.data.length > 0)
+        .map((app) => app.name);
+    });
+  }
+
+  loadCat(categoryId: number, categories: Category[]) {
+    const currCat =
+      categories.find((x) => x.categoryId === +(categoryId || 0)) ??
+      ({} as Category);
+
+    this.category = currCat;
+
+    if (!this.category) return;
+
+    this.infoBannerContent = {
+      title: currCat.pageBannerTitle,
+      description: currCat.pageBannerDescription,
+      productImage: currCat.categoryImage,
+      bgColor: '#4CAF50',
+      titleColor: '#368D42FF',
+      descriptionColor: '#626262',
+      mobileDescription: currCat.pageBannerDescription,
+    };
+
+    console.log('bannner', currCat, this.infoBannerContent);
+
+    if (!this.category.products?.data)
+      this.category.products = { id: 0, data: [] };
+
+    this.families = [
+      ...[
+        ...new Set(
+          this.category.products?.data.map((y) => y.attributes.familyCode)
+        ),
+      ].map((fam) => ({
+        familyCode: fam,
+        selectedIndex: 0,
+        products: this.category.products?.data
+          ?.filter((prod) => prod.attributes.familyCode === fam)
+          .map((prod) => prod.attributes)
+          .slice(0, 4),
+      })),
+      ...this.category.products?.data
+        .filter((prod) => !prod.attributes.familyCode)
+        .map((p) => ({
+          familyCode: '',
+          selectedIndex: 0,
+          products: [p.attributes],
+        })),
+    ];
+  }
+
+  infoBannerContent = {} as InfoBannerModel;
 
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
+
+  ngOnInit(): void {
+    combineLatest([this.route.params, this.categories$]).subscribe(
+      ([params, categories]) => {
+        const catId = params['id'];
+        this.loadCat(catId, categories);
+      }
+    );
+
+    combineLatest([this.categories$, this.categoryPage$]).subscribe(
+      ([categories, categoryPage]) => {
+        if (!categories || categories.length == 0) return;
+        let cards = [
+          {
+            title: categoryPage.productSlider.allProductsLabel,
+            imageUrl:
+              categoryPage.productSlider.allProductsImage.data.attributes
+                .formats.thumbnail.url,
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
+  }
 }
