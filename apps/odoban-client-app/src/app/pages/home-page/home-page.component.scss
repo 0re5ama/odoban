@@ -14,6 +14,16 @@ h3 {
 
 #retailer-carousel {
   background: #dedede;
+  .p-carousel-items-container {
+    align-items: center;
+  }
+  button {
+    display: none;
+  }
+  img {
+    height: 132px;
+    width: auto;
+  }
 }
 
 .p-carousel-indicators {
