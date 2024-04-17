@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
@@ -11,15 +11,28 @@ import { InfoBannerModel } from '../../shared/components/info-banner/info-banner
 import { Select, Store } from '@ngxs/store';
 import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
-import { Observable } from 'rxjs';
+import { Observable, combineLatest } from 'rxjs';
 import { Fragrance } from '../../model/fragrance.model';
 import { DomSanitizer } from '@angular/platform-browser';
+
+import * as HomeActions from '../../store/home/home.actions';
+import { HomeState } from '../../store/home/home.state';
+import { Home } from '../../model/home.model';
+import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { CategoryState } from '../../store/category/category.state';
+import { InfoCoupleCardsComponentModel } from 'libs/odoban-ui-library/src/lib/info-couple-cards/info-couple-cards.component.model';
+import { PostCategoryModel } from '../../model/blog.model';
+import {
+  TabCardComponentModel,
+  TabItem,
+} from 'libs/odoban-ui-library/src/lib/tab-card/tab-card.component.model';
 
 @Component({
   standalone: false,
   selector: 'odoban-web-experience-home-page',
   templateUrl: './home-page.component.html',
   styleUrls: ['./home-page.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class HomePageComponent {
   readonly SliderFooter = SliderFooter;
@@ -106,18 +119,53 @@ export class HomePageComponent {
 
   // @ts-ignore
   @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
-
+  // @ts-ignore
+  @Select(HomeState.home) home$: Observable<Home>;
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
+  home = {} as Home;
+  readonly ImageSize = ImageSize;
   sliderMenu: SliderMenuCardComponentModel = {
     menuItems: [],
   };
+  tabMenu: TabCardComponentModel = {
+    menuItems: [],
+  };
 
+  coupleCard = {} as InfoCoupleCardsComponentModel;
   constructor(private store: Store, private sanitizer: DomSanitizer) {
+    this.initData();
     this.setData();
+  }
+
+  initData() {
+    this.store.dispatch(new HomeActions.FetchAll());
   }
 
   setData() {
     this.fragrances$.subscribe((fragrances: Fragrance[]) => {
       this.setDataForFragrancesCard(fragrances);
+    });
+    this.home$.subscribe((home: Home) => {
+      this.home = home;
+      this.infoBannerContent = {
+        title: home.headerBannerTitle,
+        description: home.headerBannerDescription,
+        productImage: home.headerBannerImage,
+        buttonText: home.headerBannerButtonLabel,
+        bgColor: '#4CAF50',
+        titleColor: '#368D42FF',
+        descriptionColor: '#626262',
+      };
+      this.coupleCard = {
+        title: home.coupleCardTitle,
+        description: home.coupleCardDescription,
+        buttonLabel: home.coupleCardButtonLabel,
+        image: home.coupleCardImage,
+      };
+      this.cardDataList = home.blog.postCategories.data.map(
+        (x) => x.attributes
+      );
     });
   }
 
@@ -145,9 +193,63 @@ export class HomePageComponent {
       }
     );
 
+    const tabMenuItems: TabItem[] = fragrances.map((fragrance: Fragrance) => {
+      const tabMenuItem: TabItem = {
+        id: fragrance.fragranceId,
+        label: fragrance.name,
+        description: this.sanitizer.bypassSecurityTrustHtml(
+          fragrance.description ?? ''
+        ),
+        blogs: fragrance.products.data.map((product) => {
+          return {
+            blogId: product.id,
+            blogImage:
+              product.attributes.productImage.data.attributes.formats.thumbnail
+                .url,
+            blogTitle: product.attributes.title,
+          };
+        }),
+      };
+      return tabMenuItem;
+    });
+
     this.sliderMenu = {
       menuItems: sliderMenuItems ?? [],
       productListTitle: 'Available Products',
     };
+
+    this.tabMenu = {
+      menuItems: tabMenuItems ?? [],
+      blogListTitle: 'Available Products',
+    };
   }
+
+  ngOnInit(): void {
+    combineLatest([this.categories$, this.home$]).subscribe(
+      ([categories, home]) => {
+        if (!home || !categories || categories.length == 0) return;
+        let cards = [
+          {
+            title: home.productSlider
+              ? home.productSlider.allProductsLabel
+              : '',
+            imageUrl: home.productSlider
+              ? home.productSlider.allProductsImage.data.attributes.formats
+                  .thumbnail.url
+              : '',
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
+  }
+  cardDataList = [] as PostCategoryModel[];
 }

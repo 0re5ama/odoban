@@ -73,6 +73,7 @@ import { CategoryPageState } from './store/category-page/category-page.state';
 import { FooterState } from './store/footer/footer.state';
 import { HeaderState } from './store/header/header.state';
 import { ProductState } from './store/product/product.state';
+import { HomeState } from './store/home/home.state';
 
 @NgModule({
   declarations: [
@@ -146,6 +147,7 @@ import { ProductState } from './store/product/product.state';
         LabelState,
         TypeState,
         ProductBenefitState,
+        HomeState,
       ],
       {
         developmentMode: !environment.production,

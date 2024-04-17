@@ -25,6 +25,8 @@ export class APIConstants {
 
   public static fetchPostsUrl = APIConstants.rootPath + '/posts';
 
+  public static fetchPostCategoriesUrl = APIConstants.rootPath + '/post-categories';
+
   public static fetchExclusionUrl = APIConstants.rootPath + '/exclusion';
 
   public static fetchSortUrl = APIConstants.rootPath + '/sort';
@@ -34,7 +36,7 @@ export class APIConstants {
   public static fetchFooterUrl = APIConstants.rootPath + '/footer';
 
   public static fetchReviewsUrl = APIConstants.rootPath + '/reviews';
-  
+
   public static fetchPersonalizationUrl = APIConstants.rootPath + '/personalization';
 
   public static fetchContactUrl = APIConstants.rootPath + '/contact-page';

@@ -83,7 +83,9 @@
 
           @media (max-width: 768px) {
             color: white;
-            display: none !important;
+            // display: none !important;
+
+            font-size: 1.3rem;
           }
         }
 
@@ -123,7 +125,7 @@
       padding-top: 1rem;
     }
 
-    #info-banner-image {
+    .info-banner-image {
       max-width: 100%;
       height: auto;
     }

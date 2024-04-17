@@ -1,0 +1,5 @@
+<div class="tab-card-container" *ngIf="items.length > 0">
+    <p-tabMenu [scrollable]="true" [model]="items" [activeItem]="activeItem"
+        (activeItemChange)="menuItemChanged($event)">
+    </p-tabMenu>
+</div>

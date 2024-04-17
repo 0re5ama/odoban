@@ -78,6 +78,12 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/post-categories', async () => {
+    const data = await fetch(`mocks/data/fetch-post-categories.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
   http.get('*/api/exclusion', async () => {
     const data = await fetch(`mocks/data/fetch-exclusion.json`).then(
       (response) => response.json()
