@@ -1,7 +1,7 @@
 
 import { Component, OnInit } from '@angular/core';
 import { ProductModel } from '../../shared/models/product.model';
-import { ProductService} from '../../services/products.service';
+import { ProductService} from '../../services/product.service';
 import { ActivatedRoute, Router } from '@angular/router';
 import { combineLatest } from 'rxjs';
 import { CarouselComponentModel, CarouselOption } from '@odoban-web-experience/odoban-ui-library';

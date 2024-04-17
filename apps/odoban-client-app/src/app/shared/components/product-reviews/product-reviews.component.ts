@@ -1,6 +1,6 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { ProductReviewModel } from '../../models/product-review-model';
-import { ProductService } from '../../../services/products.service';
+import { ProductService } from '../../../services/product.service';
 
 @Component({
   selector: 'odoban-web-experience-product-reviews',
