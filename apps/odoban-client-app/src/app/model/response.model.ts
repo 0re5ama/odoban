@@ -13,3 +13,17 @@ export interface Pagination {
   pageCount: number;
   total: number;
 }
+
+export interface BaseResponseModel<T> {
+  data: {
+    id: number;
+    attributes: T;
+  };
+}
+
+export interface ListResponseModel<T> {
+  data: {
+    id: number;
+    attributes: T;
+  }[];
+}

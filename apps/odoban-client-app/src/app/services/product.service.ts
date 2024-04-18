@@ -21,6 +21,12 @@ export class ProductService {
     return undefined;
   }
 
+  fetchProductById() {
+    return this.http.get<FetchProductResponseModel>(
+      APIConstants.fetchProductsUrl
+    );
+  }
+
   fetchProducts() {
     return this.http.get<FetchProductResponseModel>(
       APIConstants.fetchProductsUrl

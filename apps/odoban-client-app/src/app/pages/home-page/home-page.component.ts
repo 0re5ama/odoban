@@ -38,73 +38,12 @@ export class HomePageComponent {
   readonly SliderFooter = SliderFooter;
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
 
   carouselImage: CarouselComponentModel = {
     carouselOption: CarouselOption.IMAGE_CARD,
-    images: [
-      {
-        image: 'assets/walmart.png',
-      },
-      {
-        image: 'assets/home-depot.png',
-      },
-      {
-        image: 'assets/sams-club.png',
-      },
-      {
-        image: 'assets/ace-hardware.png',
-      },
-      {
-        image: 'assets/dollar-general.png',
-      },
-    ],
+    images: [],
   };
 
   titleTextCard: TitleTextCardComponentModel = {
@@ -166,6 +105,28 @@ export class HomePageComponent {
       this.cardDataList = home.blog.postCategories.data.map(
         (x) => x.attributes
       );
+
+      this.carouselImage.images = home.retailers.data.map((ret) => ({
+        image: ret.attributes.logo.data.attributes.formats.thumbnail.url,
+        title: ret.attributes.name,
+      }));
+
+      const tabMenuItems: TabItem[] = home.blog.postCategories.data.map(
+        (res) => {
+          const tabMenuItem: TabItem = {
+            id: res.id,
+            label: res.attributes?.name,
+            description: '',
+            blogs: [],
+          };
+          return tabMenuItem;
+        }
+      );
+
+      this.tabMenu = {
+        menuItems: tabMenuItems ?? [],
+        blogListTitle: 'Available Products',
+      };
     });
   }
 
@@ -193,34 +154,9 @@ export class HomePageComponent {
       }
     );
 
-    const tabMenuItems: TabItem[] = fragrances.map((fragrance: Fragrance) => {
-      const tabMenuItem: TabItem = {
-        id: fragrance.fragranceId,
-        label: fragrance.name,
-        description: this.sanitizer.bypassSecurityTrustHtml(
-          fragrance.description ?? ''
-        ),
-        blogs: fragrance.products.data.map((product) => {
-          return {
-            blogId: product.id,
-            blogImage:
-              product.attributes.productImage.data.attributes.formats.thumbnail
-                .url,
-            blogTitle: product.attributes.title,
-          };
-        }),
-      };
-      return tabMenuItem;
-    });
-
     this.sliderMenu = {
       menuItems: sliderMenuItems ?? [],
       productListTitle: 'Available Products',
-    };
-
-    this.tabMenu = {
-      menuItems: tabMenuItems ?? [],
-      blogListTitle: 'Available Products',
     };
   }
 

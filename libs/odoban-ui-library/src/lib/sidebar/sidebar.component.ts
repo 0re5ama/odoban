@@ -16,7 +16,6 @@ export class SidebarComponent {
 
   dropdownVisible = false;
   selectOption(id: number) {
-    console.log('sidebar', this.onSelect.toString());
     this.sidebar.activeOption = id;
     this.onSelect(id);
     this.dropdownVisible = false;

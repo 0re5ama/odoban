@@ -1,4 +1,5 @@
 import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { BaseResponseModel, ListResponseModel } from './response.model';
 
 export interface FetchProductResponseModel {
   id: number;
@@ -22,30 +23,16 @@ export interface Product {
   webCopy: string;
   familyCode: string;
   productImage: ImageModel;
-  fragrance: ResponseModel<ProductFragrance>;
+  fragrance: BaseResponseModel<ProductFragrance>;
   applications: ListResponseModel<ProductApplication>;
   labels: ListResponseModel<CommonDetail>;
   productBenefits: ListResponseModel<CommonDetail>;
   types: ListResponseModel<CommonDetail>;
   whereSold: ListResponseModel<CommonDetail>;
-  mainCategories: ResponseModel<ProductCategory>;
+  mainCategories: BaseResponseModel<ProductCategory>;
   safetyDataSheet: ImageModel;
   ingredients: ImageModel;
   availableOptions: ListResponseModel<AvailableOption>;
-}
-
-interface ResponseModel<T> {
-  data: {
-    id: number;
-    attributes: T;
-  };
-}
-
-interface ListResponseModel<T> {
-  data: {
-    id: number;
-    attributes: T;
-  }[];
 }
 
 interface ProductFragrance {
