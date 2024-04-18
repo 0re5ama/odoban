@@ -44,6 +44,7 @@ import { InputTextAreaComponent } from './form/input-text-area/input-text-area.c
 import { InputTextareaModule } from 'primeng/inputtextarea';
 import { ImageComponent } from './image/image.component';
 import { TabCardComponent } from './tab-card/tab-card.component';
+import { HelpfulTipsAndTricksComponent } from './helpful-tips-and-tricks/helpful-tips-and-tricks.component';
 
 @NgModule({
   imports: [
@@ -95,6 +96,7 @@ import { TabCardComponent } from './tab-card/tab-card.component';
     InputTextComponent,
     InputTextAreaComponent,
     TabCardComponent,
+    HelpfulTipsAndTricksComponent,
   ],
   exports: [
     SearchBarComponent,
@@ -125,6 +127,7 @@ import { TabCardComponent } from './tab-card/tab-card.component';
     InputTextComponent,
     InputTextAreaComponent,
     TabCardComponent,
+    HelpfulTipsAndTricksComponent,
   ],
 })
 export class OdobanUiLibraryModule {}
