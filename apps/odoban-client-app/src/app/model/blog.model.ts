@@ -13,10 +13,10 @@ export interface FetchPostCategoryResponseModel {
 
 export interface PostCategoryResponseModel {
   id: number;
-  attributes: PostCategoryModel;
+  attributes: PostCategory;
 }
 
-export interface PostCategoryModel {
+export interface PostCategory {
   name: string;
   createdAt: string;
   updatedAt: string;
@@ -32,5 +32,5 @@ export interface Post {
   updatedAt: string;
   publishedAt: string;
   coverImage: ImageModel;
-  categories: ListResponseModel<BaseResponseModel<PostCategoryModel>>;
+  categories: ListResponseModel<BaseResponseModel<PostCategory>>;
 }

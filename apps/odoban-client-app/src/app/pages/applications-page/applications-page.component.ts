@@ -17,7 +17,7 @@ import { ApplicationPageState } from '../../store/application-page/application-p
 import { ApplicationPage } from '../../model/application-page.model';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
-import { PostCategoryModel } from '../../model/blog.model';
+import { PostCategory } from '../../model/blog.model';
 
 @Component({
   selector: 'odoban-web-experience-applications-page',
@@ -164,5 +164,5 @@ export class ApplicationsPageComponent {
     this.router.navigate(['applications', id]);
   };
 
-  cardDataList = [] as PostCategoryModel[];
+  cardDataList = [] as PostCategory[];
 }
