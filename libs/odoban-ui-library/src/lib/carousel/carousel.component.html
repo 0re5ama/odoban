@@ -1,9 +1,6 @@
 <div *ngIf="carouselOptions.carouselOption === CarouselOption.PRODUCT_CARD" class="owe-carousel">
-  <p-carousel [value]="carouselOptions.cards ? carouselOptions.cards : []"
-              [numVisible]="5"
-              [numScroll]="1"
-              [circular]="false"
-              [responsiveOptions]="responsiveOptions">
+  <p-carousel [value]="carouselOptions.cards ? carouselOptions.cards : []" [numVisible]="5" [numScroll]="1"
+    [circular]="false" [responsiveOptions]="responsiveOptions">
     <ng-template let-product pTemplate="item">
       <owe-product-card [productCard]="product"></owe-product-card>
     </ng-template>
@@ -11,11 +8,8 @@
 </div>
 
 <div *ngIf="carouselOptions.carouselOption === CarouselOption.IMAGE_CARD" class="owe-carousel">
-  <p-carousel [value]="carouselOptions.images ? carouselOptions.images : []"
-              [numVisible]="5"
-              [numScroll]="1"
-              [circular]="false"
-              [responsiveOptions]="responsiveOptions">
+  <p-carousel [value]="carouselOptions.images ? carouselOptions.images : []" [numVisible]="5" [numScroll]="1"
+    [circular]="true" [responsiveOptions]="responsiveOptions" [autoplayInterval]="3000">
     <ng-template let-product pTemplate="item">
       <owe-image-card [imageCard]="product"></owe-image-card>
     </ng-template>

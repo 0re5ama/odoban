@@ -2,10 +2,7 @@
   <odoban-web-experience-header></odoban-web-experience-header>
 </div>
 <div>
-  <odoban-web-experience-info-banner
-    [list]="false"
-    [infoBanner]="infoBannerContent"
-  >
+  <odoban-web-experience-info-banner [list]="false" [infoBanner]="infoBannerContent">
   </odoban-web-experience-info-banner>
 </div>
 <h3 class="pt-3 md:pt-4">Our Products</h3>
@@ -22,36 +19,36 @@
   <owe-tab-card [tabCardModel]="tabMenu"></owe-tab-card>
 </div>
 <div class="pt-6">
-  <owe-slider-menu-card
-    [sliderMenuCardModel]="sliderMenu"
-    [sliderFooter]="SliderFooter.Products"
-  >
+  <owe-slider-menu-card [sliderMenuCardModel]="sliderMenu" [sliderFooter]="SliderFooter.Products">
   </owe-slider-menu-card>
 </div>
 <div class="pt-6">
-  <owe-photo-banner
-    [imageUrl]="home.photoBannerImage.data.attributes.url"
-    [buttonText]="home.photoBannerButtonLabel"
-  ></owe-photo-banner>
+  <owe-photo-banner [imageUrl]="home.photoBannerImage.data.attributes.url"
+    [buttonText]="home.photoBannerButtonLabel"></owe-photo-banner>
 </div>
 <h3 class="pt-4 pl-0" style="text-align: center">{{ home.whereSoldTitle }}</h3>
 <div id="retailer-carousel" class="py-3 px-7">
-  <owe-carousel
-    [carouselOptions]="carouselImage"
-    autoplayInterval="3000"
-  ></owe-carousel>
+  <owe-carousel [carouselOptions]="carouselImage" autoplayInterval="3000"></owe-carousel>
+  <!-- <div class="marquee-carousel">
+
+    <div class="marquee">
+      <img *ngFor="let img of carouselImage.images" [src]="img.image" />
+    </div>
+    <div class="marquee marquee2">
+      <img *ngFor="let img of carouselImage.images" [src]="img.image" />
+    </div>
+
+  </div> -->
 </div>
 <div>
-  <odoban-web-experience-newsletter
-    [newsletter]="{
+  <odoban-web-experience-newsletter [newsletter]="{
   id: '12345',
   newsletterTitle: 'Get product updates, tips & tricks & more!',
   nameLabel: 'Name',
   emailLabel: 'Email Address',
   buttonLabel: 'Subscribe',
 }
-"
-  ></odoban-web-experience-newsletter>
+"></odoban-web-experience-newsletter>
 </div>
 <div class="pt-6">
   <odoban-web-experience-footer></odoban-web-experience-footer>
