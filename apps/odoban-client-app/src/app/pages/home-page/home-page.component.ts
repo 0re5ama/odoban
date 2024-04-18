@@ -9,7 +9,6 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { InfoBannerModel } from '../../shared/components/info-banner/info-banner.model';
 import { Select, Store } from '@ngxs/store';
-import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { Observable, combineLatest } from 'rxjs';
 import { Fragrance } from '../../model/fragrance.model';
@@ -65,10 +64,10 @@ export class HomePageComponent {
   // @ts-ignore
   @Select(CategoryState.categories) categories$: Observable<Category[]>;
   // @ts-ignore
-  @Select(BlogState.posts) posts$: Observable<Post[]>;
+  @Select(BlogState.postCategories) postCategories$: Observable<PostCategory[]>;
 
   home = {} as Home;
-  posts = [] as Post[];
+  postCategories = [] as PostCategory[];
 
   readonly ImageSize = ImageSize;
   sliderMenu: SliderMenuCardComponentModel = {
@@ -86,12 +85,12 @@ export class HomePageComponent {
 
   initData() {
     this.store.dispatch(new HomeActions.FetchAll());
-    this.store.dispatch(new BlogActions.FetchAllPosts());
+    this.store.dispatch(new BlogActions.FetchAllCategories());
   }
 
   setData() {
-    this.posts$.subscribe((posts: Post[]) => {
-      this.posts = posts;
+    this.postCategories$.subscribe((postCategories: PostCategory[]) => {
+      this.postCategories = postCategories;
     });
 
     this.fragrances$.subscribe((fragrances: Fragrance[]) => {
@@ -114,16 +113,16 @@ export class HomePageComponent {
         buttonLabel: home.coupleCardButtonLabel,
         image: home.coupleCardImage,
       };
-      this.cardDataList = home.blog.postCategories.data.map(
+      this.cardDataList = home.blog?.postCategories.data.map(
         (x) => x.attributes
       );
 
-      this.carouselImage.images = home.retailers.data.map((ret) => ({
+      this.carouselImage.images = home.retailers?.data?.map((ret) => ({
         image: ret.attributes.logo.data.attributes.formats.thumbnail.url,
         title: ret.attributes.name,
       }));
 
-      const tabMenuItems: TabItem[] = home.blog.postCategories.data.map(
+      const tabMenuItems: TabItem[] = home.blog?.postCategories?.data?.map(
         (res) => {
           const tabMenuItem: TabItem = {
             id: res.id,

@@ -31,6 +31,7 @@ export interface PostCategoryResponseModel {
 }
 
 export interface PostCategory {
+  categoryId: number;
   name: string;
   createdAt: string;
   updatedAt: string;
@@ -39,6 +40,7 @@ export interface PostCategory {
 }
 
 export interface Post {
+  postId: number;
   title: string;
   content: string;
   slug: string;

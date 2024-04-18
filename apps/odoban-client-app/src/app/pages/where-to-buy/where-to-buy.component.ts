@@ -34,7 +34,6 @@ export class WhereToBuyComponent implements OnInit {
       this.whereToBuy = whereToBuy;
     });
     this.whereSolds$.subscribe((whereSolds: WhereSold[]) => {
-      console.log('something', whereSolds);
       this.whereSolds = whereSolds.filter((x) => x.logo.data);
     });
   }

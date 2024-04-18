@@ -11,10 +11,10 @@ export interface CategoryStateModel {
   categories: Category[];
 }
 
-const category_STATE_TOKEN = new StateToken<CategoryStateModel>('category');
+const CATEGORY_STATE_TOKEN = new StateToken<CategoryStateModel>('category');
 
 @State<CategoryStateModel>({
-  name: category_STATE_TOKEN,
+  name: CATEGORY_STATE_TOKEN,
   defaults: {
     categories: [],
   },

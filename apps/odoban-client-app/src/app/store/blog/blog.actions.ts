@@ -1,7 +1,7 @@
 export class FetchAllPosts {
-  static readonly type = '[Blog] Fetch All Posts';
+  static readonly type = '[Post] Fetch All';
 }
 
 export class FetchAllCategories {
-  static readonly type = '[Blog] Fetch All Categories';
+  static readonly type = '[PostCategory] Fetch All';
 }

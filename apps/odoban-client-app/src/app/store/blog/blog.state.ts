@@ -10,7 +10,7 @@ export interface BlogStateModel {
   posts: Post[];
 }
 
-const BLOG_STATE_TOKEN = new StateToken<BlogStateModel>('category');
+const BLOG_STATE_TOKEN = new StateToken<BlogStateModel>('blog');
 
 @State<BlogStateModel>({
   name: BLOG_STATE_TOKEN,
@@ -23,10 +23,12 @@ const BLOG_STATE_TOKEN = new StateToken<BlogStateModel>('category');
 export class BlogState {
   constructor(private blogService: BlogService) {}
 
+  @Selector([BlogState])
   static posts(state: BlogStateModel): Post[] {
     return state.posts;
   }
 
+  @Selector([BlogState])
   static postCategories(state: BlogStateModel): PostCategory[] {
     return state.postCategories;
   }
