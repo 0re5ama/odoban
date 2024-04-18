@@ -21,7 +21,7 @@ import { Home } from '../../model/home.model';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { CategoryState } from '../../store/category/category.state';
 import { InfoCoupleCardsComponentModel } from 'libs/odoban-ui-library/src/lib/info-couple-cards/info-couple-cards.component.model';
-import { PostCategory:w } from '../../model/blog.model';
+import { PostCategory } from '../../model/blog.model';
 import {
   TabCardComponentModel,
   TabItem,
