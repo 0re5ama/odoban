@@ -1,5 +1,5 @@
 import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
-import { ListResponseModel } from './response.model';
+import { BaseResponseModel, ListResponseModel } from './response.model';
 
 export interface BlogModel {
   id: number;
@@ -32,4 +32,5 @@ export interface Post {
   updatedAt: string;
   publishedAt: string;
   coverImage: ImageModel;
+  categories: ListResponseModel<BaseResponseModel<PostCategoryModel>>;
 }
