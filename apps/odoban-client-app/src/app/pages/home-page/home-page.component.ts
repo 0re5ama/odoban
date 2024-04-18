@@ -16,16 +16,18 @@ import { Fragrance } from '../../model/fragrance.model';
 import { DomSanitizer } from '@angular/platform-browser';
 
 import * as HomeActions from '../../store/home/home.actions';
+import * as BlogActions from '../../store/blog/blog.actions';
 import { HomeState } from '../../store/home/home.state';
 import { Home } from '../../model/home.model';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { CategoryState } from '../../store/category/category.state';
 import { InfoCoupleCardsComponentModel } from 'libs/odoban-ui-library/src/lib/info-couple-cards/info-couple-cards.component.model';
-import { PostCategory } from '../../model/blog.model';
+import { Post, PostCategory } from '../../model/blog.model';
 import {
   TabCardComponentModel,
   TabItem,
 } from 'libs/odoban-ui-library/src/lib/tab-card/tab-card.component.model';
+import { BlogState } from '../../store/blog/blog.state';
 
 @Component({
   standalone: false,
@@ -62,7 +64,12 @@ export class HomePageComponent {
   @Select(HomeState.home) home$: Observable<Home>;
   // @ts-ignore
   @Select(CategoryState.categories) categories$: Observable<Category[]>;
+  // @ts-ignore
+  @Select(BlogState.posts) posts$: Observable<Post[]>;
+
   home = {} as Home;
+  posts = [] as Post[];
+
   readonly ImageSize = ImageSize;
   sliderMenu: SliderMenuCardComponentModel = {
     menuItems: [],
@@ -79,9 +86,14 @@ export class HomePageComponent {
 
   initData() {
     this.store.dispatch(new HomeActions.FetchAll());
+    this.store.dispatch(new BlogActions.FetchAllPosts());
   }
 
   setData() {
+    this.posts$.subscribe((posts: Post[]) => {
+      this.posts = posts;
+    });
+
     this.fragrances$.subscribe((fragrances: Fragrance[]) => {
       this.setDataForFragrancesCard(fragrances);
     });

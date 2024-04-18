@@ -1,5 +1,4 @@
 import { Component, Input, ViewChild, ViewEncapsulation } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { TabMenu } from 'primeng/tabmenu';
 import { MenuItem } from 'primeng/api';
 import { ImageSize } from '../image/image.model';
@@ -13,7 +12,7 @@ import { TabCardComponentModel, TabItem } from './tab-card.component.model';
   encapsulation: ViewEncapsulation.None,
 })
 export class TabCardComponent {
-  @ViewChild(TabMenu) tabMenuRef!: TabMenu;
+  @ViewChild(TabMenu) tabMenuRef = {} as TabMenu;
 
   items: MenuItem[] = [];
   activeItem: MenuItem | undefined;
@@ -59,7 +58,7 @@ export class TabCardComponent {
      */
     setTimeout(() => {
       this.tabMenuRef.updateButtonState = () => {
-        const content = this.tabMenuRef.content?.nativeElement;
+        const content = this.tabMenuRef?.content?.nativeElement;
         const { scrollLeft, scrollWidth } = content;
         const width = DomHandler.getWidth(content);
 

@@ -23,6 +23,10 @@ const BLOG_STATE_TOKEN = new StateToken<BlogStateModel>('category');
 export class BlogState {
   constructor(private blogService: BlogService) {}
 
+  static posts(state: BlogStateModel): Post[] {
+    return state.posts;
+  }
+
   static postCategories(state: BlogStateModel): PostCategory[] {
     return state.postCategories;
   }

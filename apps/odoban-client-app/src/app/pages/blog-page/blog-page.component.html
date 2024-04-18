@@ -3,22 +3,31 @@
 <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
 
 <div class="owe-container">
-    <div class="blog-heading-wrap mt-3 md:mt-6">
-        <h2 class="text-center blog-title">Get OdoBan Tips & Tricks for Cleaning and Disinfecting Advice </h2>
-        <owe-search-bar></owe-search-bar>
-    </div>
-    <div class="blog-list py-4 md:py-7">
-        <odoban-web-experience-helpful-tips-and-tricks *ngFor="let card of cardDataList" [cardData]="card"
-            class="helpful-tips"></odoban-web-experience-helpful-tips-and-tricks>
-
-    </div>
-    <div class="px-0 md:px-4 mt-3 md:mt-0 flex justify-content-center">
-        <p-paginator (onPageChange)="onPageChange" [first]="first" [rows]="rows" [totalRecords]="120"
-            [rowsPerPageOptions]="[10, 20, 30]" [showFirstLastIcon]="false"></p-paginator>
-    </div>
+  <div class="blog-heading-wrap mt-3 md:mt-6">
+    <h2 class="text-center blog-title">
+      Get OdoBan Tips & Tricks for Cleaning and Disinfecting Advice
+    </h2>
+    <owe-search-bar></owe-search-bar>
+  </div>
+  <div class="blog-list py-4 md:py-7">
+    <odoban-web-experience-helpful-tips-and-tricks
+      *ngFor="let card of cardDataList"
+      [cardData]="card"
+      class="helpful-tips"
+    ></odoban-web-experience-helpful-tips-and-tricks>
+  </div>
+  <div class="px-0 md:px-4 mt-3 md:mt-0 flex justify-content-center">
+    <p-paginator
+      (onPageChange)="(onPageChange)"
+      [first]="first"
+      [rows]="rows"
+      [totalRecords]="120"
+      [rowsPerPageOptions]="[10, 20, 30]"
+      [showFirstLastIcon]="false"
+    ></p-paginator>
+  </div>
 </div>
 
-
 <div class="pt-6">
-    <odoban-web-experience-footer></odoban-web-experience-footer>
+  <odoban-web-experience-footer></odoban-web-experience-footer>
 </div>
