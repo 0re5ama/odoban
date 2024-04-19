@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
@@ -9,101 +9,42 @@ import {
 } from '@odoban-web-experience/odoban-ui-library';
 import { InfoBannerModel } from '../../shared/components/info-banner/info-banner.model';
 import { Select, Store } from '@ngxs/store';
-import * as FragranceActions from '../../store/fragrance/fragrance.actions';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { Observable, combineLatest } from 'rxjs';
 import { Fragrance } from '../../model/fragrance.model';
 import { DomSanitizer } from '@angular/platform-browser';
 
 import * as HomeActions from '../../store/home/home.actions';
+import * as BlogActions from '../../store/blog/blog.actions';
 import { HomeState } from '../../store/home/home.state';
 import { Home } from '../../model/home.model';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { CategoryState } from '../../store/category/category.state';
 import { InfoCoupleCardsComponentModel } from 'libs/odoban-ui-library/src/lib/info-couple-cards/info-couple-cards.component.model';
-import { PostCategoryModel } from '../../model/blog.model';
+import { Post, PostCategory } from '../../model/blog.model';
 import {
   TabCardComponentModel,
   TabItem,
 } from 'libs/odoban-ui-library/src/lib/tab-card/tab-card.component.model';
+import { BlogState } from '../../store/blog/blog.state';
 
 @Component({
   standalone: false,
   selector: 'odoban-web-experience-home-page',
   templateUrl: './home-page.component.html',
   styleUrls: ['./home-page.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class HomePageComponent {
   readonly SliderFooter = SliderFooter;
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
 
   carouselImage: CarouselComponentModel = {
     carouselOption: CarouselOption.IMAGE_CARD,
-    images: [
-      {
-        image: 'assets/walmart.png',
-      },
-      {
-        image: 'assets/home-depot.png',
-      },
-      {
-        image: 'assets/sams-club.png',
-      },
-      {
-        image: 'assets/ace-hardware.png',
-      },
-      {
-        image: 'assets/dollar-general.png',
-      },
-    ],
+    images: [],
   };
 
   titleTextCard: TitleTextCardComponentModel = {
@@ -122,7 +63,12 @@ export class HomePageComponent {
   @Select(HomeState.home) home$: Observable<Home>;
   // @ts-ignore
   @Select(CategoryState.categories) categories$: Observable<Category[]>;
+  // @ts-ignore
+  @Select(BlogState.postCategories) postCategories$: Observable<PostCategory[]>;
+
   home = {} as Home;
+  postCategories = [] as PostCategory[];
+
   readonly ImageSize = ImageSize;
   sliderMenu: SliderMenuCardComponentModel = {
     menuItems: [],
@@ -139,9 +85,14 @@ export class HomePageComponent {
 
   initData() {
     this.store.dispatch(new HomeActions.FetchAll());
+    this.store.dispatch(new BlogActions.FetchAllCategories());
   }
 
   setData() {
+    this.postCategories$.subscribe((postCategories: PostCategory[]) => {
+      this.postCategories = postCategories;
+    });
+
     this.fragrances$.subscribe((fragrances: Fragrance[]) => {
       this.setDataForFragrancesCard(fragrances);
     });
@@ -162,9 +113,31 @@ export class HomePageComponent {
         buttonLabel: home.coupleCardButtonLabel,
         image: home.coupleCardImage,
       };
-      this.cardDataList = home.blog.postCategories.data.map(
+      this.cardDataList = home.blog?.postCategories.data.map(
         (x) => x.attributes
       );
+
+      this.carouselImage.images = home.retailers?.data?.map((ret) => ({
+        image: ret.attributes.logo.data.attributes.formats.thumbnail.url,
+        title: ret.attributes.name,
+      }));
+
+      const tabMenuItems: TabItem[] = home.blog?.postCategories?.data?.map(
+        (res) => {
+          const tabMenuItem: TabItem = {
+            id: res.id,
+            label: res.attributes?.name,
+            description: '',
+            blogs: [],
+          };
+          return tabMenuItem;
+        }
+      );
+
+      this.tabMenu = {
+        menuItems: tabMenuItems ?? [],
+        blogListTitle: 'Available Products',
+      };
     });
   }
 
@@ -192,34 +165,9 @@ export class HomePageComponent {
       }
     );
 
-    const tabMenuItems: TabItem[] = fragrances.map((fragrance: Fragrance) => {
-      const tabMenuItem: TabItem = {
-        id: fragrance.fragranceId,
-        label: fragrance.name,
-        description: this.sanitizer.bypassSecurityTrustHtml(
-          fragrance.description ?? ''
-        ),
-        blogs: fragrance.products.data.map((product) => {
-          return {
-            blogId: product.id,
-            blogImage:
-              product.attributes.productImage.data.attributes.formats.thumbnail
-                .url,
-            blogTitle: product.attributes.title,
-          };
-        }),
-      };
-      return tabMenuItem;
-    });
-
     this.sliderMenu = {
       menuItems: sliderMenuItems ?? [],
       productListTitle: 'Available Products',
-    };
-
-    this.tabMenu = {
-      menuItems: tabMenuItems ?? [],
-      blogListTitle: 'Available Products',
     };
   }
 
@@ -250,5 +198,5 @@ export class HomePageComponent {
       }
     );
   }
-  cardDataList = [] as PostCategoryModel[];
+  cardDataList = [] as PostCategory[];
 }

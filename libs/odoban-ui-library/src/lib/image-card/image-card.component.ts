@@ -10,10 +10,9 @@ import { ImageCardModel } from './image-card-model';
   encapsulation: ViewEncapsulation.None,
 })
 export class ImageCardComponent {
-  @Input() imageCard: ImageCardModel =
-    {} as ImageCardModel;
+  @Input() imageCard: ImageCardModel = {} as ImageCardModel;
 
   onClick() {
-    console.log(this.imageCard.image);
+    // console.log(this.imageCard.image);
   }
 }

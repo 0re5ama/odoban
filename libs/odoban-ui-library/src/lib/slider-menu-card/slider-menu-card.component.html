@@ -28,7 +28,7 @@
               </p>
             </div>
             <div class="flex">
-              <div class="flex flex-row">
+              <div class="flex flex-row align-items-center ">
                 <div class="circular-div" *ngFor="let product of activeSlideMenuItem.products">
                   <a [routerLink]="'/products/' + product.productId">
                     <img [src]="product.productImage" alt="Product Image" />

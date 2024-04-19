@@ -1,5 +1,5 @@
-<div class="flex flex-row align-items: stretch flex-wrap owe-info-couple-cards">
-  <div class="flex flex-1 align-items-center justify-content-center couple-card__info">
+<div class="flex flex-column md:flex-row  flex-wrap owe-info-couple-cards couple-card">
+  <div class="flex align-items-center justify-content-center couple-card__info">
     <p-card [header]="card.title">
       <div class="m-0" [innerHTML]="card.description"></div>
       <ng-template pTemplate="footer">
@@ -7,7 +7,7 @@
       </ng-template>
     </p-card>
   </div>
-  <div class="flex flex-1 align-items-center justify-content-center couple-card couple-card__img">
+  <div class="flex align-items-center justify-content-center  couple-card__img">
     <p-card>
       <ng-template pTemplate="content">
         <owe-image [image]="card.image" [imageSize]="ImageSize.small"></owe-image>

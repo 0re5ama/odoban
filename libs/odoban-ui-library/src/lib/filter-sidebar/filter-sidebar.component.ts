@@ -1,6 +1,4 @@
 import { Component, ViewEncapsulation } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { AccordionComponentModel } from '../accordion/accordion.component.model';
 import { FilterGroupModel } from './filter-sidebar.component.model';
 
 @Component({

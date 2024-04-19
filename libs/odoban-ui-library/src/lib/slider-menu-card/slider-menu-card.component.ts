@@ -1,7 +1,7 @@
 import { Component, Input, ViewChild, ViewEncapsulation } from '@angular/core';
 import { MenuItem } from 'primeng/api';
 import {
-    SliderFooter,
+  SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
 } from './slider-menu-card.component.model';

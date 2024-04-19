@@ -57,7 +57,7 @@ export class NewsletterComponent implements OnInit {
         };
         // Call the signup (or similar) method to handle the form submission
         this.subscribe(formData);
-        console.log(formData)
+        // console.log(formData)
       });
     }
   }

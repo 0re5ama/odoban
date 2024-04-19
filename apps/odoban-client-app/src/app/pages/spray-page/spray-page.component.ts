@@ -85,8 +85,6 @@ export class SprayPageComponent {
       mobileDescription: currCat.pageBannerDescription,
     };
 
-    console.log('bannner', currCat, this.infoBannerContent);
-
     if (!this.category.products?.data)
       this.category.products = { id: 0, data: [] };
 

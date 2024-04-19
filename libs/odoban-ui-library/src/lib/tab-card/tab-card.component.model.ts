@@ -1,5 +1,4 @@
 import { SafeHtml } from '@angular/platform-browser';
-import { ImageModel } from '../image/image.model';
 
 export interface TabCardComponentModel {
   menuItems: TabItem[];

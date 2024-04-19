@@ -28,7 +28,6 @@ export class OdoShowPageComponent {
 
   setData() {
     this.odoShow$.subscribe((odoShow: OdoShow) => {
-      console.log('change', odoShow);
       this.odoShow = odoShow;
       this.videoIds = [
         odoShow.mediaLinks.media1Id,

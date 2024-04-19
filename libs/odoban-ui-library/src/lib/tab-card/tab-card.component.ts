@@ -1,10 +1,20 @@
-import { Component, Input, ViewChild, ViewEncapsulation } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import {
+  Component,
+  Input,
+  OnChanges,
+  SimpleChanges,
+  ViewChild,
+  ViewEncapsulation,
+} from '@angular/core';
 import { TabMenu } from 'primeng/tabmenu';
 import { MenuItem } from 'primeng/api';
 import { ImageSize } from '../image/image.model';
 import { DomHandler } from 'primeng/dom';
 import { TabCardComponentModel, TabItem } from './tab-card.component.model';
+import {
+  Post,
+  PostCategory,
+} from '../helpful-tips-and-tricks/helpful-tips-and-tricks.component.model';
 
 @Component({
   selector: 'owe-tab-card',
@@ -12,13 +22,21 @@ import { TabCardComponentModel, TabItem } from './tab-card.component.model';
   styleUrl: './tab-card.component.scss',
   encapsulation: ViewEncapsulation.None,
 })
-export class TabCardComponent {
-  @ViewChild(TabMenu) tabMenuRef!: TabMenu;
+export class TabCardComponent implements OnChanges {
+  @ViewChild(TabMenu) tabMenuRef = {} as TabMenu;
 
   items: MenuItem[] = [];
   activeItem: MenuItem | undefined;
 
+  activeIndex = 0;
+  cards = [] as {
+    description: string;
+    imageUrl: string;
+  }[];
+
   readonly ImageSize = ImageSize;
+
+  @Input() postCategories = [] as PostCategory[];
 
   _tabCardModel: TabCardComponentModel = {
     menuItems: [],
@@ -30,6 +48,14 @@ export class TabCardComponent {
     if (_tabCardModel.menuItems.length > 0) {
       this.setMenu();
     }
+  }
+
+  ngOnChanges() {
+    if (!this.postCategories) return;
+    this.cards = this.postCategories[this.activeIndex].posts.data.map((x) => ({
+      description: x.attributes.title,
+      imageUrl: x.attributes.coverImage.data.attributes.formats.small.url,
+    }));
   }
 
   menuItemChanged(item: MenuItem) {
@@ -59,7 +85,7 @@ export class TabCardComponent {
      */
     setTimeout(() => {
       this.tabMenuRef.updateButtonState = () => {
-        const content = this.tabMenuRef.content?.nativeElement;
+        const content = this.tabMenuRef?.content?.nativeElement;
         const { scrollLeft, scrollWidth } = content;
         const width = DomHandler.getWidth(content);
 

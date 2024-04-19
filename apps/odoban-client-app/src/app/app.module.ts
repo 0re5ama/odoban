@@ -72,7 +72,9 @@ import { ProductHomePageState } from './store/product-home-page/product-home-pag
 import { CategoryPageState } from './store/category-page/category-page.state';
 import { FooterState } from './store/footer/footer.state';
 import { HeaderState } from './store/header/header.state';
+import { ProductState } from './store/product/product.state';
 import { HomeState } from './store/home/home.state';
+import { BlogState } from './store/blog/blog.state';
 
 @NgModule({
   declarations: [
@@ -124,6 +126,7 @@ import { HomeState } from './store/home/home.state';
         FragranceState,
         CategoryState,
         ApplicationState,
+        ProductState,
         ContactState,
         CommunityState,
         ProductHomePageState,
@@ -146,6 +149,7 @@ import { HomeState } from './store/home/home.state';
         TypeState,
         ProductBenefitState,
         HomeState,
+        BlogState,
       ],
       {
         developmentMode: !environment.production,

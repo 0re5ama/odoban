@@ -1,5 +1,5 @@
 import { Component, Input } from '@angular/core';
-import { PostCategoryModel } from '../../../model/blog.model';
+import { PostCategory } from '../../../model/blog.model';
 
 @Component({
   selector: 'odoban-web-experience-helpful-tips',
@@ -7,5 +7,5 @@ import { PostCategoryModel } from '../../../model/blog.model';
   styleUrl: './helpful-tips.component.scss',
 })
 export class HelpfulTipsComponent {
-  @Input() cardData = {} as PostCategoryModel;
+  @Input() cardData = {} as PostCategory;
 }
