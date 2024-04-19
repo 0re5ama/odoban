@@ -19,6 +19,15 @@ import { ScentLandingState } from './scent-landing/scent-landing.state';
 import { LabelState } from './label/label.state';
 import { TypeState } from './type/type.state';
 import { ProductBenefitState } from './product-benefit/product-benefit.state';
+import { CategoryState } from './category/category.state';
+import { ProductState } from './product/product.state';
+import { ProductHomePageState } from './product-home-page/product-home-page.state';
+import { ApplicationLandingState } from './application-landing/application-landing.state';
+import { BlogPageState } from './blog-page/blog-page.state';
+import { CategoryPageState } from './category-page/category-page.state';
+import { HeaderState } from './header/header.state';
+import { HomeState } from './home/home.state';
+import { BlogState } from './blog/blog.state';
 
 interface AppStateModel {
   loading: boolean;
@@ -33,24 +42,33 @@ const APP_STATE_TOKEN = new StateToken<AppStateModel>('app');
   },
   children: [
     FragranceState,
+    CategoryState,
+    ApplicationState,
+    ProductState,
     ContactState,
     CommunityState,
+    ProductHomePageState,
     OdoBanditState,
     OdoShowState,
+    ScentLandingState,
+    ApplicationLandingState,
     ScentState,
+    ApplicationPageState,
+    BlogPageState,
+    CategoryPageState,
     FAQState,
-    FooterState,
     AboutState,
     WhereToBuyState,
+    HeaderState,
+    FooterState,
     WhereSoldState,
     ExclusionState,
     SortState,
-    ApplicationState,
-    ApplicationPageState,
-    ScentLandingState,
     LabelState,
     TypeState,
     ProductBenefitState,
+    HomeState,
+    BlogState,
   ],
 })
 @Injectable()

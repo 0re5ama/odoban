@@ -13,7 +13,8 @@ export class FooterService {
     const params = new HttpParams()
       .set('populate[footerMainLogo]', '*')
       .set('populate[footerLogos][populate]', '*')
-      .set('populate[menuItems][populate]', '*');
+      .set('populate[menuItems][populate]', '*')
+      .set('populate[otherLinks]', '*');
     return this.http.get<FetchFooterResponseModel>(APIConstants.fetchFooterUrl, {params});
   }
 }
