@@ -29,10 +29,7 @@ export class TabCardComponent implements OnChanges {
   activeItem: MenuItem | undefined;
 
   activeIndex = 0;
-  cards = [] as {
-    description: string;
-    imageUrl: string;
-  }[];
+  cards = [] as Post[];
 
   readonly ImageSize = ImageSize;
 
@@ -52,10 +49,9 @@ export class TabCardComponent implements OnChanges {
 
   ngOnChanges() {
     if (!this.postCategories) return;
-    this.cards = this.postCategories[this.activeIndex].posts.data.map((x) => ({
-      description: x.attributes.title,
-      imageUrl: x.attributes.coverImage.data.attributes.formats.small.url,
-    }));
+    this.cards = this.postCategories[this.activeIndex].posts.data.map(
+      (x) => x.attributes
+    );
   }
 
   menuItemChanged(item: MenuItem) {

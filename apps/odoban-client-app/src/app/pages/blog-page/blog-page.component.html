@@ -1,20 +1,22 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 
-<odoban-web-experience-header-banner></odoban-web-experience-header-banner>
+<odoban-web-experience-header-banner
+  [image]="blogPage.headerBannerImage"
+></odoban-web-experience-header-banner>
 
 <div class="owe-container">
   <div class="blog-heading-wrap mt-3 md:mt-6">
     <h2 class="text-center blog-title">
-      Get OdoBan Tips & Tricks for Cleaning and Disinfecting Advice
+      {{ blogPage.title }}
     </h2>
-    <owe-search-bar></owe-search-bar>
+    <owe-search-bar [placeholder]="blogPage.searchBarLabel"></owe-search-bar>
   </div>
   <div class="blog-list py-4 md:py-7">
-    <odoban-web-experience-helpful-tips-and-tricks
-      *ngFor="let card of cardDataList"
-      [cardData]="card"
+    <owe-helpful-tips-and-tricks
+      *ngFor="let post of posts"
+      [post]="post"
       class="helpful-tips"
-    ></odoban-web-experience-helpful-tips-and-tricks>
+    ></owe-helpful-tips-and-tricks>
   </div>
   <div class="px-0 md:px-4 mt-3 md:mt-0 flex justify-content-center">
     <p-paginator
