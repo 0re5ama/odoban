@@ -1,10 +1,7 @@
 <div class="tab-card-container" *ngIf="items.length > 0">
-  <p-tabMenu
-    [scrollable]="true"
-    [model]="items"
-    [activeItem]="activeItem"
-    (activeItemChange)="menuItemChanged($event)"
-  >
+  <p-tabMenu [scrollable]="true" [model]="items" [activeItem]="activeItem" (activeItemChange)="menuItemChanged($event)">
   </p-tabMenu>
 </div>
-<owe-helpful-tips-and-tricks *ngFor="let card of cards" [cardData]="card" />
+<div class="home-blog-list px-4">
+  <owe-helpful-tips-and-tricks *ngFor="let card of cards" [cardData]="card" />
+</div>
