@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
 import { FetchOdoBanditResponseModel } from '../model/odobandit.model';
 
@@ -10,8 +10,9 @@ export class OdoBanditService {
   constructor(private http: HttpClient) {}
 
   fetchOdoBandit() {
+    const params = new HttpParams().set('populate', '*');
     return this.http.get<FetchOdoBanditResponseModel>(
-      APIConstants.fetchFanPageUrl
+      APIConstants.fetchFanPageUrl, {params}
     );
   }
 }

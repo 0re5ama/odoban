@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
 import { FetchHomeResponseModel } from '../model/home.model';
 
@@ -10,6 +10,13 @@ export class HomeService {
   constructor(private http: HttpClient) {}
 
   fetchHome() {
-    return this.http.get<FetchHomeResponseModel>(APIConstants.fetchHomePageUrl);
+    const params = new HttpParams()
+      .set('populate[headerBannerImage]', '*')
+      .set('populate[productSlider][populate]', '*')
+      .set('populate[coupleCardImage]', '*')
+      .set('populate[photoBannerImage]', '*')
+      .set('populate[blog][populate]', '*')
+      .set('populate[retailers][populate]', 'logo');
+    return this.http.get<FetchHomeResponseModel>(APIConstants.fetchHomePageUrl, {params});
   }
 }

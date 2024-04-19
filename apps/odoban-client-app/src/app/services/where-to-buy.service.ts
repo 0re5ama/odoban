@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
 import { FetchWhereToBuyResponseModel } from '../model/where-to-buy.model';
 
@@ -10,8 +10,9 @@ export class WhereToBuyService {
   constructor(private http: HttpClient) {}
 
   fetchWhereToBuy() {
+    const params = new HttpParams().set('populate', '*');
     return this.http.get<FetchWhereToBuyResponseModel>(
-      APIConstants.fetchWhereSoldPageUrl
+      APIConstants.fetchWhereSoldPageUrl, {params}
     );
   }
 }

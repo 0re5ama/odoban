@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import {FetchLabelsResponseModel} from '../model/label.model';
 import {APIConstants} from '../constants/api.const';
 
@@ -10,8 +10,9 @@ export class LabelService {
   constructor(private http: HttpClient) {}
 
   fetchLabels() {
+    const params = new HttpParams().set('populate[products][populate]', 'productImage');
     return this.http.get<FetchLabelsResponseModel>(
-      APIConstants.fetchLabelsUrl
+      APIConstants.fetchLabelsUrl, {params}
     );
   }
 }

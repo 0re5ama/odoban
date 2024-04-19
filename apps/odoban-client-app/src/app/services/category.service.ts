@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { FetchCategoriesResponseModel } from '../model/category.model';
 import { APIConstants } from '../constants/api.const';
 
@@ -10,8 +10,12 @@ export class CategoryService {
   constructor(private http: HttpClient) {}
 
   fetchCategories() {
+    const params = new HttpParams()
+      .set('populate[categoryImage]', '*')
+      .set('populate[products][populate]', 'productImage')
+      .set('populate[products][availableOptions][populate]', '*')
     return this.http.get<FetchCategoriesResponseModel>(
-      APIConstants.fetchMainCategoriesUrl
+      APIConstants.fetchMainCategoriesUrl, {params}
     );
   }
 }

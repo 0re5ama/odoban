@@ -1,7 +1,7 @@
 import { Injectable } from '@angular/core';
 import { ProductModel } from '../shared/models/product.model';
 import { ProductReviewModel } from '../shared/models/product-review-model';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
 import { FetchProductResponseModel } from '../model/product.model';
 
@@ -28,8 +28,9 @@ export class ProductService {
   }
 
   fetchProducts() {
+    const params = new HttpParams().set('populate', '*');
     return this.http.get<FetchProductResponseModel>(
-      APIConstants.fetchProductsUrl
+      APIConstants.fetchProductsUrl, {params}
     );
   }
 }
