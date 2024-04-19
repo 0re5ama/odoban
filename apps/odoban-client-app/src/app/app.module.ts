@@ -25,7 +25,6 @@ import { YoutubeSectionComponent } from './shared/components/youtube-section/you
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { WhereToBuyComponent } from './pages/where-to-buy/where-to-buy.component';
 import { SecondaryBannerComponent } from './shared/components/secondary-banner/secondary-banner.component';
-import { HelpfulTipsAndTricksComponent } from './shared/components/helpful-tips-and-tricks/helpful-tips-and-tricks.component';
 import { ProductHomePageComponent } from './pages/product-home-page/product-home-page.component';
 import { AppState } from './store/app.state';
 import { environment } from '../environments/environment';
@@ -75,6 +74,7 @@ import { HeaderState } from './store/header/header.state';
 import { ProductState } from './store/product/product.state';
 import { HomeState } from './store/home/home.state';
 import { BlogState } from './store/blog/blog.state';
+import { BlogPageState } from './store/blog-page/blog-page.state';
 
 @NgModule({
   declarations: [
@@ -88,7 +88,6 @@ import { BlogState } from './store/blog/blog.state';
     WhereToBuyComponent,
     SecondaryBannerComponent,
     ProductPageComponent,
-    HelpfulTipsAndTricksComponent,
     HelpfulTipsComponent,
     HeaderBannerComponent,
     CommunityPageComponent,
@@ -136,6 +135,7 @@ import { BlogState } from './store/blog/blog.state';
         ApplicationLandingState,
         ScentState,
         ApplicationPageState,
+        BlogPageState,
         CategoryPageState,
         FAQState,
         AboutState,

@@ -1,11 +1,11 @@
 <div class="card cardhelp">
-    <img [src]="cardData.imageUrl" alt="Card Image">
-    <div class="card-content">
-        <p>{{ cardData.description }}</p>
-        <div class="text-right">
-            <button class="tips__link">
-                <img src="/assets/arrow-right.svg" />
-            </button>
-        </div>
+  <owe-image [image]="post.coverImage" [imageSize]="ImageSize.small" />
+  <div class="card-content">
+    <p>{{ post.title }}</p>
+    <div class="text-right">
+      <button class="tips__link">
+        <img src="/assets/arrow-right.svg" />
+      </button>
     </div>
+  </div>
 </div>

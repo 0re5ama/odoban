@@ -7,4 +7,6 @@
   >
   </p-tabMenu>
 </div>
-<owe-helpful-tips-and-tricks *ngFor="let card of cards" [cardData]="card" />
+<div class="home-blog-list px-4">
+  <owe-helpful-tips-and-tricks *ngFor="let card of cards" [post]="card" />
+</div>
