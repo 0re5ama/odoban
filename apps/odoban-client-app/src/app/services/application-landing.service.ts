@@ -14,7 +14,7 @@ export class ApplicationLandingService {
       .set('populate[headerBannerImage]', '*')
       .set('populate[productSlider][populate]', '*');
     return this.http.get<FetchApplicationLandingResponseModel>(
-      APIConstants.fetchApplicationLandingPageUrl
+      APIConstants.fetchApplicationLandingPageUrl, {params}
     );
   }
 }
