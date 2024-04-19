@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
 import { FetchHeaderResponseModel } from '../model/header.model';
 
@@ -10,6 +10,7 @@ export class HeaderService {
   constructor(private http: HttpClient) {}
 
   fetchHeader() {
-    return this.http.get<FetchHeaderResponseModel>(APIConstants.fetchHeaderUrl);
+    const params = new HttpParams().set('populate[menuItems][populate][menuSubItems][populate]', '*');
+    return this.http.get<FetchHeaderResponseModel>(APIConstants.fetchHeaderUrl, {params});
   }
 }

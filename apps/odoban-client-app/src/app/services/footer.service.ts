@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { HttpClient, HttpParams } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
 import { FetchFooterResponseModel } from '../model/footer.model';
 
@@ -10,6 +10,10 @@ export class FooterService {
   constructor(private http: HttpClient) {}
 
   fetchFooter() {
-    return this.http.get<FetchFooterResponseModel>(APIConstants.fetchFooterUrl);
+    const params = new HttpParams()
+      .set('populate[footerMainLogo]', '*')
+      .set('populate[footerLogos][populate]', '*')
+      .set('populate[menuItems][populate]', '*');
+    return this.http.get<FetchFooterResponseModel>(APIConstants.fetchFooterUrl, {params});
   }
 }
