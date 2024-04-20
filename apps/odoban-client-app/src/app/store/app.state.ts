@@ -28,6 +28,7 @@ import { CategoryPageState } from './category-page/category-page.state';
 import { HeaderState } from './header/header.state';
 import { HomeState } from './home/home.state';
 import { BlogState } from './blog/blog.state';
+import { FaqState } from './faq/faq.state';
 
 interface AppStateModel {
   loading: boolean;
@@ -69,6 +70,7 @@ const APP_STATE_TOKEN = new StateToken<AppStateModel>('app');
     ProductBenefitState,
     HomeState,
     BlogState,
+    FaqState,
   ],
 })
 @Injectable()
