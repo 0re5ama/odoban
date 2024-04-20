@@ -9,13 +9,13 @@
       "menuItems": [
         {
           "id": 33,
-          "menuItemURL": "http://localhost:4200/product-home",
+          "menuItemURL": "/product-home",
           "menuItemLabel": "Products",
           "menuSubItems": [
             {
               "id": 1,
               "menuSubItemLabel": "All Products",
-              "menuSubItemURL": "http://localhost:4200/all-products",
+              "menuSubItemURL": "/all-products",
               "menuSubItemIcon": {
                 "data": {
                   "id": 1,
@@ -77,7 +77,7 @@
             {
               "id": 2,
               "menuSubItemLabel": "Sprays",
-              "menuSubItemURL": "http://localhost:4200/categories/sprays",
+              "menuSubItemURL": "/categories/sprays",
               "menuSubItemIcon": {
                 "data": {
                   "id": 6,
@@ -139,7 +139,7 @@
             {
               "id": 3,
               "menuSubItemLabel": "Gallons",
-              "menuSubItemURL": "http://localhost:4200/categories/gallons",
+              "menuSubItemURL": "/categories/gallons",
               "menuSubItemIcon": {
                 "data": {
                   "id": 3,
@@ -201,7 +201,7 @@
             {
               "id": 4,
               "menuSubItemLabel": "Odor Absorber",
-              "menuSubItemURL": "http://localhost:4200/categories/odor-absorbers",
+              "menuSubItemURL": "/categories/odor-absorbers",
               "menuSubItemIcon": {
                 "data": {
                   "id": 4,
@@ -263,7 +263,7 @@
             {
               "id": 5,
               "menuSubItemLabel": "Cleaners",
-              "menuSubItemURL": "http://localhost:4200/categories/cleaners",
+              "menuSubItemURL": "/categories/cleaners",
               "menuSubItemIcon": {
                 "data": {
                   "id": 2,
@@ -325,7 +325,7 @@
             {
               "id": 6,
               "menuSubItemLabel": "Speciality",
-              "menuSubItemURL": "http://localhost:4200/categories/speciality",
+              "menuSubItemURL": "/categories/speciality",
               "menuSubItemIcon": {
                 "data": {
                   "id": 5,
@@ -388,13 +388,13 @@
         },
         {
           "id": 34,
-          "menuItemURL": "http://localhost:4200/application-landing",
+          "menuItemURL": "/application-landing",
           "menuItemLabel": "Applications",
           "menuSubItems": [
             {
               "id": 7,
               "menuSubItemLabel": "Pet",
-              "menuSubItemURL": "http://localhost:4200/applications/6514245",
+              "menuSubItemURL": "/applications/6514245",
               "menuSubItemIcon": {
                 "data": {
                   "id": 801,
@@ -445,7 +445,7 @@
             {
               "id": 8,
               "menuSubItemLabel": "Bathroom",
-              "menuSubItemURL": "http://localhost:4200/applications/9035011",
+              "menuSubItemURL": "/applications/9035011",
               "menuSubItemIcon": {
                 "data": {
                   "id": 800,
@@ -496,7 +496,7 @@
             {
               "id": 9,
               "menuSubItemLabel": "Carpet",
-              "menuSubItemURL": "http://localhost:4200/applications/6519627",
+              "menuSubItemURL": "/applications/6519627",
               "menuSubItemIcon": {
                 "data": {
                   "id": 802,
@@ -547,7 +547,7 @@
             {
               "id": 10,
               "menuSubItemLabel": "Hard Floor",
-              "menuSubItemURL": "http://localhost:4200/applications/6514248",
+              "menuSubItemURL": "/applications/6514248",
               "menuSubItemIcon": {
                 "data": {
                   "id": 803,
@@ -598,7 +598,7 @@
             {
               "id": 11,
               "menuSubItemLabel": "Laundry",
-              "menuSubItemURL": "http://localhost:4200/applications/6514249",
+              "menuSubItemURL": "/applications/6514249",
               "menuSubItemIcon": {
                 "data": {
                   "id": 804,
@@ -690,13 +690,13 @@
         },
         {
           "id": 35,
-          "menuItemURL": "http://localhost:4200/scent-landing",
+          "menuItemURL": "/scent-landing",
           "menuItemLabel": "Scents",
           "menuSubItems": [
             {
               "id": 13,
               "menuSubItemLabel": "Eucalyptus",
-              "menuSubItemURL": "http://localhost:4200/scents/4909734",
+              "menuSubItemURL": "/scents/4909734",
               "menuSubItemIcon": {
                 "data": {
                   "id": 10,
@@ -769,7 +769,7 @@
             {
               "id": 14,
               "menuSubItemLabel": "Fresh Linen",
-              "menuSubItemURL": "http://localhost:4200/scents/4909743",
+              "menuSubItemURL": "/scents/4909743",
               "menuSubItemIcon": {
                 "data": {
                   "id": 14,
@@ -842,7 +842,7 @@
             {
               "id": 15,
               "menuSubItemLabel": "Lavender",
-              "menuSubItemURL": "http://localhost:4200/scents/4909735",
+              "menuSubItemURL": "/scents/4909735",
               "menuSubItemIcon": {
                 "data": {
                   "id": 12,
@@ -915,7 +915,7 @@
             {
               "id": 16,
               "menuSubItemLabel": "Citrus",
-              "menuSubItemURL": "http://localhost:4200/scents/4909733",
+              "menuSubItemURL": "/scents/4909733",
               "menuSubItemIcon": {
                 "data": {
                   "id": 15,
@@ -988,7 +988,7 @@
             {
               "id": 17,
               "menuSubItemLabel": "Cotton Breeze",
-              "menuSubItemURL": "http://localhost:4200/scents/4909737",
+              "menuSubItemURL": "/scents/4909737",
               "menuSubItemIcon": {
                 "data": {
                   "id": 18,
@@ -1061,7 +1061,7 @@
             {
               "id": 18,
               "menuSubItemLabel": "More Scents",
-              "menuSubItemURL": "http://localhost:4200/scents/4909734",
+              "menuSubItemURL": "/scents/4909734",
               "menuSubItemIcon": {
                 "data": {
                   "id": 229,
@@ -1141,7 +1141,7 @@
             {
               "id": 19,
               "menuSubItemLabel": "Tips & Tricks",
-              "menuSubItemURL": "http://localhost:4200/blog",
+              "menuSubItemURL": "/blog",
               "menuSubItemIcon": {
                 "data": {
                   "id": 790,
@@ -1192,7 +1192,7 @@
             {
               "id": 20,
               "menuSubItemLabel": "Community",
-              "menuSubItemURL": "http://localhost:4200/community",
+              "menuSubItemURL": "/community",
               "menuSubItemIcon": {
                 "data": {
                   "id": 792,
@@ -1243,7 +1243,7 @@
             {
               "id": 21,
               "menuSubItemLabel": "Our Story",
-              "menuSubItemURL": "http://localhost:4200/our-story",
+              "menuSubItemURL": "/our-story",
               "menuSubItemIcon": {
                 "data": {
                   "id": 791,
@@ -1294,7 +1294,7 @@
             {
               "id": 22,
               "menuSubItemLabel": "FAQs",
-              "menuSubItemURL": "http://localhost:4200/faq",
+              "menuSubItemURL": "/faq",
               "menuSubItemIcon": {
                 "data": {
                   "id": 793,
@@ -1345,7 +1345,7 @@
             {
               "id": 23,
               "menuSubItemLabel": "Contact Us",
-              "menuSubItemURL": "http://localhost:4200/contact-us",
+              "menuSubItemURL": "/contact-us",
               "menuSubItemIcon": {
                 "data": {
                   "id": 794,
@@ -1397,7 +1397,7 @@
         },
         {
           "id": 32,
-          "menuItemURL": "http://localhost:4200/where-to-buy",
+          "menuItemURL": "/where-to-buy",
           "menuItemLabel": "Where to Buy?",
           "menuSubItems": []
         }
