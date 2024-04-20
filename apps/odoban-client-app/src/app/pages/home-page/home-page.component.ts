@@ -106,11 +106,13 @@ export class HomePageComponent {
         bgColor: '#4CAF50',
         titleColor: '#368D42FF',
         descriptionColor: '#626262',
+        buttonLink: ['all-products'],
       };
       this.coupleCard = {
         title: home.coupleCardTitle,
         description: home.coupleCardDescription,
         buttonLabel: home.coupleCardButtonLabel,
+        buttonLink: ['our-story'],
         image: home.coupleCardImage,
       };
       this.cardDataList = home.blog?.postCategories.data.map(
@@ -184,6 +186,7 @@ export class HomePageComponent {
               ? home.productSlider.allProductsImage.data.attributes.formats
                   .thumbnail.url
               : '',
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -192,6 +195,7 @@ export class HomePageComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['spray', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;

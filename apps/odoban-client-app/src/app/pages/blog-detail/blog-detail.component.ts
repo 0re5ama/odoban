@@ -6,4 +6,6 @@ import { CommonModule } from '@angular/common';
   templateUrl: './blog-detail.component.html',
   styleUrl: './blog-detail.component.scss',
 })
-export class BlogDetailComponent {}
+export class BlogDetailComponent {
+
+}

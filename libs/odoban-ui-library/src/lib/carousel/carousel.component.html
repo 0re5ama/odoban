@@ -1,15 +1,34 @@
-<div *ngIf="carouselOptions.carouselOption === CarouselOption.PRODUCT_CARD" class="owe-carousel">
-  <p-carousel [value]="carouselOptions.cards ? carouselOptions.cards : []" [numVisible]="5" [numScroll]="1"
-    [circular]="false" [responsiveOptions]="responsiveOptions">
+<div
+  *ngIf="carouselOptions.carouselOption === CarouselOption.PRODUCT_CARD"
+  class="owe-carousel"
+>
+  <p-carousel
+    [value]="carouselOptions.cards ? carouselOptions.cards : []"
+    [numVisible]="5"
+    [numScroll]="1"
+    [circular]="false"
+    [responsiveOptions]="responsiveOptions"
+  >
     <ng-template let-product pTemplate="item">
-      <owe-product-card [productCard]="product"></owe-product-card>
+      <owe-product-card [productCard]="product"
+        (click)="onClickCard(product)"
+      ></owe-product-card>
     </ng-template>
   </p-carousel>
 </div>
 
-<div *ngIf="carouselOptions.carouselOption === CarouselOption.IMAGE_CARD" class="owe-carousel">
-  <p-carousel [value]="carouselOptions.images ? carouselOptions.images : []" [numVisible]="5" [numScroll]="1"
-    [circular]="true" [responsiveOptions]="responsiveOptions" [autoplayInterval]="3000">
+<div
+  *ngIf="carouselOptions.carouselOption === CarouselOption.IMAGE_CARD"
+  class="owe-carousel"
+>
+  <p-carousel
+    [value]="carouselOptions.images ? carouselOptions.images : []"
+    [numVisible]="5"
+    [numScroll]="1"
+    [circular]="true"
+    [responsiveOptions]="responsiveOptions"
+    [autoplayInterval]="3000"
+  >
     <ng-template let-product pTemplate="item">
       <owe-image-card [imageCard]="product"></owe-image-card>
     </ng-template>
