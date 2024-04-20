@@ -1,7 +1,6 @@
 import { Component, forwardRef, HostBinding, Input } from '@angular/core';
 import { NG_VALUE_ACCESSOR } from '@angular/forms';
 
-
 @Component({
   selector: 'owe-input-text-area',
   templateUrl: './input-text-area.component.html',
@@ -10,9 +9,9 @@ import { NG_VALUE_ACCESSOR } from '@angular/forms';
     {
       provide: NG_VALUE_ACCESSOR,
       useExisting: forwardRef(() => InputTextAreaComponent),
-      multi: true
-    }
-  ]
+      multi: true,
+    },
+  ],
 })
 export class InputTextAreaComponent {
   @Input() isTouched: boolean = false;
