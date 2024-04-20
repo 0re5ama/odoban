@@ -4,7 +4,7 @@
     "attributes": {
       "searchBarLabel": "Search For Products/Scents",
       "createdAt": "2024-04-08T22:52:55.798Z",
-      "updatedAt": "2024-04-12T18:44:55.036Z",
+      "updatedAt": "2024-04-20T19:16:44.087Z",
       "publishedAt": "2024-04-08T22:58:24.281Z",
       "menuItems": [
         {
@@ -13,71 +13,9 @@
           "menuItemLabel": "Products",
           "menuSubItems": [
             {
-              "id": 1,
-              "menuSubItemLabel": "All Products",
-              "menuSubItemURL": "/all-products",
-              "menuSubItemIcon": {
-                "data": {
-                  "id": 1,
-                  "attributes": {
-                    "name": "All Products.png",
-                    "alternativeText": null,
-                    "caption": null,
-                    "width": 748,
-                    "height": 828,
-                    "formats": {
-                      "thumbnail": {
-                        "name": "thumbnail_All Products.png",
-                        "hash": "thumbnail_All_Products_4f2e14f2a7",
-                        "ext": ".png",
-                        "mime": "image/png",
-                        "path": null,
-                        "width": 141,
-                        "height": 156,
-                        "size": 40.66,
-                        "url": "/uploads/thumbnail_All_Products_4f2e14f2a7.png"
-                      },
-                      "small": {
-                        "name": "small_All Products.png",
-                        "hash": "small_All_Products_4f2e14f2a7",
-                        "ext": ".png",
-                        "mime": "image/png",
-                        "path": null,
-                        "width": 452,
-                        "height": 500,
-                        "size": 292.34,
-                        "url": "/uploads/small_All_Products_4f2e14f2a7.png"
-                      },
-                      "medium": {
-                        "name": "medium_All Products.png",
-                        "hash": "medium_All_Products_4f2e14f2a7",
-                        "ext": ".png",
-                        "mime": "image/png",
-                        "path": null,
-                        "width": 678,
-                        "height": 750,
-                        "size": 582.44,
-                        "url": "/uploads/medium_All_Products_4f2e14f2a7.png"
-                      }
-                    },
-                    "hash": "All_Products_4f2e14f2a7",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 135.64,
-                    "url": "/uploads/All_Products_4f2e14f2a7.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2024-03-14T01:55:25.437Z",
-                    "updatedAt": "2024-04-08T22:52:42.241Z"
-                  }
-                }
-              }
-            },
-            {
               "id": 2,
               "menuSubItemLabel": "Sprays",
-              "menuSubItemURL": "/categories/sprays",
+              "menuSubItemURL": "/categories/9251012",
               "menuSubItemIcon": {
                 "data": {
                   "id": 6,
@@ -131,7 +69,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:06:31.080Z",
-                    "updatedAt": "2024-03-14T03:06:31.080Z"
+                    "updatedAt": "2024-03-14T03:06:31.080Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -139,7 +78,7 @@
             {
               "id": 3,
               "menuSubItemLabel": "Gallons",
-              "menuSubItemURL": "/categories/gallons",
+              "menuSubItemURL": "/categories/9251013",
               "menuSubItemIcon": {
                 "data": {
                   "id": 3,
@@ -193,7 +132,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:05:40.791Z",
-                    "updatedAt": "2024-03-14T03:05:40.791Z"
+                    "updatedAt": "2024-03-14T03:05:40.791Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -201,7 +141,7 @@
             {
               "id": 4,
               "menuSubItemLabel": "Odor Absorber",
-              "menuSubItemURL": "/categories/odor-absorbers",
+              "menuSubItemURL": "/categories/9251014",
               "menuSubItemIcon": {
                 "data": {
                   "id": 4,
@@ -255,7 +195,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:06:00.200Z",
-                    "updatedAt": "2024-03-14T03:06:00.200Z"
+                    "updatedAt": "2024-03-14T03:06:00.200Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -263,7 +204,7 @@
             {
               "id": 5,
               "menuSubItemLabel": "Cleaners",
-              "menuSubItemURL": "/categories/cleaners",
+              "menuSubItemURL": "/categories/9251015",
               "menuSubItemIcon": {
                 "data": {
                   "id": 2,
@@ -317,7 +258,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:05:23.019Z",
-                    "updatedAt": "2024-03-14T03:05:23.019Z"
+                    "updatedAt": "2024-03-14T03:05:23.019Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -325,7 +267,7 @@
             {
               "id": 6,
               "menuSubItemLabel": "Speciality",
-              "menuSubItemURL": "/categories/speciality",
+              "menuSubItemURL": "/categories/9251016",
               "menuSubItemIcon": {
                 "data": {
                   "id": 5,
@@ -379,7 +321,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:06:16.276Z",
-                    "updatedAt": "2024-03-14T03:06:16.276Z"
+                    "updatedAt": "2024-03-14T03:06:16.276Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -437,7 +380,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.860Z",
-                    "updatedAt": "2024-04-12T17:01:48.860Z"
+                    "updatedAt": "2024-04-12T17:01:48.860Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -488,7 +432,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.845Z",
-                    "updatedAt": "2024-04-12T17:01:48.845Z"
+                    "updatedAt": "2024-04-12T17:01:48.845Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -539,7 +484,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.886Z",
-                    "updatedAt": "2024-04-12T17:01:48.886Z"
+                    "updatedAt": "2024-04-12T17:01:48.886Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -590,7 +536,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.941Z",
-                    "updatedAt": "2024-04-12T17:01:48.941Z"
+                    "updatedAt": "2024-04-12T17:01:48.941Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -641,7 +588,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.975Z",
-                    "updatedAt": "2024-04-12T17:01:48.975Z"
+                    "updatedAt": "2024-04-12T17:01:48.975Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -649,7 +597,7 @@
             {
               "id": 12,
               "menuSubItemLabel": null,
-              "menuSubItemURL": null,
+              "menuSubItemURL": "/application-landing",
               "menuSubItemIcon": {
                 "data": {
                   "id": 789,
@@ -681,7 +629,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:54:32.888Z",
-                    "updatedAt": "2024-04-08T22:54:32.888Z"
+                    "updatedAt": "2024-04-08T22:54:32.888Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -690,7 +639,7 @@
         },
         {
           "id": 35,
-          "menuItemURL": "/scent-landing",
+          "menuItemURL": "http://localhost:4200/scent-landing",
           "menuItemLabel": "Scents",
           "menuSubItems": [
             {
@@ -761,7 +710,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:25:15.543Z",
-                    "updatedAt": "2024-03-14T03:25:15.543Z"
+                    "updatedAt": "2024-03-14T03:25:15.543Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -834,7 +784,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:28:23.956Z",
-                    "updatedAt": "2024-03-14T03:28:23.956Z"
+                    "updatedAt": "2024-03-14T03:28:23.956Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -907,7 +858,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:26:57.496Z",
-                    "updatedAt": "2024-03-14T03:26:57.496Z"
+                    "updatedAt": "2024-03-14T03:26:57.496Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -980,7 +932,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:32:13.115Z",
-                    "updatedAt": "2024-03-14T03:32:57.002Z"
+                    "updatedAt": "2024-03-14T03:32:57.002Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -1053,80 +1006,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:35:10.400Z",
-                    "updatedAt": "2024-03-14T03:35:10.400Z"
-                  }
-                }
-              }
-            },
-            {
-              "id": 18,
-              "menuSubItemLabel": "More Scents",
-              "menuSubItemURL": "/scents/4909734",
-              "menuSubItemIcon": {
-                "data": {
-                  "id": 229,
-                  "attributes": {
-                    "name": "No Added Fragrance.png",
-                    "alternativeText": null,
-                    "caption": null,
-                    "width": 1819,
-                    "height": 1729,
-                    "formats": {
-                      "thumbnail": {
-                        "name": "thumbnail_No Added Fragrance.png",
-                        "hash": "thumbnail_No_Added_Fragrance_998d76a121",
-                        "ext": ".png",
-                        "mime": "image/png",
-                        "path": null,
-                        "width": 164,
-                        "height": 156,
-                        "size": 16.45,
-                        "url": "/uploads/thumbnail_No_Added_Fragrance_998d76a121.png"
-                      },
-                      "medium": {
-                        "name": "medium_No Added Fragrance.png",
-                        "hash": "medium_No_Added_Fragrance_998d76a121",
-                        "ext": ".png",
-                        "mime": "image/png",
-                        "path": null,
-                        "width": 750,
-                        "height": 713,
-                        "size": 120.26,
-                        "url": "/uploads/medium_No_Added_Fragrance_998d76a121.png"
-                      },
-                      "small": {
-                        "name": "small_No Added Fragrance.png",
-                        "hash": "small_No_Added_Fragrance_998d76a121",
-                        "ext": ".png",
-                        "mime": "image/png",
-                        "path": null,
-                        "width": 500,
-                        "height": 475,
-                        "size": 68.81,
-                        "url": "/uploads/small_No_Added_Fragrance_998d76a121.png"
-                      },
-                      "large": {
-                        "name": "large_No Added Fragrance.png",
-                        "hash": "large_No_Added_Fragrance_998d76a121",
-                        "ext": ".png",
-                        "mime": "image/png",
-                        "path": null,
-                        "width": 1000,
-                        "height": 951,
-                        "size": 177.52,
-                        "url": "/uploads/large_No_Added_Fragrance_998d76a121.png"
-                      }
-                    },
-                    "hash": "No_Added_Fragrance_998d76a121",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 75.57,
-                    "url": "/uploads/No_Added_Fragrance_998d76a121.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2024-03-31T00:46:03.144Z",
-                    "updatedAt": "2024-03-31T00:46:03.144Z"
+                    "updatedAt": "2024-03-14T03:35:10.400Z",
+                    "isUrlSigned": false
                   }
                 }
               }
@@ -1139,7 +1020,7 @@
           "menuItemLabel": "Learn",
           "menuSubItems": [
             {
-              "id": 19,
+              "id": 46,
               "menuSubItemLabel": "Tips & Tricks",
               "menuSubItemURL": "/blog",
               "menuSubItemIcon": {
@@ -1184,13 +1065,14 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.506Z",
-                    "updatedAt": "2024-04-08T23:00:47.567Z"
+                    "updatedAt": "2024-04-08T23:00:47.567Z",
+                    "isUrlSigned": false
                   }
                 }
               }
             },
             {
-              "id": 20,
+              "id": 47,
               "menuSubItemLabel": "Community",
               "menuSubItemURL": "/community",
               "menuSubItemIcon": {
@@ -1235,13 +1117,14 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.527Z",
-                    "updatedAt": "2024-04-08T22:58:19.527Z"
+                    "updatedAt": "2024-04-08T22:58:19.527Z",
+                    "isUrlSigned": false
                   }
                 }
               }
             },
             {
-              "id": 21,
+              "id": 48,
               "menuSubItemLabel": "Our Story",
               "menuSubItemURL": "/our-story",
               "menuSubItemIcon": {
@@ -1286,13 +1169,14 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.518Z",
-                    "updatedAt": "2024-04-08T22:58:19.518Z"
+                    "updatedAt": "2024-04-08T22:58:19.518Z",
+                    "isUrlSigned": false
                   }
                 }
               }
             },
             {
-              "id": 22,
+              "id": 49,
               "menuSubItemLabel": "FAQs",
               "menuSubItemURL": "/faq",
               "menuSubItemIcon": {
@@ -1337,13 +1221,14 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.562Z",
-                    "updatedAt": "2024-04-08T22:58:19.562Z"
+                    "updatedAt": "2024-04-08T22:58:19.562Z",
+                    "isUrlSigned": false
                   }
                 }
               }
             },
             {
-              "id": 23,
+              "id": 50,
               "menuSubItemLabel": "Contact Us",
               "menuSubItemURL": "/contact-us",
               "menuSubItemIcon": {
@@ -1388,7 +1273,8 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.575Z",
-                    "updatedAt": "2024-04-08T22:58:19.575Z"
+                    "updatedAt": "2024-04-08T22:58:19.575Z",
+                    "isUrlSigned": false
                   }
                 }
               }
