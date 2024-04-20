@@ -3,13 +3,21 @@
 #footer-images {
   height: 5rem;
   overflow: visible;
+  @media (max-width: 767px) {
+    height: 10rem;
+    flex-wrap: wrap;
+  }
 
   .footer-image-container {
     justify-content: center;
     box-shadow: 0.1rem 0.1rem 0.4rem rgba(0, 0, 0, 0.1) inset;
-    width: 25%;
+    flex: 1 0 25%;
     height: 100%;
     background-color: #fff;
+    @media (max-width: 767px) {
+      flex: 1 0 50%;
+      height: 50%;
+    }
     a {
       text-align: center;
       display: flex;
@@ -142,7 +150,6 @@
   .footer-menu {
     flex-wrap: wrap;
     width: 100%;
-    padding: 0 0 0 2rem;
     gap: 3rem;
     justify-content: flex-start;
 

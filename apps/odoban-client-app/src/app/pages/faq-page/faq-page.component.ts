@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import { AccordionComponentModel } from 'libs/odoban-ui-library/src/lib/accordion/accordion.component.model';
 import { FAQ, FAQModel } from '../../model/faq.model';
 import { Select, Store } from '@ngxs/store';
@@ -9,6 +9,7 @@ import { FAQState } from '../../store/faq/faq.state';
   selector: 'odoban-web-experience-faq-page',
   templateUrl: './faq-page.component.html',
   styleUrls: ['./faq-page.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
 export class FaqPageComponent {
   // @ts-ignore

@@ -1,15 +1,14 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <div class="header-banner-container">
   <odoban-web-experience-header-banner
-    [src]="faq.headerBannerImage.data.attributes.url"
-  ></odoban-web-experience-header-banner>
+    [src]="faq.headerBannerImage.data.attributes.url"></odoban-web-experience-header-banner>
   <div class="overlay">
     <h3>FAQs</h3>
   </div>
 </div>
 <div class="faq-page-container">
-  <h3 style="color: #ffffff">{{ faq.title }}</h3>
-  <p style="color: #dcdcfe" [innerHTML]="faq.description"></p>
+  <h3>{{ faq.title }}</h3>
+  <p [innerHTML]="faq.description"></p>
   <div class="search-bar">
     <owe-search-bar></owe-search-bar>
     <div class="search-bar-text flex">
