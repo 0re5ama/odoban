@@ -35,6 +35,7 @@
   <owe-photo-banner
     [imageUrl]="home.photoBannerImage?.data?.attributes?.url || ''"
     [buttonText]="home.photoBannerButtonLabel"
+    [link]="['odobandits']"
   ></owe-photo-banner>
 </div>
 <h3 class="pt-4 pl-0" style="text-align: center">{{ home.whereSoldTitle }}</h3>
@@ -47,13 +48,13 @@
 <div>
   <odoban-web-experience-newsletter
     [newsletter]="{
-  id: '12345',
-  newsletterTitle: 'Get product updates, tips & tricks & more!',
-  nameLabel: 'Name',
-  emailLabel: 'Email Address',
-  buttonLabel: 'Subscribe',
-}
-"
+    id: '12345',
+    newsletterTitle: 'Get product updates, tips & tricks & more!',
+    nameLabel: 'Name',
+    emailLabel: 'Email Address',
+    buttonLabel: 'Subscribe',
+  }
+  "
   ></odoban-web-experience-newsletter>
 </div>
 <div class="pt-6">

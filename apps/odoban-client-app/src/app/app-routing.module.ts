@@ -41,7 +41,7 @@ const routes: Routes = [
   { path: 'applications/:id', component: ApplicationsPageComponent },
   { path: 'spray/:id', component: SprayPageComponent },
   { path: 'blog', component: BlogPageComponent },
-  { path: 'blog-detail', component: BlogDetailComponent },
+  { path: 'blog-detail/:slug', component: BlogDetailComponent },
   { path: 'contact-us', component: ContactUsComponent },
   { path: '**', component: PageNotFoundComponent },
 ];

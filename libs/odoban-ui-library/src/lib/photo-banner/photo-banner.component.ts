@@ -1,4 +1,5 @@
 import { Component, Input } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'owe-photo-banner',
@@ -8,8 +9,10 @@ import { Component, Input } from '@angular/core';
 export class PhotoBannerComponent {
   @Input() imageUrl: string = '';
   @Input() buttonText: string = '';
+  @Input() link = [] as any[];
+  constructor(private router: Router) {}
 
   onClick() {
-    // Handle the click event
+    if (this.link && this.link.length) this.router.navigate(this.link);
   }
 }
