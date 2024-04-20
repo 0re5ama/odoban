@@ -1,3 +1,3 @@
 export class FetchAll {
-  static readonly type = '[BlogPage] Fetch All';
+  static readonly type = '[Blog Page] Fetch All';
 }

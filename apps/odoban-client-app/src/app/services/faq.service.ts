@@ -1,15 +1,15 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
-import { FetchFAQResponseModel } from '../model/faq.model';
+import { FetchFaqResponseModel } from '../model/faq.model';
 
 @Injectable({
   providedIn: 'root',
 })
-export class FAQService {
+export class FaqService {
   constructor(private http: HttpClient) {}
 
-  fetchFAQ() {
-    return this.http.get<FetchFAQResponseModel>(APIConstants.fetchFAQPageUrl);
+  fetchFaqs() {
+    return this.http.get<FetchFaqResponseModel>(APIConstants.fetchFaqsUrl);
   }
 }

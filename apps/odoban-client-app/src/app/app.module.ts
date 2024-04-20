@@ -45,7 +45,7 @@ import { ContactState } from './store/contact/contact.state';
 import { CommunityState } from './store/community/community.state';
 import { OdoBanditState } from './store/odobandit/odobandit.state';
 import { OdoShowState } from './store/odoshow/odoshow.state';
-import { FAQState } from './store/faq/faq.state';
+import { FaqPageState } from './store/faq-page/faq-page.state';
 import { WhereToBuyState } from './store/where-to-buy/where-to-buy.state';
 import { RECAPTCHA_V3_SITE_KEY, RecaptchaV3Module } from 'ng-recaptcha';
 import { AboutState } from './store/about/about.state';
@@ -137,7 +137,7 @@ import { BlogPageState } from './store/blog-page/blog-page.state';
         ApplicationPageState,
         BlogPageState,
         CategoryPageState,
-        FAQState,
+        FaqPageState,
         AboutState,
         WhereToBuyState,
         HeaderState,

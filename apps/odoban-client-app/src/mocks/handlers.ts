@@ -84,6 +84,12 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/faqs', async () => {
+    const data = await fetch(`mocks/data/fetch-faqs.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
   http.get('*/api/exclusion', async () => {
     const data = await fetch(`mocks/data/fetch-exclusion.json`).then(
       (response) => response.json()

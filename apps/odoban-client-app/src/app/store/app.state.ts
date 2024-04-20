@@ -7,7 +7,7 @@ import { ExclusionState } from './exclusion/exclusion.state';
 import { OdoBanditState } from './odobandit/odobandit.state';
 import { OdoShowState } from './odoshow/odoshow.state';
 import { ScentState } from './scent/scent.state';
-import { FAQState } from './faq/faq.state';
+import { FaqPageState } from './faq-page/faq-page.state';
 import { FooterState } from './footer/footer.state';
 import { AboutState } from './about/about.state';
 import { WhereToBuyState } from './where-to-buy/where-to-buy.state';
@@ -56,7 +56,7 @@ const APP_STATE_TOKEN = new StateToken<AppStateModel>('app');
     ApplicationPageState,
     BlogPageState,
     CategoryPageState,
-    FAQState,
+    FaqPageState,
     AboutState,
     WhereToBuyState,
     HeaderState,
