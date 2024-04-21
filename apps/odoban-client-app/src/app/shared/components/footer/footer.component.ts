@@ -26,13 +26,6 @@ export class FooterComponent {
   constructor(private store: Store) {
     this.initData();
   }
-
-  visible = false;
-  showDialog() {
-    //Open a form modal
-    this.visible = true;
-  }
-
   initData() {
     this.store.dispatch(new FooterActions.FetchAll());
   }

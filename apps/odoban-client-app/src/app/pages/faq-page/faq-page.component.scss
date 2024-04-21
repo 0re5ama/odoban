@@ -30,17 +30,11 @@
   h3 {
     text-align: center;
     font-size: 3rem;
-    color: #fff;
     margin: 0;
   }
 
-  p {
+  p{
     text-align: center;
-    font-size: 1.5rem;
-    color: #fff;
-    a {
-      text-decoration: underline;
-    }
   }
 
   .search-bar {
@@ -48,20 +42,8 @@
 
     .search-bar-text {
       column-gap: 2rem;
-      p {
-        font-size: 1.25rem;
-        color: #ffffff;
-      }
-    }
-    .owe-search-bar {
-      input {
-        border-radius: 10px 0 0 10px !important;
-      }
-      button {
-        background: #959595 !important;
-        border-top-right-radius: 10px !important;
-        border-bottom-right-radius: 10px !important;
-        border: #959595 !important;
+      p{
+        color: #FFFFFF;
       }
     }
   }
@@ -69,7 +51,7 @@
   .accordion-title {
     h3 {
       font-size: 2.2rem;
-      color: #ffffff;
+      color: #FFFFFF;
       margin-bottom: 1rem;
     }
   }
@@ -101,7 +83,7 @@
       .search-bar-text {
         column-gap: 0.5rem;
         justify-content: space-between;
-        p {
+        p{
           font-size: 0.8rem;
         }
       }

@@ -5,5 +5,4 @@ export interface ProductCardComponentModel {
   actionButtonLabel?: string;
   bgColor?: string;
   url?: string;
-  link?: any[];
 }

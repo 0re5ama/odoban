@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation } from '@angular/core';
+import { Component } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
@@ -23,7 +23,6 @@ import { PostCategory } from '../../model/blog.model';
   selector: 'odoban-web-experience-applications-page',
   templateUrl: './applications-page.component.html',
   styleUrl: './applications-page.component.scss',
-  encapsulation: ViewEncapsulation.None,
 })
 export class ApplicationsPageComponent {
   // @ts-ignore

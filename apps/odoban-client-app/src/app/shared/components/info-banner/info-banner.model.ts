@@ -4,7 +4,6 @@ export interface InfoBannerModel {
   title: string;
   description: string;
   buttonText?: string;
-  buttonLink?: any[];
   productImage: ImageModel;
   bgColor?: string;
   descriptionColor?: string;

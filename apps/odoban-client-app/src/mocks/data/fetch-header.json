@@ -4,18 +4,80 @@
     "attributes": {
       "searchBarLabel": "Search For Products/Scents",
       "createdAt": "2024-04-08T22:52:55.798Z",
-      "updatedAt": "2024-04-20T19:16:44.087Z",
+      "updatedAt": "2024-04-12T18:44:55.036Z",
       "publishedAt": "2024-04-08T22:58:24.281Z",
       "menuItems": [
         {
           "id": 33,
-          "menuItemURL": "/product-home",
+          "menuItemURL": "http://localhost:4200/product-home",
           "menuItemLabel": "Products",
           "menuSubItems": [
             {
+              "id": 1,
+              "menuSubItemLabel": "All Products",
+              "menuSubItemURL": "http://localhost:4200/all-products",
+              "menuSubItemIcon": {
+                "data": {
+                  "id": 1,
+                  "attributes": {
+                    "name": "All Products.png",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 748,
+                    "height": 828,
+                    "formats": {
+                      "thumbnail": {
+                        "name": "thumbnail_All Products.png",
+                        "hash": "thumbnail_All_Products_4f2e14f2a7",
+                        "ext": ".png",
+                        "mime": "image/png",
+                        "path": null,
+                        "width": 141,
+                        "height": 156,
+                        "size": 40.66,
+                        "url": "/uploads/thumbnail_All_Products_4f2e14f2a7.png"
+                      },
+                      "small": {
+                        "name": "small_All Products.png",
+                        "hash": "small_All_Products_4f2e14f2a7",
+                        "ext": ".png",
+                        "mime": "image/png",
+                        "path": null,
+                        "width": 452,
+                        "height": 500,
+                        "size": 292.34,
+                        "url": "/uploads/small_All_Products_4f2e14f2a7.png"
+                      },
+                      "medium": {
+                        "name": "medium_All Products.png",
+                        "hash": "medium_All_Products_4f2e14f2a7",
+                        "ext": ".png",
+                        "mime": "image/png",
+                        "path": null,
+                        "width": 678,
+                        "height": 750,
+                        "size": 582.44,
+                        "url": "/uploads/medium_All_Products_4f2e14f2a7.png"
+                      }
+                    },
+                    "hash": "All_Products_4f2e14f2a7",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 135.64,
+                    "url": "/uploads/All_Products_4f2e14f2a7.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2024-03-14T01:55:25.437Z",
+                    "updatedAt": "2024-04-08T22:52:42.241Z"
+                  }
+                }
+              }
+            },
+            {
               "id": 2,
               "menuSubItemLabel": "Sprays",
-              "menuSubItemURL": "/categories/9251012",
+              "menuSubItemURL": "http://localhost:4200/categories/sprays",
               "menuSubItemIcon": {
                 "data": {
                   "id": 6,
@@ -69,8 +131,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:06:31.080Z",
-                    "updatedAt": "2024-03-14T03:06:31.080Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:06:31.080Z"
                   }
                 }
               }
@@ -78,7 +139,7 @@
             {
               "id": 3,
               "menuSubItemLabel": "Gallons",
-              "menuSubItemURL": "/categories/9251013",
+              "menuSubItemURL": "http://localhost:4200/categories/gallons",
               "menuSubItemIcon": {
                 "data": {
                   "id": 3,
@@ -132,8 +193,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:05:40.791Z",
-                    "updatedAt": "2024-03-14T03:05:40.791Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:05:40.791Z"
                   }
                 }
               }
@@ -141,7 +201,7 @@
             {
               "id": 4,
               "menuSubItemLabel": "Odor Absorber",
-              "menuSubItemURL": "/categories/9251014",
+              "menuSubItemURL": "http://localhost:4200/categories/odor-absorbers",
               "menuSubItemIcon": {
                 "data": {
                   "id": 4,
@@ -195,8 +255,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:06:00.200Z",
-                    "updatedAt": "2024-03-14T03:06:00.200Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:06:00.200Z"
                   }
                 }
               }
@@ -204,7 +263,7 @@
             {
               "id": 5,
               "menuSubItemLabel": "Cleaners",
-              "menuSubItemURL": "/categories/9251015",
+              "menuSubItemURL": "http://localhost:4200/categories/cleaners",
               "menuSubItemIcon": {
                 "data": {
                   "id": 2,
@@ -258,8 +317,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:05:23.019Z",
-                    "updatedAt": "2024-03-14T03:05:23.019Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:05:23.019Z"
                   }
                 }
               }
@@ -267,7 +325,7 @@
             {
               "id": 6,
               "menuSubItemLabel": "Speciality",
-              "menuSubItemURL": "/categories/9251016",
+              "menuSubItemURL": "http://localhost:4200/categories/speciality",
               "menuSubItemIcon": {
                 "data": {
                   "id": 5,
@@ -321,8 +379,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:06:16.276Z",
-                    "updatedAt": "2024-03-14T03:06:16.276Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:06:16.276Z"
                   }
                 }
               }
@@ -331,13 +388,13 @@
         },
         {
           "id": 34,
-          "menuItemURL": "/application-landing",
+          "menuItemURL": "http://localhost:4200/application-landing",
           "menuItemLabel": "Applications",
           "menuSubItems": [
             {
               "id": 7,
               "menuSubItemLabel": "Pet",
-              "menuSubItemURL": "/applications/6514245",
+              "menuSubItemURL": "http://localhost:4200/applications/6514245",
               "menuSubItemIcon": {
                 "data": {
                   "id": 801,
@@ -380,8 +437,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.860Z",
-                    "updatedAt": "2024-04-12T17:01:48.860Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-12T17:01:48.860Z"
                   }
                 }
               }
@@ -389,7 +445,7 @@
             {
               "id": 8,
               "menuSubItemLabel": "Bathroom",
-              "menuSubItemURL": "/applications/9035011",
+              "menuSubItemURL": "http://localhost:4200/applications/9035011",
               "menuSubItemIcon": {
                 "data": {
                   "id": 800,
@@ -432,8 +488,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.845Z",
-                    "updatedAt": "2024-04-12T17:01:48.845Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-12T17:01:48.845Z"
                   }
                 }
               }
@@ -441,7 +496,7 @@
             {
               "id": 9,
               "menuSubItemLabel": "Carpet",
-              "menuSubItemURL": "/applications/6519627",
+              "menuSubItemURL": "http://localhost:4200/applications/6519627",
               "menuSubItemIcon": {
                 "data": {
                   "id": 802,
@@ -484,8 +539,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.886Z",
-                    "updatedAt": "2024-04-12T17:01:48.886Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-12T17:01:48.886Z"
                   }
                 }
               }
@@ -493,7 +547,7 @@
             {
               "id": 10,
               "menuSubItemLabel": "Hard Floor",
-              "menuSubItemURL": "/applications/6514248",
+              "menuSubItemURL": "http://localhost:4200/applications/6514248",
               "menuSubItemIcon": {
                 "data": {
                   "id": 803,
@@ -536,8 +590,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.941Z",
-                    "updatedAt": "2024-04-12T17:01:48.941Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-12T17:01:48.941Z"
                   }
                 }
               }
@@ -545,7 +598,7 @@
             {
               "id": 11,
               "menuSubItemLabel": "Laundry",
-              "menuSubItemURL": "/applications/6514249",
+              "menuSubItemURL": "http://localhost:4200/applications/6514249",
               "menuSubItemIcon": {
                 "data": {
                   "id": 804,
@@ -588,8 +641,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-12T17:01:48.975Z",
-                    "updatedAt": "2024-04-12T17:01:48.975Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-12T17:01:48.975Z"
                   }
                 }
               }
@@ -597,7 +649,7 @@
             {
               "id": 12,
               "menuSubItemLabel": null,
-              "menuSubItemURL": "/application-landing",
+              "menuSubItemURL": null,
               "menuSubItemIcon": {
                 "data": {
                   "id": 789,
@@ -629,8 +681,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:54:32.888Z",
-                    "updatedAt": "2024-04-08T22:54:32.888Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-08T22:54:32.888Z"
                   }
                 }
               }
@@ -639,13 +690,13 @@
         },
         {
           "id": 35,
-          "menuItemURL": "/scent-landing",
+          "menuItemURL": "http://localhost:4200/scent-landing",
           "menuItemLabel": "Scents",
           "menuSubItems": [
             {
               "id": 13,
               "menuSubItemLabel": "Eucalyptus",
-              "menuSubItemURL": "/scents/4909734",
+              "menuSubItemURL": "http://localhost:4200/scents/4909734",
               "menuSubItemIcon": {
                 "data": {
                   "id": 10,
@@ -710,8 +761,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:25:15.543Z",
-                    "updatedAt": "2024-03-14T03:25:15.543Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:25:15.543Z"
                   }
                 }
               }
@@ -719,7 +769,7 @@
             {
               "id": 14,
               "menuSubItemLabel": "Fresh Linen",
-              "menuSubItemURL": "/scents/4909743",
+              "menuSubItemURL": "http://localhost:4200/scents/4909743",
               "menuSubItemIcon": {
                 "data": {
                   "id": 14,
@@ -784,8 +834,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:28:23.956Z",
-                    "updatedAt": "2024-03-14T03:28:23.956Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:28:23.956Z"
                   }
                 }
               }
@@ -793,7 +842,7 @@
             {
               "id": 15,
               "menuSubItemLabel": "Lavender",
-              "menuSubItemURL": "/scents/4909735",
+              "menuSubItemURL": "http://localhost:4200/scents/4909735",
               "menuSubItemIcon": {
                 "data": {
                   "id": 12,
@@ -858,8 +907,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:26:57.496Z",
-                    "updatedAt": "2024-03-14T03:26:57.496Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:26:57.496Z"
                   }
                 }
               }
@@ -867,7 +915,7 @@
             {
               "id": 16,
               "menuSubItemLabel": "Citrus",
-              "menuSubItemURL": "/scents/4909733",
+              "menuSubItemURL": "http://localhost:4200/scents/4909733",
               "menuSubItemIcon": {
                 "data": {
                   "id": 15,
@@ -932,8 +980,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:32:13.115Z",
-                    "updatedAt": "2024-03-14T03:32:57.002Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:32:57.002Z"
                   }
                 }
               }
@@ -941,7 +988,7 @@
             {
               "id": 17,
               "menuSubItemLabel": "Cotton Breeze",
-              "menuSubItemURL": "/scents/4909737",
+              "menuSubItemURL": "http://localhost:4200/scents/4909737",
               "menuSubItemIcon": {
                 "data": {
                   "id": 18,
@@ -1006,8 +1053,80 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-03-14T03:35:10.400Z",
-                    "updatedAt": "2024-03-14T03:35:10.400Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-03-14T03:35:10.400Z"
+                  }
+                }
+              }
+            },
+            {
+              "id": 18,
+              "menuSubItemLabel": "More Scents",
+              "menuSubItemURL": "http://localhost:4200/scents/4909734",
+              "menuSubItemIcon": {
+                "data": {
+                  "id": 229,
+                  "attributes": {
+                    "name": "No Added Fragrance.png",
+                    "alternativeText": null,
+                    "caption": null,
+                    "width": 1819,
+                    "height": 1729,
+                    "formats": {
+                      "thumbnail": {
+                        "name": "thumbnail_No Added Fragrance.png",
+                        "hash": "thumbnail_No_Added_Fragrance_998d76a121",
+                        "ext": ".png",
+                        "mime": "image/png",
+                        "path": null,
+                        "width": 164,
+                        "height": 156,
+                        "size": 16.45,
+                        "url": "/uploads/thumbnail_No_Added_Fragrance_998d76a121.png"
+                      },
+                      "medium": {
+                        "name": "medium_No Added Fragrance.png",
+                        "hash": "medium_No_Added_Fragrance_998d76a121",
+                        "ext": ".png",
+                        "mime": "image/png",
+                        "path": null,
+                        "width": 750,
+                        "height": 713,
+                        "size": 120.26,
+                        "url": "/uploads/medium_No_Added_Fragrance_998d76a121.png"
+                      },
+                      "small": {
+                        "name": "small_No Added Fragrance.png",
+                        "hash": "small_No_Added_Fragrance_998d76a121",
+                        "ext": ".png",
+                        "mime": "image/png",
+                        "path": null,
+                        "width": 500,
+                        "height": 475,
+                        "size": 68.81,
+                        "url": "/uploads/small_No_Added_Fragrance_998d76a121.png"
+                      },
+                      "large": {
+                        "name": "large_No Added Fragrance.png",
+                        "hash": "large_No_Added_Fragrance_998d76a121",
+                        "ext": ".png",
+                        "mime": "image/png",
+                        "path": null,
+                        "width": 1000,
+                        "height": 951,
+                        "size": 177.52,
+                        "url": "/uploads/large_No_Added_Fragrance_998d76a121.png"
+                      }
+                    },
+                    "hash": "No_Added_Fragrance_998d76a121",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 75.57,
+                    "url": "/uploads/No_Added_Fragrance_998d76a121.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2024-03-31T00:46:03.144Z",
+                    "updatedAt": "2024-03-31T00:46:03.144Z"
                   }
                 }
               }
@@ -1020,9 +1139,9 @@
           "menuItemLabel": "Learn",
           "menuSubItems": [
             {
-              "id": 46,
+              "id": 19,
               "menuSubItemLabel": "Tips & Tricks",
-              "menuSubItemURL": "/blog",
+              "menuSubItemURL": "http://localhost:4200/blog",
               "menuSubItemIcon": {
                 "data": {
                   "id": 790,
@@ -1065,16 +1184,15 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.506Z",
-                    "updatedAt": "2024-04-08T23:00:47.567Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-08T23:00:47.567Z"
                   }
                 }
               }
             },
             {
-              "id": 47,
+              "id": 20,
               "menuSubItemLabel": "Community",
-              "menuSubItemURL": "/community",
+              "menuSubItemURL": "http://localhost:4200/community",
               "menuSubItemIcon": {
                 "data": {
                   "id": 792,
@@ -1117,16 +1235,15 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.527Z",
-                    "updatedAt": "2024-04-08T22:58:19.527Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-08T22:58:19.527Z"
                   }
                 }
               }
             },
             {
-              "id": 48,
+              "id": 21,
               "menuSubItemLabel": "Our Story",
-              "menuSubItemURL": "/our-story",
+              "menuSubItemURL": "http://localhost:4200/our-story",
               "menuSubItemIcon": {
                 "data": {
                   "id": 791,
@@ -1169,16 +1286,15 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.518Z",
-                    "updatedAt": "2024-04-08T22:58:19.518Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-08T22:58:19.518Z"
                   }
                 }
               }
             },
             {
-              "id": 49,
+              "id": 22,
               "menuSubItemLabel": "FAQs",
-              "menuSubItemURL": "/faq",
+              "menuSubItemURL": "http://localhost:4200/faq",
               "menuSubItemIcon": {
                 "data": {
                   "id": 793,
@@ -1221,16 +1337,15 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.562Z",
-                    "updatedAt": "2024-04-08T22:58:19.562Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-08T22:58:19.562Z"
                   }
                 }
               }
             },
             {
-              "id": 50,
+              "id": 23,
               "menuSubItemLabel": "Contact Us",
-              "menuSubItemURL": "/contact-us",
+              "menuSubItemURL": "http://localhost:4200/contact-us",
               "menuSubItemIcon": {
                 "data": {
                   "id": 794,
@@ -1273,8 +1388,7 @@
                     "provider": "local",
                     "provider_metadata": null,
                     "createdAt": "2024-04-08T22:58:19.575Z",
-                    "updatedAt": "2024-04-08T22:58:19.575Z",
-                    "isUrlSigned": false
+                    "updatedAt": "2024-04-08T22:58:19.575Z"
                   }
                 }
               }
@@ -1283,7 +1397,7 @@
         },
         {
           "id": 32,
-          "menuItemURL": "/where-to-buy",
+          "menuItemURL": "http://localhost:4200/where-to-buy",
           "menuItemLabel": "Where to Buy?",
           "menuSubItems": []
         }

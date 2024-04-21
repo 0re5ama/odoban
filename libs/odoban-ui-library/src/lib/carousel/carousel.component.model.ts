@@ -5,7 +5,6 @@ export interface CarouselComponentModel {
   carouselOption: CarouselOption;
   cards?: ProductCardComponentModel[];
   images?: ImageCardModel[];
-  link?: any[];
 }
 
 export enum CarouselOption {

@@ -4,28 +4,16 @@
       <p id="info-banner-title" [style.color]="infoBanner.titleColor">
         {{ infoBanner.title }}
       </p>
-      <div
-        id="info-banner-text-container"
-        class="flex flex-wrap align-content-start"
-        [style.color]="infoBanner.descriptionColor"
-      >
+      <div id="info-banner-text-container" class="flex flex-wrap align-content-start"
+        [style.color]="infoBanner.descriptionColor">
         <div id="info-banner-text" [innerHTML]="infoBanner.description"></div>
       </div>
     </div>
     <div *ngIf="!list" id="info-banner-button-container" class="flex">
-      <owe-button
-        id="info-banner-button"
-        [label]="infoBanner.buttonText || ''"
-        [styleClass]="'primary-inverse-button'"
-        [onClick]="gotoLink"
-      ></owe-button>
+      <owe-button id="info-banner-button" [label]="'Our Products'" [styleClass]="'primary-inverse-button'"></owe-button>
     </div>
   </div>
   <div id="info-banner-image-container">
-    <owe-image
-      [image]="infoBanner.productImage"
-      [imageSize]="ImageSize.small"
-      className="info-banner-image"
-    />
+    <owe-image [image]="infoBanner.productImage" [imageSize]="ImageSize.small" className="info-banner-image" />
   </div>
 </div>
