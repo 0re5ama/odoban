@@ -1,6 +1,7 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { InfoBannerModel } from './info-banner.model';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'odoban-web-experience-info-banner',
@@ -13,10 +14,15 @@ export class InfoBannerComponent implements OnInit {
   @Input() list = false;
 
   readonly ImageSize = ImageSize;
+  constructor(private router: Router) {}
 
   ngOnInit() {
     if (!this.infoBanner.mobileDescription) {
       this.infoBanner.mobileDescription = this.infoBanner.description;
     }
   }
+
+  gotoLink = () => {
+    this.router.navigate(this.infoBanner.buttonLink || []);
+  };
 }

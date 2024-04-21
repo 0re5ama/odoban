@@ -8,12 +8,11 @@ import { Component, Input, ViewEncapsulation } from '@angular/core';
   encapsulation: ViewEncapsulation.None,
 })
 export class ButtonComponent {
-  @Input()
-  styleClass: string = '';
+  @Input() styleClass: string = '';
 
-  @Input()
-  label: string = '';
+  @Input() label: string = '';
 
-  @Input()
-  text: boolean = false;
+  @Input() text: boolean = false;
+
+  @Input() onClick = () => {};
 }

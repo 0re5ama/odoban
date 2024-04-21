@@ -1,6 +1,8 @@
 <p-button
-  label="{{label}}"
+  label="{{ label }}"
   [text]="text"
   [styleClass]="styleClass"
-  class="owe-button">
+  class="owe-button"
+  (click)="onClick()"
+>
 </p-button>

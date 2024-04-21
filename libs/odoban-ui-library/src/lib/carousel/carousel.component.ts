@@ -5,6 +5,8 @@ import {
   CarouselComponentModel,
   CarouselOption,
 } from './carousel.component.model';
+import { Router } from '@angular/router';
+import { ProductCardComponentModel } from '../product-card/product-card.component.model';
 
 @Component({
   selector: 'owe-carousel',
@@ -18,6 +20,11 @@ export class CarouselComponent implements OnInit {
     {} as CarouselComponentModel;
 
   responsiveOptions: CarouselResponsiveOptions[] | undefined;
+  constructor(private router: Router) {}
+
+  onClickCard(card: ProductCardComponentModel) {
+    if (card?.link) this.router.navigate(card.link);
+  }
 
   ngOnInit(): void {
     this.responsiveOptions = [

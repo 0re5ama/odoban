@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
@@ -18,6 +18,7 @@ import { Category } from '../../model/category.model';
   selector: 'odoban-web-experience-application-landing',
   templateUrl: './application-landing.component.html',
   styleUrl: './application-landing.component.scss',
+  encapsulation: ViewEncapsulation.None,
 })
 export class ApplicationLandingComponent {
   // @ts-ignore

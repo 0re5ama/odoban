@@ -12,7 +12,5 @@ import { ImageCardModel } from './image-card-model';
 export class ImageCardComponent {
   @Input() imageCard: ImageCardModel = {} as ImageCardModel;
 
-  onClick() {
-    // console.log(this.imageCard.image);
-  }
+  @Input() onClick = () => {};
 }
