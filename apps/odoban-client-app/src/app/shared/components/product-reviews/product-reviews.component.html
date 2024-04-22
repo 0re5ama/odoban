@@ -1,5 +1,7 @@
 <p-dialog [(visible)]="visible" [modal]="true" [style]="{ width: '80vw' }" [draggable]="false" [resizable]="false">
-  <odoban-web-experience-review-form [productImageURL]='productImageURL'></odoban-web-experience-review-form>
+  <odoban-web-experience-review-form
+    [productImageURL]='productImageURL'
+    [productId]="productId ?? ''"></odoban-web-experience-review-form>
 </p-dialog>
 <div class="reviews-container flex flex-column">
   <div class='review-header flex'>
