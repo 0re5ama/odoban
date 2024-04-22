@@ -76,7 +76,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:11.196Z",
-              "updatedAt": "2024-04-02T14:36:11.196Z"
+              "updatedAt": "2024-04-02T14:36:11.196Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -329,7 +330,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:11.628Z",
-              "updatedAt": "2024-04-02T14:36:11.628Z"
+              "updatedAt": "2024-04-02T14:36:11.628Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -352,7 +354,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:11.389Z",
-              "updatedAt": "2024-04-02T14:36:11.389Z"
+              "updatedAt": "2024-04-02T14:36:11.389Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -443,6 +446,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -522,7 +528,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:03.925Z",
-              "updatedAt": "2024-04-02T14:36:03.925Z"
+              "updatedAt": "2024-04-02T14:36:03.925Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -833,7 +840,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:04.429Z",
-              "updatedAt": "2024-04-02T14:36:04.429Z"
+              "updatedAt": "2024-04-02T14:36:04.429Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -856,7 +864,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:04.143Z",
-              "updatedAt": "2024-04-02T14:36:04.143Z"
+              "updatedAt": "2024-04-02T14:36:04.143Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -947,6 +956,46 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": [
+            {
+              "id": 1,
+              "attributes": {
+                "name": "Dawn",
+                "description": "<p>I discovered OdoBan Eucalyptus Disinfectant Spray as a odor/fabric refresher for household fabrics and upholstery that can’t be machine washed or not washed often. A replacement for more toxic and stronger smelling products. Then for pets (dogs/cat) disinfectant/odor cleaning. Now, safe cleaner on my new wood flooring. My first choice for weekly/bi-weekly cleaning, refreshing fabrics, and leaving a household fresh scent. A must have especially with microorganisms lately. I believe our immune systems need to be exposed (to a certain extent) to be healthy overall. But, when something causes infections or illness in your home it needs to be controlled/prevented –this is my first choice. As with most things, moderate use is best.</p>",
+                "rating": 4,
+                "title": "I Love It!!!!",
+                "createdAt": "2024-04-13T01:02:51.575Z",
+                "updatedAt": "2024-04-22T01:15:51.457Z",
+                "publishedAt": "2024-04-13T01:02:55.504Z"
+              }
+            },
+            {
+              "id": 2,
+              "attributes": {
+                "name": "John Mango",
+                "description": "<p>It’s perfect for what I needed it for. It takes the odors out of the air and disinfects the floors and it makes the furniture fresh! It works great! I just wish I could find it in more places</p>",
+                "rating": 5,
+                "title": "Amazing!!",
+                "createdAt": "2024-04-13T01:04:43.969Z",
+                "updatedAt": "2024-04-22T01:16:02.554Z",
+                "publishedAt": "2024-04-13T01:04:44.980Z"
+              }
+            },
+            {
+              "id": 3,
+              "attributes": {
+                "name": "Barry Allen",
+                "description": "<p>It’s perfect for what I needed it for. It takes the odors out of the air and disinfects the floors and it makes the furniture fresh! It works great! I just wish I could find it in more places.</p>",
+                "rating": 3,
+                "title": "Excellent Product!!",
+                "createdAt": "2024-04-13T01:05:41.287Z",
+                "updatedAt": "2024-04-22T01:16:12.824Z",
+                "publishedAt": "2024-04-13T01:05:42.585Z"
+              }
+            }
+          ]
         }
       }
     },
@@ -1026,7 +1075,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:07.110Z",
-              "updatedAt": "2024-04-02T14:36:07.110Z"
+              "updatedAt": "2024-04-02T14:36:07.110Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -1223,7 +1273,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:07.553Z",
-              "updatedAt": "2024-04-02T14:36:07.553Z"
+              "updatedAt": "2024-04-02T14:36:07.553Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -1246,11 +1297,15 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:07.331Z",
-              "updatedAt": "2024-04-02T14:36:07.331Z"
+              "updatedAt": "2024-04-02T14:36:07.331Z",
+              "isUrlSigned": false
             }
           }
         },
         "availableOptions": {
+          "data": []
+        },
+        "reviews": {
           "data": []
         }
       }
@@ -1331,7 +1386,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:14.339Z",
-              "updatedAt": "2024-04-02T14:36:14.339Z"
+              "updatedAt": "2024-04-02T14:36:14.339Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -1545,7 +1601,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:14.761Z",
-              "updatedAt": "2024-04-02T14:36:14.761Z"
+              "updatedAt": "2024-04-02T14:36:14.761Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -1568,7 +1625,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:14.541Z",
-              "updatedAt": "2024-04-02T14:36:14.541Z"
+              "updatedAt": "2024-04-02T14:36:14.541Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -1659,6 +1717,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -1738,7 +1799,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:17.801Z",
-              "updatedAt": "2024-04-02T14:36:17.801Z"
+              "updatedAt": "2024-04-02T14:36:17.801Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -1902,7 +1964,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:18.237Z",
-              "updatedAt": "2024-04-02T14:36:18.237Z"
+              "updatedAt": "2024-04-02T14:36:18.237Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -1925,7 +1988,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:17.999Z",
-              "updatedAt": "2024-04-02T14:36:17.999Z"
+              "updatedAt": "2024-04-02T14:36:17.999Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -2016,6 +2080,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -2095,7 +2162,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:21.548Z",
-              "updatedAt": "2024-04-02T14:36:21.548Z"
+              "updatedAt": "2024-04-02T14:36:21.548Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -2395,7 +2463,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:21.995Z",
-              "updatedAt": "2024-04-02T14:36:21.995Z"
+              "updatedAt": "2024-04-02T14:36:21.995Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -2418,7 +2487,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:21.758Z",
-              "updatedAt": "2024-04-02T14:36:21.758Z"
+              "updatedAt": "2024-04-02T14:36:21.758Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -2509,6 +2579,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -2588,7 +2661,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:25.855Z",
-              "updatedAt": "2024-04-02T14:36:25.855Z"
+              "updatedAt": "2024-04-02T14:36:25.855Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -2840,7 +2914,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:26.277Z",
-              "updatedAt": "2024-04-02T14:36:26.277Z"
+              "updatedAt": "2024-04-02T14:36:26.277Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -2863,7 +2938,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:26.072Z",
-              "updatedAt": "2024-04-02T14:36:26.072Z"
+              "updatedAt": "2024-04-02T14:36:26.072Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -2954,6 +3030,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -3033,7 +3112,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:32.152Z",
-              "updatedAt": "2024-04-02T14:36:32.152Z"
+              "updatedAt": "2024-04-02T14:36:32.152Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -3319,7 +3399,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:32.703Z",
-              "updatedAt": "2024-04-02T14:36:32.703Z"
+              "updatedAt": "2024-04-02T14:36:32.703Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -3342,7 +3423,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:32.490Z",
-              "updatedAt": "2024-04-02T14:36:32.490Z"
+              "updatedAt": "2024-04-02T14:36:32.490Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -3433,6 +3515,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -3512,7 +3597,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:19.444Z",
-              "updatedAt": "2024-04-02T14:37:19.444Z"
+              "updatedAt": "2024-04-02T14:37:19.444Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -3750,7 +3836,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:20.010Z",
-              "updatedAt": "2024-04-02T14:37:20.010Z"
+              "updatedAt": "2024-04-02T14:37:20.010Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -3773,7 +3860,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:19.759Z",
-              "updatedAt": "2024-04-02T14:37:19.759Z"
+              "updatedAt": "2024-04-02T14:37:19.759Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -3864,6 +3952,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -3943,7 +4034,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:37.838Z",
-              "updatedAt": "2024-04-02T14:36:37.838Z"
+              "updatedAt": "2024-04-02T14:36:37.838Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4124,7 +4216,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:38.420Z",
-              "updatedAt": "2024-04-02T14:36:38.420Z"
+              "updatedAt": "2024-04-02T14:36:38.420Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4147,7 +4240,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:38.213Z",
-              "updatedAt": "2024-04-02T14:36:38.213Z"
+              "updatedAt": "2024-04-02T14:36:38.213Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4238,6 +4332,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -4317,7 +4414,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:28.893Z",
-              "updatedAt": "2024-04-02T14:36:28.893Z"
+              "updatedAt": "2024-04-02T14:36:28.893Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4473,7 +4571,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:29.408Z",
-              "updatedAt": "2024-04-02T14:36:29.408Z"
+              "updatedAt": "2024-04-02T14:36:29.408Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4496,11 +4595,15 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:29.192Z",
-              "updatedAt": "2024-04-02T14:36:29.192Z"
+              "updatedAt": "2024-04-02T14:36:29.192Z",
+              "isUrlSigned": false
             }
           }
         },
         "availableOptions": {
+          "data": []
+        },
+        "reviews": {
           "data": []
         }
       }
@@ -4581,7 +4684,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:41.584Z",
-              "updatedAt": "2024-04-02T14:36:41.584Z"
+              "updatedAt": "2024-04-02T14:36:41.584Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4851,7 +4955,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:42.054Z",
-              "updatedAt": "2024-04-02T14:36:42.054Z"
+              "updatedAt": "2024-04-02T14:36:42.054Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4874,7 +4979,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:41.820Z",
-              "updatedAt": "2024-04-02T14:36:41.820Z"
+              "updatedAt": "2024-04-02T14:36:41.820Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -4965,6 +5071,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -5044,7 +5153,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:46.102Z",
-              "updatedAt": "2024-04-02T14:36:46.102Z"
+              "updatedAt": "2024-04-02T14:36:46.102Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -5248,7 +5358,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:46.559Z",
-              "updatedAt": "2024-04-02T14:36:46.559Z"
+              "updatedAt": "2024-04-02T14:36:46.559Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -5271,7 +5382,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:46.327Z",
-              "updatedAt": "2024-04-02T14:36:46.327Z"
+              "updatedAt": "2024-04-02T14:36:46.327Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -5362,6 +5474,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -5441,7 +5556,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:48.730Z",
-              "updatedAt": "2024-04-02T14:36:48.730Z"
+              "updatedAt": "2024-04-02T14:36:48.730Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -5606,7 +5722,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:49.172Z",
-              "updatedAt": "2024-04-02T14:36:49.172Z"
+              "updatedAt": "2024-04-02T14:36:49.172Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -5629,11 +5746,15 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:48.954Z",
-              "updatedAt": "2024-04-02T14:36:48.954Z"
+              "updatedAt": "2024-04-02T14:36:48.954Z",
+              "isUrlSigned": false
             }
           }
         },
         "availableOptions": {
+          "data": []
+        },
+        "reviews": {
           "data": []
         }
       }
@@ -5714,7 +5835,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:52.186Z",
-              "updatedAt": "2024-04-02T14:36:52.186Z"
+              "updatedAt": "2024-04-02T14:36:52.186Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -5968,7 +6090,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:52.624Z",
-              "updatedAt": "2024-04-02T14:36:52.624Z"
+              "updatedAt": "2024-04-02T14:36:52.624Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -5991,7 +6114,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:52.405Z",
-              "updatedAt": "2024-04-02T14:36:52.405Z"
+              "updatedAt": "2024-04-02T14:36:52.405Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -6082,6 +6206,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -6161,7 +6288,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:56.099Z",
-              "updatedAt": "2024-04-02T14:36:56.099Z"
+              "updatedAt": "2024-04-02T14:36:56.099Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -6325,7 +6453,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:56.497Z",
-              "updatedAt": "2024-04-02T14:36:56.497Z"
+              "updatedAt": "2024-04-02T14:36:56.497Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -6348,7 +6477,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:36:56.304Z",
-              "updatedAt": "2024-04-02T14:36:56.304Z"
+              "updatedAt": "2024-04-02T14:36:56.304Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -6439,6 +6569,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -6518,7 +6651,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:06.927Z",
-              "updatedAt": "2024-04-02T14:37:06.927Z"
+              "updatedAt": "2024-04-02T14:37:06.927Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -6892,7 +7026,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:07.362Z",
-              "updatedAt": "2024-04-02T14:37:07.362Z"
+              "updatedAt": "2024-04-02T14:37:07.362Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -6915,7 +7050,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:07.136Z",
-              "updatedAt": "2024-04-02T14:37:07.136Z"
+              "updatedAt": "2024-04-02T14:37:07.136Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -7006,6 +7142,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -7085,7 +7224,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:11.183Z",
-              "updatedAt": "2024-04-02T14:37:11.183Z"
+              "updatedAt": "2024-04-02T14:37:11.183Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -7371,7 +7511,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:11.587Z",
-              "updatedAt": "2024-04-02T14:37:11.587Z"
+              "updatedAt": "2024-04-02T14:37:11.587Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -7394,7 +7535,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:11.392Z",
-              "updatedAt": "2024-04-02T14:37:11.392Z"
+              "updatedAt": "2024-04-02T14:37:11.392Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -7485,6 +7627,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -7564,7 +7709,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:15.456Z",
-              "updatedAt": "2024-04-02T14:37:15.456Z"
+              "updatedAt": "2024-04-02T14:37:15.456Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -7810,7 +7956,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:15.911Z",
-              "updatedAt": "2024-04-02T14:37:15.911Z"
+              "updatedAt": "2024-04-02T14:37:15.911Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -7833,7 +7980,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:15.686Z",
-              "updatedAt": "2024-04-02T14:37:15.686Z"
+              "updatedAt": "2024-04-02T14:37:15.686Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -7924,6 +8072,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -8003,7 +8154,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:24.533Z",
-              "updatedAt": "2024-04-02T14:37:24.533Z"
+              "updatedAt": "2024-04-02T14:37:24.533Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -8273,7 +8425,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:24.955Z",
-              "updatedAt": "2024-04-02T14:37:24.955Z"
+              "updatedAt": "2024-04-02T14:37:24.955Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -8296,7 +8449,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:24.724Z",
-              "updatedAt": "2024-04-02T14:37:24.724Z"
+              "updatedAt": "2024-04-02T14:37:24.724Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -8387,6 +8541,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -8466,7 +8623,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:28.926Z",
-              "updatedAt": "2024-04-02T14:37:28.926Z"
+              "updatedAt": "2024-04-02T14:37:28.926Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -8712,7 +8870,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:29.349Z",
-              "updatedAt": "2024-04-02T14:37:29.349Z"
+              "updatedAt": "2024-04-02T14:37:29.349Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -8735,7 +8894,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:29.111Z",
-              "updatedAt": "2024-04-02T14:37:29.111Z"
+              "updatedAt": "2024-04-02T14:37:29.111Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -8826,6 +8986,9 @@
               }
             }
           ]
+        },
+        "reviews": {
+          "data": []
         }
       }
     },
@@ -8905,7 +9068,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:35.400Z",
-              "updatedAt": "2024-04-02T14:37:35.400Z"
+              "updatedAt": "2024-04-02T14:37:35.400Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -9021,7 +9185,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:35.826Z",
-              "updatedAt": "2024-04-02T14:37:35.826Z"
+              "updatedAt": "2024-04-02T14:37:35.826Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -9044,11 +9209,15 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:35.619Z",
-              "updatedAt": "2024-04-02T14:37:35.619Z"
+              "updatedAt": "2024-04-02T14:37:35.619Z",
+              "isUrlSigned": false
             }
           }
         },
         "availableOptions": {
+          "data": []
+        },
+        "reviews": {
           "data": []
         }
       }
@@ -9129,7 +9298,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:43.254Z",
-              "updatedAt": "2024-04-02T14:37:43.254Z"
+              "updatedAt": "2024-04-02T14:37:43.254Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -9271,7 +9441,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:43.660Z",
-              "updatedAt": "2024-04-02T14:37:43.660Z"
+              "updatedAt": "2024-04-02T14:37:43.660Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -9294,11 +9465,15 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:37:43.445Z",
-              "updatedAt": "2024-04-02T14:37:43.445Z"
+              "updatedAt": "2024-04-02T14:37:43.445Z",
+              "isUrlSigned": false
             }
           }
         },
         "availableOptions": {
+          "data": []
+        },
+        "reviews": {
           "data": []
         }
       }
@@ -9379,7 +9554,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:38:01.762Z",
-              "updatedAt": "2024-04-02T14:38:01.762Z"
+              "updatedAt": "2024-04-02T14:38:01.762Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -9544,7 +9720,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:38:02.177Z",
-              "updatedAt": "2024-04-02T14:38:02.177Z"
+              "updatedAt": "2024-04-02T14:38:02.177Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -9567,11 +9744,15 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:38:01.969Z",
-              "updatedAt": "2024-04-02T14:38:01.969Z"
+              "updatedAt": "2024-04-02T14:38:01.969Z",
+              "isUrlSigned": false
             }
           }
         },
         "availableOptions": {
+          "data": []
+        },
+        "reviews": {
           "data": []
         }
       }
@@ -9652,7 +9833,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-04-02T14:38:13.993Z",
-              "updatedAt": "2024-04-02T14:38:13.993Z"
+              "updatedAt": "2024-04-02T14:38:13.993Z",
+              "isUrlSigned": false
             }
           }
         },
@@ -9740,6 +9922,9 @@
           "data": null
         },
         "availableOptions": {
+          "data": []
+        },
+        "reviews": {
           "data": []
         }
       }
