@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { SprayPageComponent } from './spray-page.component';
+import { CategoryPageComponent } from './category-page.component';
 
-describe('SprayPageComponent', () => {
-  let component: SprayPageComponent;
-  let fixture: ComponentFixture<SprayPageComponent>;
+describe('CategoryPageComponent', () => {
+  let component: CategoryPageComponent;
+  let fixture: ComponentFixture<CategoryPageComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [SprayPageComponent],
+      imports: [CategoryPageComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(SprayPageComponent);
+    fixture = TestBed.createComponent(CategoryPageComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

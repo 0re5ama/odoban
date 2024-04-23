@@ -21,7 +21,7 @@ const CATEGORY_PAGE_STATE_TOKEN = new StateToken<CategoryPageStateModel>(
 })
 @Injectable()
 export class CategoryPageState {
-  constructor(private scentService: CategoryPageService) {}
+  constructor(private categoryPageService: CategoryPageService) {}
 
   @Selector([CategoryPageState])
   static categoryPage(state: CategoryPageStateModel): CategoryPage {
@@ -30,7 +30,7 @@ export class CategoryPageState {
 
   @Action(CategoryPageActions.FetchAll)
   fetchAll(ctx: StateContext<CategoryPageStateModel>) {
-    return this.scentService.fetchCategoryPage().pipe(
+    return this.categoryPageService.fetchCategoryPage().pipe(
       tap((result) => {
         const state = ctx.getState();
         ctx.setState({

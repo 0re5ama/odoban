@@ -1,6 +1,7 @@
 import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { ProductReviewModel } from '../../models/product-review-model';
 import { ProductService } from '../../../services/product.service';
+import { Product } from '../../../model/product.model';
 
 @Component({
   selector: 'odoban-web-experience-product-reviews',
@@ -9,7 +10,7 @@ import { ProductService } from '../../../services/product.service';
   encapsulation: ViewEncapsulation.None,
 })
 export class ProductReviewsComponent implements OnInit {
-  @Input() productId?: string = '';
+  @Input() productId?: number;
   @Input() productImageURL!: string;
   reviews: ProductReviewModel[] = [];
   displayedReviews: ProductReviewModel[] = [];
@@ -17,6 +18,9 @@ export class ProductReviewsComponent implements OnInit {
   hasReviews = false;
   private readonly reviewPageSize: number = 2;
   private reviewPageIndex = 0;
+
+  @Input() reviewTitle = 'Reviews';
+  @Input() addReviewButtonLabel = '';
 
   constructor(private productService: ProductService) {}
 

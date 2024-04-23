@@ -32,7 +32,7 @@ export interface Product {
   mainCategories: BaseResponseModel<ProductCategory>;
   safetyDataSheet: ImageModel;
   ingredients: ImageModel;
-  availableOptions: ListResponseModel<AvailableOption>;
+  availableOptions: ListResponseModel<Product>;
 }
 
 interface ProductFragrance {
@@ -65,7 +65,7 @@ interface ProductCategory {
   pageBannerDescription: string;
 }
 
-interface AvailableOption {
+export interface ProductAvailableOption {
   title: string;
   createdAt: string;
   updatedAt: string;

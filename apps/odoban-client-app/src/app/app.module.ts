@@ -34,7 +34,7 @@ import { ProductDetailsAccordianMenuComponent } from './shared/components/produc
 import { ProductReviewsComponent } from './shared/components/product-reviews/product-reviews.component';
 import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
-import { SprayPageComponent } from './pages/spray-page/spray-page.component';
+import { CategoryPageComponent } from './pages/category-page/category-page.component';
 import { ScentLandingPageComponent } from './pages/scent-landing-page/scent-landing-page.component';
 import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
 import { BlogPageComponent } from './pages/blog-page/blog-page.component';
@@ -76,6 +76,7 @@ import { HomeState } from './store/home/home.state';
 import { BlogState } from './store/blog/blog.state';
 import { BlogPageState } from './store/blog-page/blog-page.state';
 import { FaqState } from './store/faq/faq.state';
+import { ProductPageState } from './store/product-page/product-page.state';
 
 @NgModule({
   declarations: [
@@ -101,7 +102,7 @@ import { FaqState } from './store/faq/faq.state';
     ScentLandingPageComponent,
     ApplicationLandingComponent,
     ApplicationsPageComponent,
-    SprayPageComponent,
+    CategoryPageComponent,
     AllProductsPageComponent,
     YoutubeSectionComponent,
     ProductHomePageComponent,
@@ -138,6 +139,7 @@ import { FaqState } from './store/faq/faq.state';
         ApplicationPageState,
         BlogPageState,
         CategoryPageState,
+        ProductPageState,
         FaqPageState,
         AboutState,
         WhereToBuyState,

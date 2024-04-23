@@ -1,101 +1,118 @@
-
-import { Component, OnInit } from '@angular/core';
-import { ProductModel } from '../../shared/models/product.model';
-import { ProductService} from '../../services/product.service';
+import { Component, OnInit, ViewEncapsulation } from '@angular/core';
+import { ProductService } from '../../services/product.service';
 import { ActivatedRoute, Router } from '@angular/router';
-import { combineLatest } from 'rxjs';
-import { CarouselComponentModel, CarouselOption } from '@odoban-web-experience/odoban-ui-library';
+import { Observable, combineLatest } from 'rxjs';
+import {
+  CarouselComponentModel,
+  CarouselOption,
+} from '@odoban-web-experience/odoban-ui-library';
+import { Select, Store } from '@ngxs/store';
+import * as ProductPageActions from '../../store/product-page/product-page.actions';
+import { ProductPageState } from '../../store/product-page/product-page.state';
+import { ProductPage } from '../../model/product-page.model';
+import { CategoryState } from '../../store/category/category.state';
+import { Category } from '../../model/category.model';
+import { Product } from '../../model/product.model';
+import { Fragrance } from '../../model/fragrance.model';
+import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 
 @Component({
   selector: 'odoban-web-experience-product-page',
   templateUrl: './product-page.component.html',
   styleUrls: ['./product-page.component.scss'],
+  encapsulation: ViewEncapsulation.None,
 })
+export class ProductPageComponent implements OnInit {
+  product = {} as Product | undefined;
+  scents = [] as Fragrance[];
+  selectedScent = {} as Product;
+  rating = 0;
 
-export class ProductPageComponent implements OnInit{
-  product: ProductModel | undefined;
-  selectedScent!: { label: string, image: string, color: string, background: string };
+  readonly ImageSize = ImageSize;
 
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
-    cards: [
-      {
-        imageUrl: '',
-        title: 'Product A',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product B',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product C',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product D',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product E',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product F',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product G',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product H',
-      },
-      {
-        imageUrl:
-          'http://2.bp.blogspot.com/-YXli7ZMOgVY/WBl_P5ervcI/AAAAAAAAA1g/vSXn_ZU6OZ4Bi45uEgoXfn64TsLfxVz7wCK4B/s1600/SPRAY-BOTTLE.png',
-        title: 'Product I',
-      },
-    ],
+    cards: [],
   };
+
+  // @ts-ignore
+  @Select(ProductPageState.productPage) productPage$: Observable<ProductPage>;
+  // @ts-ignore
+  @Select(CategoryState.categories) categories$: Observable<Category[]>;
+
+  productPage = {} as ProductPage;
 
   constructor(
     private productService: ProductService,
     private route: ActivatedRoute,
-    private router: Router
-  ) {}
+    private router: Router,
+    private store: Store
+  ) {
+    this.initData();
+    this.setData();
+  }
 
-  ngOnInit(): void {
-    combineLatest([
-      this.route.params,
-      this.route.queryParams
-    ]).subscribe(([params, queryParams]) => {
-      const productId = params['id'];
-      const scentLabel = queryParams['scent'];
-      this.loadProduct(productId, scentLabel);
+  initData() {
+    this.store.dispatch(new ProductPageActions.FetchAll());
+  }
+
+  setData() {
+    this.productPage$.subscribe((productPage: ProductPage) => {
+      this.productPage = productPage;
     });
   }
 
-  loadProduct(productId: string, scentLabel?: string): void {
-    this.product = this.productService.getProductById(productId);
-    if (this.product) {
-      this.selectedScent = this.product.scents.find(scent => scent.label === scentLabel)
-        || this.product.scents[0];
-    }
+  ngOnInit(): void {
+    combineLatest([this.route.params, this.route.queryParams]).subscribe(
+      ([params, queryParams]) => {
+        const productId = params['id'];
+        const scentLabel = queryParams['scent'];
+        this.loadProduct(productId, scentLabel);
+      }
+    );
+
+    combineLatest([this.categories$, this.productPage$]).subscribe(
+      ([categories, productPage]) => {
+        if (!categories || categories.length == 0) return;
+        let cards = [
+          {
+            title: productPage.productSlider.allProductsLabel,
+            imageUrl:
+              productPage.productSlider.allProductsImage.data.attributes.formats
+                .thumbnail.url,
+          },
+        ];
+        categories.forEach((cat) => {
+          cards.push({
+            title: cat.name,
+            imageUrl:
+              cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
+              '',
+          });
+        });
+        this.carouselOptions.cards = cards;
+      }
+    );
   }
 
-  selectScent(scent: { label: string, image: string, color: string, background: string }): void {
+  loadProduct(productId: number, scentLabel?: string): void {
+    this.productService.getProductById(productId).subscribe((product) => {
+      this.product = product;
+      /*
+      if (this.product) {
+        this.selectedScent =
+          this.product.scents.find((scent) => scent.label === scentLabel) ||
+          this.product.scents[0];
+      }
+      */
+    });
+  }
+
+  selectScent(scent: Product): void {
     this.selectedScent = scent;
     this.router.navigate([], {
       relativeTo: this.route,
-      queryParams: { scent: scent.label },
+      queryParams: { scent: scent.title },
       queryParamsHandling: 'merge',
     });
   }

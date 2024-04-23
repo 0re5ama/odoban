@@ -12,7 +12,7 @@ import { OdoShowPageComponent } from './pages/odo-show-page/odo-show-page.compon
 import { ProductHomePageComponent } from './pages/product-home-page/product-home-page.component';
 import { ScentPageComponent } from './pages/scent-page/scent-page.component';
 import { AllProductsPageComponent } from './pages/all-products-page/all-products-page.component';
-import { SprayPageComponent } from './pages/spray-page/spray-page.component';
+import { CategoryPageComponent } from './pages/category-page/category-page.component';
 import { ScentLandingPageComponent } from './pages/scent-landing-page/scent-landing-page.component';
 import { ApplicationLandingComponent } from './pages/application-landing/application-landing.component';
 import { BlogPageComponent } from './pages/blog-page/blog-page.component';
@@ -39,7 +39,7 @@ const routes: Routes = [
   { path: 'application-landing', component: ApplicationLandingComponent },
   { path: 'applications', component: ApplicationsPageComponent },
   { path: 'applications/:id', component: ApplicationsPageComponent },
-  { path: 'spray/:id', component: SprayPageComponent },
+  { path: 'categories/:id', component: CategoryPageComponent },
   { path: 'blog', component: BlogPageComponent },
   { path: 'blog-detail', component: BlogDetailComponent },
   { path: 'contact-us', component: ContactUsComponent },

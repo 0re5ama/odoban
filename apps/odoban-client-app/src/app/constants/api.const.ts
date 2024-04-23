@@ -71,5 +71,5 @@ export class APIConstants {
 
   public static fetchBlogPageUrl = APIConstants.rootPath + '/blog-page';
 
-  public static fetchProductPageUrl = APIConstants.rootPath + '/main-categories-page';
+  public static fetchProductPageUrl = APIConstants.rootPath + '/product-page';
 }

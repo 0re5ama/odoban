@@ -10,7 +10,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class ReviewFormComponent {
   @Input() productImageURL!: string;
-  @Input() productId!: string;
+  @Input() productId?: number;
 
   value!: number;
 

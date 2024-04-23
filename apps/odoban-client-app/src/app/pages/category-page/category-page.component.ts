@@ -17,12 +17,12 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { ProductImageCard } from 'libs/odoban-ui-library/src/lib/product-image-card/product-image-card.model';
 
 @Component({
-  selector: 'odoban-web-experience-spray-page',
-  templateUrl: './spray-page.component.html',
-  styleUrl: './spray-page.component.scss',
+  selector: 'odoban-web-experience-category-page',
+  templateUrl: './category-page.component.html',
+  styleUrl: './category-page.component.scss',
   encapsulation: ViewEncapsulation.None,
 })
-export class SprayPageComponent {
+export class CategoryPageComponent {
   // @ts-ignore
   @Select(ApplicationState.applications) applications$: Observable<
     Application[]
