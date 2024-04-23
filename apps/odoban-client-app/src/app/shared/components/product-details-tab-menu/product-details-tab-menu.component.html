@@ -1,19 +1,15 @@
-<owe-tab-menu [items]="menuItems"></owe-tab-menu>
+<div class="md:mt-3 product-menu-tab">
+  <owe-tab-menu [items]="menuItems"></owe-tab-menu>
+</div>
 <div class="content">
   <ng-container [ngSwitch]="activeContent">
     <div *ngSwitchCase="'More Details'">
-      <div
-        class="flex flex-column flex-wrap more-details-text-container"
-        [innerHTML]="product?.productDetails"
-      ></div>
+      <div class="flex flex-column flex-wrap more-details-text-container" [innerHTML]="product?.productDetails"></div>
     </div>
     <div *ngSwitchCase="'Directions'" [innerHTML]="product?.directions"></div>
     <div *ngSwitchCase="'FAQs'" [innerHTML]="product?.faqs">
       <!--owe-accordion [faqs]="productDetails.faqs"></owe-accordion-->
     </div>
-    <div
-      *ngSwitchCase="'SDS & Ingredients'"
-      [innerHTML]="product?.ingredients"
-    ></div>
+    <div *ngSwitchCase="'SDS & Ingredients'" [innerHTML]="product?.ingredients"></div>
   </ng-container>
 </div>
