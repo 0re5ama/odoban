@@ -7,13 +7,13 @@ h3 {
 }
 
 .product-page-container {
-  background: #FFFFFF;
+  background: #ffffff;
 }
 
 .product-detail-container {
   box-sizing: border-box;
   width: 100%;
-  background: #EFEFEF;
+  background: #efefef;
   min-height: 30rem;
 
   .product-image-container {
@@ -25,36 +25,39 @@ h3 {
 
     .product-background {
       width: 90%;
-      height: 100%;
-      position: absolute;
-      z-index: 2;
 
       img {
         width: 100%;
-        height: 100%;
         object-fit: cover;
+        height: 770px;
+        object-position: 0 -390px;
+        @media (max-width: 767px) {
+          width: 320px;
+          height: 440px;
+          object-position: 0 -290px;
+        }
       }
     }
 
     .product-image {
-      width: auto;
-      height: 90%;
       position: absolute;
-      top: 5%;
-      left: 17%;
+      top: 60px;
+      left: 0;
       z-index: 3;
 
       img {
         width: 100%;
-        height: 100%;
-        object-fit: contain;
+        @media (max-width: 767px) {
+          width: auto;
+          height: 360px;
+        }
       }
     }
   }
 
   .product-detail-body {
     flex-grow: 1;
-    padding: 4rem 2rem 1rem 2rem;
+    padding: 10rem 2rem 1rem 2rem;
 
     .product-title h2 {
       margin: 0;
@@ -84,8 +87,7 @@ h3 {
 }
 
 .available-scents {
-  background: #EFEFEF;
-  padding: 0 10% 2rem 42%;
+  background: #efefef;
 
   h3 {
     margin: 0 0 2rem 0;
@@ -100,14 +102,19 @@ h3 {
     flex-wrap: wrap;
     padding: 0 5rem 0 0;
     .scent-option {
-      width: 4rem;
-      height: 4rem;
+      width: 8rem;
+      height: 8rem;
+      padding: 10px;
       display: flex;
       justify-content: center;
       align-items: center;
       flex-wrap: wrap;
       cursor: pointer;
       transition: background-color 0.3s;
+      @media (max-width: 767px) {
+        width: 6rem;
+        height: 6rem;
+      }
 
       &.selected {
       }
@@ -125,17 +132,17 @@ h3 {
   h3 {
     font-size: 1.5rem;
     color: $primary;
-    padding-left: 3rem;
+    padding-left: 2rem;
   }
   .product-detail-container {
-      .product-background {
-        width: 100% !important;
-        img {
-          width: 100%;
-          height: 100%;
-          object-fit: cover;
-        }
+    .product-background {
+      width: 100% !important;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
       }
+    }
 
     .product-detail-body {
       padding: 2rem 1rem 0 1rem;
@@ -171,8 +178,6 @@ h3 {
   }
 
   .available-scents {
-    padding: 1rem 2rem;
-
     h3 {
       margin: 0.4rem 0;
       font-size: 1rem;
@@ -184,4 +189,3 @@ h3 {
     }
   }
 }
-

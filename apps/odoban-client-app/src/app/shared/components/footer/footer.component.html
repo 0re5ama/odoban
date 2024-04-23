@@ -7,7 +7,7 @@
   <div *ngFor="let footerLogo of footer.footerLogos" class="flex footer-image-container">
     <a [href]="footerLogo.menuSubItemURL">
       <owe-image *ngIf="footerLogo.menuSubItemIcon" [image]="footerLogo.menuSubItemIcon"
-                 [imageSize]="ImageSize.thumbnail" className="footer-image" />
+        [imageSize]="ImageSize.thumbnail" className="footer-image" />
 
 
 
@@ -28,7 +28,7 @@
 
           <div *ngFor="let item of menu.menuSubItems" class="py-1">
             <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
-                item.menuSubItemLabel
+              item.menuSubItemLabel
               }}</a>
           </div>
         </div>
@@ -41,7 +41,7 @@
 
         <p>{{ footer.newsletterDescription }}</p>
         <owe-button (click)="showDialog()" [label]="footer.newsletterButtonLabel"
-                    styleClass="footer-button-newsletter"></owe-button>
+          styleClass="footer-button-newsletter"></owe-button>
 
 
       </div>
@@ -81,7 +81,7 @@
 
 
         <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
-            item.menuSubItemLabel
+          item.menuSubItemLabel
           }}</a>
       </span>
     </div>
@@ -116,7 +116,7 @@
 
         <div *ngFor="let item of menu.menuSubItems" class="py-1">
           <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
-              item.menuSubItemLabel
+            item.menuSubItemLabel
             }}</a>
         </div>
       </div>
@@ -124,7 +124,7 @@
     <div class="flex footer-sub-menu">
       <span class="text-xs pb-2" *ngFor="let item of footer.otherLinks" class="py-1">
         <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
-            item.menuSubItemLabel
+          item.menuSubItemLabel
           }}</a>
       </span>
     </div>
@@ -146,4 +146,3 @@
     </div>
   </div>
 </div>
-No newline at end of file
