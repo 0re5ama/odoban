@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
@@ -18,6 +18,7 @@ import { Category } from '../../model/category.model';
   selector: 'odoban-web-experience---scent-landing-page',
   templateUrl: './scent-landing-page.component.html',
   styleUrl: './scent-landing-page.component.scss',
+  encapsulation: ViewEncapsulation.None,
 })
 export class ScentLandingPageComponent {
   // @ts-ignore
