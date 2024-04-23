@@ -2,6 +2,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
+  ProductCardComponentModel,
   SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
@@ -177,7 +178,7 @@ export class HomePageComponent {
     combineLatest([this.categories$, this.home$]).subscribe(
       ([categories, home]) => {
         if (!home || !categories || categories.length == 0) return;
-        let cards = [
+        const cards: ProductCardComponentModel[] = [
           {
             title: home.productSlider
               ? home.productSlider.allProductsLabel
@@ -195,7 +196,7 @@ export class HomePageComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
-            link: ['spray', cat.categoryId],
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;

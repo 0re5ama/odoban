@@ -6,6 +6,7 @@ import { Fragrance } from '../../model/fragrance.model';
 import {
   CarouselComponentModel,
   CarouselOption,
+  ProductCardComponentModel,
   SliderFooter,
   SliderMenuCardComponentModel,
   SliderMenuItem,
@@ -138,7 +139,7 @@ export class ProductHomePageComponent {
     combineLatest([this.categories$, this.productHomePage$]).subscribe(
       ([categories, productHomePage]) => {
         if (!categories || categories.length == 0) return;
-        const cards = [
+        const cards: ProductCardComponentModel[] = [
           {
             title: productHomePage.productSlider
               ? productHomePage.productSlider.allProductsLabel
@@ -147,6 +148,7 @@ export class ProductHomePageComponent {
               ? productHomePage.productSlider.allProductsImage.data.attributes
                   .formats.thumbnail.url
               : '',
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -155,6 +157,7 @@ export class ProductHomePageComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;

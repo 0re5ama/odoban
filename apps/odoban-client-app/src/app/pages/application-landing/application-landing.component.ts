@@ -2,6 +2,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
+  ProductCardComponentModel,
 } from '@odoban-web-experience/odoban-ui-library';
 import { Application } from '../../model/application.model';
 import { ApplicationState } from '../../store/application/application.state';
@@ -67,7 +68,7 @@ export class ApplicationLandingComponent {
       ([categories, applicationLanding]) => {
         if (!applicationLanding || !categories || categories.length == 0)
           return;
-        let cards = [
+        let cards: ProductCardComponentModel[] = [
           {
             title: applicationLanding.productSlider
               ? applicationLanding.productSlider.allProductsLabel
@@ -76,6 +77,7 @@ export class ApplicationLandingComponent {
               ? applicationLanding.productSlider.allProductsImage.data
                   .attributes.formats.thumbnail.url
               : '',
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -84,6 +86,7 @@ export class ApplicationLandingComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;

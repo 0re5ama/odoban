@@ -2,6 +2,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselOption,
   CarouselComponentModel,
+  ProductCardComponentModel,
 } from '@odoban-web-experience/odoban-ui-library';
 import { InfoBannerModel } from '../../shared/components/info-banner/info-banner.model';
 import { ApplicationState } from '../../store/application/application.state';
@@ -129,12 +130,13 @@ export class CategoryPageComponent {
     combineLatest([this.categories$, this.categoryPage$]).subscribe(
       ([categories, categoryPage]) => {
         if (!categories || categories.length == 0) return;
-        let cards = [
+        const cards: ProductCardComponentModel[] = [
           {
             title: categoryPage.productSlider.allProductsLabel,
             imageUrl:
               categoryPage.productSlider.allProductsImage.data.attributes
                 .formats.thumbnail.url,
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -143,6 +145,7 @@ export class CategoryPageComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;

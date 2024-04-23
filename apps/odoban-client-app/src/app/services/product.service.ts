@@ -1,6 +1,4 @@
 import { Injectable } from '@angular/core';
-import { ProductModel } from '../shared/models/product.model';
-import { ProductReviewModel } from '../shared/models/product-review-model';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { APIConstants } from '../constants/api.const';
 import {
@@ -29,16 +27,16 @@ export class ProductService {
           const product =
             res.data.find((p) => p.id == id) || ({} as ProductResponseModel);
           product.attributes.productId = id;
-          const options = product.attributes.availableOptions.data.map(
-            (opt) => {
+          const options = product.attributes.availableOptions.data
+            .map((opt) => {
               let prod =
                 res.data.find((p) => p.id == opt.id) ||
                 ({} as ProductResponseModel);
               if (prod && prod.attributes) prod.attributes.productId = opt.id;
               return prod;
-            }
-          );
-          product.attributes.availableOptions = { data: [product, ...options] };
+            })
+            .filter((x) => x.id);
+          product.attributes.availableOptions = { data: options };
           return product.attributes;
         })
       );

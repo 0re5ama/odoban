@@ -2,6 +2,7 @@ import { Component, ViewEncapsulation } from '@angular/core';
 import {
   CarouselComponentModel,
   CarouselOption,
+  ProductCardComponentModel,
 } from '@odoban-web-experience/odoban-ui-library';
 import { Select, Store } from '@ngxs/store';
 import { Fragrance } from '../../model/fragrance.model';
@@ -62,12 +63,13 @@ export class ScentLandingPageComponent {
     combineLatest([this.categories$, this.scentLanding$]).subscribe(
       ([categories, scentLanding]) => {
         if (!categories || categories.length == 0) return;
-        let cards = [
+        const cards: ProductCardComponentModel[] = [
           {
             title: scentLanding.productSlider.allProductsLabel,
             imageUrl:
               scentLanding.productSlider.allProductsImage.data.attributes
                 .formats.thumbnail.url,
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -76,6 +78,7 @@ export class ScentLandingPageComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;

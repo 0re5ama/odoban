@@ -137,7 +137,7 @@ export class ApplicationsPageComponent {
     combineLatest([this.categories$, this.applicationPage$]).subscribe(
       ([categories, applicationPage]) => {
         if (!applicationPage || !categories || categories.length == 0) return;
-        let cards = [
+        const cards: ProductCardComponentModel[] = [
           {
             title: applicationPage.productSlider
               ? applicationPage.productSlider.allProductsLabel
@@ -146,6 +146,7 @@ export class ApplicationsPageComponent {
               ? applicationPage.productSlider.allProductsImage.data.attributes
                   .formats.thumbnail.url
               : '',
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -154,6 +155,7 @@ export class ApplicationsPageComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;

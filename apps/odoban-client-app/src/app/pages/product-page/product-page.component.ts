@@ -5,6 +5,7 @@ import { Observable, combineLatest } from 'rxjs';
 import {
   CarouselComponentModel,
   CarouselOption,
+  ProductCardComponentModel,
 } from '@odoban-web-experience/odoban-ui-library';
 import { Select, Store } from '@ngxs/store';
 import * as ProductPageActions from '../../store/product-page/product-page.actions';
@@ -27,10 +28,10 @@ import { Review } from '../../model/review.model';
 export class ProductPageComponent implements OnInit {
   product = {} as Product | undefined;
   scents = [] as Fragrance[];
-  selectedScent = {} as Product;
   selectedFrag = {} as Fragrance;
   rating = 0;
   reviews = [] as Review[];
+  productId?: number;
 
   readonly ImageSize = ImageSize;
 
@@ -72,6 +73,7 @@ export class ProductPageComponent implements OnInit {
     combineLatest([this.route.params, this.route.queryParams]).subscribe(
       ([params, queryParams]) => {
         const productId = params['id'];
+        this.productId = productId;
         const scentLabel = queryParams['scent'];
         this.loadProduct(productId, scentLabel);
       }
@@ -80,12 +82,13 @@ export class ProductPageComponent implements OnInit {
     combineLatest([this.categories$, this.productPage$]).subscribe(
       ([categories, productPage]) => {
         if (!categories || categories.length == 0) return;
-        let cards = [
+        const cards: ProductCardComponentModel[] = [
           {
             title: productPage.productSlider.allProductsLabel,
             imageUrl:
               productPage.productSlider.allProductsImage.data.attributes.formats
                 .thumbnail.url,
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -94,6 +97,7 @@ export class ProductPageComponent implements OnInit {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;
@@ -108,6 +112,11 @@ export class ProductPageComponent implements OnInit {
         .getProductReviewById(productId)
         .subscribe((reviews) => {
           this.reviews = reviews || [];
+          const sum = this.reviews.reduce(
+            (acc, review) => acc + review.rating,
+            0
+          );
+          this.rating = Math.ceil(sum / this.reviews.length);
         });
     });
   }

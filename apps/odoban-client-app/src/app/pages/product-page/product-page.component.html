@@ -18,7 +18,7 @@
       </div>
       <div class="product-rating">
         <owe-rating
-          [value]="0"
+          [value]="rating"
           [readonly]="true"
           [styleClass]="'product-detail'"
         >
@@ -40,11 +40,11 @@
         *ngFor="let option of product?.availableOptions?.data"
         class="scent-option"
         [ngClass]="{
-          selected: option.attributes?.title === selectedScent.title
+          selected: option.id == productId
         }"
         [ngStyle]="{
           'background-color':
-            option.attributes?.title === selectedScent.title
+            option.id == productId
               ? option.attributes.fragrance.data.attributes.color
               : '#D9D9D9'
         }"
@@ -67,7 +67,7 @@
 </div>
 <odoban-web-experience-product-reviews
   [productId]="product?.productId"
-  [productImageURL]="selectedScent?.productImage?.data?.attributes?.url || ''"
+  [productImageURL]="product?.productImage?.data?.attributes?.url || ''"
   [reviewTitle]="productPage.reviewTitle"
   [addReviewButtonLabel]="productPage.addReviewButtonLabel"
   [reviews]="reviews"

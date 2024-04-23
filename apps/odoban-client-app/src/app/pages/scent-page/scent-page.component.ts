@@ -130,12 +130,13 @@ export class ScentPageComponent {
     combineLatest([this.categories$, this.scentPage$]).subscribe(
       ([categories, scentPage]) => {
         if (!categories || categories.length == 0) return;
-        let cards = [
+        const cards: ProductCardComponentModel[] = [
           {
             title: scentPage.productSlider.allProductsLabel,
             imageUrl:
               scentPage.productSlider.allProductsImage.data.attributes.formats
                 .thumbnail.url,
+            link: ['all-products'],
           },
         ];
         categories.forEach((cat) => {
@@ -144,6 +145,7 @@ export class ScentPageComponent {
             imageUrl:
               cat.categoryImage?.data?.attributes?.formats?.thumbnail?.url ??
               '',
+            link: ['categories', cat.categoryId],
           });
         });
         this.carouselOptions.cards = cards;
