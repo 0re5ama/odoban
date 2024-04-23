@@ -3,103 +3,35 @@
 <odoban-web-experience-header-banner></odoban-web-experience-header-banner>
 
 <div class="owe-container">
-    <div class="blog-content">
-
-        <img src="/assets/odo-blog.jpg" class="blog-featured-image" />
-        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
-            industry's
-            standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to
-            make
-            a type specimen book. It has survived not only five centuries, but also the leap into electronic
-            typesetting,
-            remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets
-            containing
-            Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including
-            versions
-            of Lorem Ipsum.</p>
-        <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking
-            at
-            its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as
-            opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing
-            packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem
-            ipsum'
-            will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes
-            by
-            accident, sometimes on purpose (injected humour and the like).</p>
-        <h2>Here are some ways to prevent musty odors in clothes and towels: </h2>
-        <ul>
-            <li>
-                Dehumidify and treat trouble areas. Moisture control is key to preventing mold growth. Certain rooms in
-                your
-                home, like bathrooms and closets, can be more hospitable to mold and mildew due to increased humidity
-                (more
-                water vapor is present in the air) and lack of air flow. Consider using a dehumidifier in these spaces
-                to
-                remove moisture in the air and treat surfaces regularly with OdoBan to help prevent mold and mildew
-                growth.
-            </li>
-            <li>
-                Dehumidify and treat trouble areas. Moisture control is key to preventing mold growth. Certain rooms in
-                your
-                home, like bathrooms and closets, can be more hospitable to mold and mildew due to increased humidity
-                (more
-                water vapor is present in the air) and lack of air flow. Consider using a dehumidifier in these spaces
-                to
-                remove moisture in the air and treat surfaces regularly with OdoBan to help prevent mold and mildew
-                growth.
-            </li>
-            <li>
-                Dehumidify and treat trouble areas. Moisture control is key to preventing mold growth. Certain rooms in
-                your
-                home, like bathrooms and closets, can be more hospitable to mold and mildew due to increased humidity
-                (more
-                water vapor is present in the air) and lack of air flow. Consider using a dehumidifier in these spaces
-                to
-                remove moisture in the air and treat surfaces regularly with OdoBan to help prevent mold and mildew
-                growth.
-            </li>
-        </ul>
-        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
-            industry's
-            standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to
-            make
-            a type specimen book. It has survived not only five centuries, but also the leap into electronic
-            typesetting,
-            remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets
-            containing
-            Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including
-            versions
-            of Lorem Ipsum.</p>
-        <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking
-            at
-            its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as
-            opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing
-            packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem
-            ipsum'
-            will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes
-            by
-            accident, sometimes on purpose (injected humour and the like).</p>
-    </div>
-    <div class="blog-footer">
-        <a href="#">
-            <span>
-                < </span>
-                    <div>
-                        <p>Previous</p>
-                        <span>How to Get Mildew Smell Out of CHow to Get Mildew Smell Out of Clothes How to Get Mildew Smell Out of ClothesHow to Get Mildew Smell Out of Clothes</span>
-                    </div>
-        </a>
-        <a href="#">
-            <div>
-                <p>Next</p>
-                <span>How to Get Mildew Smell Out of CHow to Get Mildew Smell Out of Clothes How to Get Mildew Smell Out of ClothesHow to Get Mildew Smell Out of Clothes</span>
-            </div>
-            <span>></span>
-        </a>
-    </div>
+  <div class="blog-content">
+    <owe-image className="blog-featured-image" [image]="post.coverImage" />
+    <div [innerHTML]="post.content"></div>
+  </div>
+  <div class="blog-footer">
+    <a href="#">
+      <span> < </span>
+      <div>
+        <p>Previous</p>
+        <span
+        >How to Get Mildew Smell Out of CHow to Get Mildew Smell Out of
+          Clothes How to Get Mildew Smell Out of ClothesHow to Get Mildew Smell
+          Out of Clothes</span
+        >
+      </div>
+    </a>
+    <a href="#">
+      <div>
+        <p>Next</p>
+        <span
+        >How to Get Mildew Smell Out of CHow to Get Mildew Smell Out of
+          Clothes How to Get Mildew Smell Out of ClothesHow to Get Mildew Smell
+          Out of Clothes</span
+        >
+      </div>
+      <span>></span>
+    </a>
+  </div>
 </div>
-
-
 <div class="pt-6">
     <odoban-web-experience-footer></odoban-web-experience-footer>
 </div>

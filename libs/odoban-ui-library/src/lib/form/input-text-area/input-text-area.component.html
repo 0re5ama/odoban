@@ -1,14 +1,3 @@
-<!--<div class='text-area-container flex'>-->
-<!--  <textarea rows='5' cols='100' pInputTextarea [formControlName]="controlName" [placeholder]='placeholder'></textarea>-->
-<!--</div>-->
 <div class='text-area-container flex'>
-  <textarea
-
-    rows='5'
-    cols='100'
-    pInputTextarea
-    (input)="onInput($event)"
-    [placeholder]='placeholder'></textarea>
-
+  <textarea pInputTextarea (input)="onInput($event)" [placeholder]='placeholder'></textarea>
 </div>
-

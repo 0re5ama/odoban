@@ -2,10 +2,13 @@
   <odoban-web-experience-header></odoban-web-experience-header>
 </div>
 <div>
-  <odoban-web-experience-info-banner [list]="false" [infoBanner]="infoBannerContent">
+  <odoban-web-experience-info-banner
+    [list]="false"
+    [infoBanner]="infoBannerContent"
+  >
   </odoban-web-experience-info-banner>
 </div>
-<h3 class="pt-3 md:pt-4">Our Products</h3>
+<h3 class="pt-3 md:pt-4">{{ home.productSlider?.sectionLabel }}</h3>
 <div class="pt-1 mx-3 md:mx-8">
   <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
 </div>
@@ -13,32 +16,46 @@
   <owe-info-couple-cards [card]="coupleCard"></owe-info-couple-cards>
 </div>
 <h3 class="pt-3 md:pt-4" style="text-align: center">
-  {{ home.blog?.sectionLabel }}
+  {{ home.blog?.sectionLabel || '' }}
 </h3>
 <div class="home-card-list pt-3">
-  <owe-tab-card [tabCardModel]="tabMenu" [postCategories]="postCategories"></owe-tab-card>
+  <owe-tab-card
+    [tabCardModel]="tabMenu"
+    [postCategories]="postCategories"
+  ></owe-tab-card>
 </div>
 <div class="pt-6">
-  <owe-slider-menu-card [sliderMenuCardModel]="sliderMenu" [sliderFooter]="SliderFooter.Products">
+  <owe-slider-menu-card
+    [sliderMenuCardModel]="sliderMenu"
+    [sliderFooter]="SliderFooter.Products"
+  >
   </owe-slider-menu-card>
 </div>
 <div class="pt-6">
-  <owe-photo-banner [imageUrl]="home.photoBannerImage?.data?.attributes?.url || ''"
-    [buttonText]="home.photoBannerButtonLabel"></owe-photo-banner>
+  <owe-photo-banner
+    [imageUrl]="home.photoBannerImage?.data?.attributes?.url || ''"
+    [buttonText]="home.photoBannerButtonLabel"
+    [link]="['odobandits']"
+  ></owe-photo-banner>
 </div>
 <h3 class="pt-4 pl-0" style="text-align: center">{{ home.whereSoldTitle }}</h3>
 <div id="retailer-carousel" class="py-3 px-7">
-  <owe-carousel [carouselOptions]="carouselImage" autoplayInterval="3000"></owe-carousel>
+  <owe-carousel
+    [carouselOptions]="carouselImage"
+    autoplayInterval="3000"
+  ></owe-carousel>
 </div>
 <div>
-  <odoban-web-experience-newsletter [newsletter]="{
-  id: '12345',
-  newsletterTitle: 'Get product updates, tips & tricks & more!',
-  nameLabel: 'Name',
-  emailLabel: 'Email Address',
-  buttonLabel: 'Subscribe',
-}
-"></odoban-web-experience-newsletter>
+  <odoban-web-experience-newsletter
+    [newsletter]="{
+    id: '12345',
+    newsletterTitle: 'Get product updates, tips & tricks & more!',
+    nameLabel: 'Name',
+    emailLabel: 'Email Address',
+    buttonLabel: 'Subscribe',
+  }
+  "
+  ></odoban-web-experience-newsletter>
 </div>
 <div class="pt-6">
   <odoban-web-experience-footer></odoban-web-experience-footer>
