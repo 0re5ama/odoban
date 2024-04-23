@@ -41,7 +41,6 @@ export class BlogPageComponent {
 
   setData() {
     this.blogPage$.subscribe((blogPage) => {
-      console.log('bbbbbbbbbbb', blogPage);
       this.blogPage = blogPage;
     });
 

@@ -114,7 +114,6 @@ export class ApplicationsPageComponent {
       bgColor: scent?.color,
       link: ['products', prod.id],
     }));
-    console.log('opopopop', this.productOptions);
 
     this.scentProductCard = {
       title: scent?.name || '',

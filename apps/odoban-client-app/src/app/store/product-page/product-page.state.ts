@@ -32,7 +32,6 @@ export class ProductPageState {
   fetchAll(ctx: StateContext<ProductPageStateModel>) {
     return this.productPageService.fetchProductPage().pipe(
       tap((result) => {
-        console.log('pageres', result);
         const state = ctx.getState();
         ctx.setState({
           ...state,

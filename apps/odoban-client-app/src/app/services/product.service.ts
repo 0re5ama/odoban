@@ -54,7 +54,6 @@ export class ProductService {
           const reviews =
             res.data.filter((p) => p.attributes.product.data.id == id) ||
             ({} as ReviewResponseModel);
-          console.log('rererererere', reviews, res.data);
           return reviews.map((rev) => rev.attributes);
         })
       );
