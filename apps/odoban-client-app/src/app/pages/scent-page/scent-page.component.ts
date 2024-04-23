@@ -83,6 +83,7 @@ export class ScentPageComponent {
       title: prod.attributes.title,
       actionButtonLabel: this.scentPage.productLinkButtonLabel,
       bgColor: scent?.color,
+      link: ['products', prod.id],
     }));
 
     this.scentProductCard = {
@@ -99,27 +100,6 @@ export class ScentPageComponent {
   carouselOptions: CarouselComponentModel = {
     carouselOption: CarouselOption.PRODUCT_CARD,
     cards: [],
-  };
-
-  carouselImage: CarouselComponentModel = {
-    carouselOption: CarouselOption.IMAGE_CARD,
-    images: [
-      {
-        image: 'assets/walmart.png',
-      },
-      {
-        image: 'assets/home-depot.png',
-      },
-      {
-        image: 'assets/sams-club.png',
-      },
-      {
-        image: 'assets/ace-hardware.png',
-      },
-      {
-        image: 'assets/dollar-general.png',
-      },
-    ],
   };
 
   scentProductCard: TitleTextCardComponentModel = {
@@ -140,7 +120,7 @@ export class ScentPageComponent {
   };
 
   ngOnInit(): void {
-    combineLatest([this.route.params, this.fragrances$]).subscribe(
+    combineLatest([this.route.params, this.scentPage$]).subscribe(
       ([params]) => {
         const fragranceId: number = params['id'];
         this.loadScent(fragranceId);

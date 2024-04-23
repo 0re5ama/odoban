@@ -9,6 +9,11 @@ import {
   ProductResponseModel,
 } from '../model/product.model';
 import { Observable, map, tap } from 'rxjs';
+import {
+  FetchReviewResponseModel,
+  Review,
+  ReviewResponseModel,
+} from '../model/review.model';
 
 @Injectable({
   providedIn: 'root',
@@ -22,14 +27,18 @@ export class ProductService {
       .pipe(
         map((res) => {
           const product =
-            res.data.find((p) => p.id === +id) || ({} as ProductResponseModel);
+            res.data.find((p) => p.id == id) || ({} as ProductResponseModel);
+          product.attributes.productId = id;
           const options = product.attributes.availableOptions.data.map(
-            (opt) =>
-              res.data.find((p) => p.id === opt.id) ||
-              ({} as ProductResponseModel)
+            (opt) => {
+              let prod =
+                res.data.find((p) => p.id == opt.id) ||
+                ({} as ProductResponseModel);
+              if (prod && prod.attributes) prod.attributes.productId = opt.id;
+              return prod;
+            }
           );
-          product.attributes.availableOptions = { data: options };
-          console.log('ppppppp', product);
+          product.attributes.availableOptions = { data: [product, ...options] };
           return product.attributes;
         })
       );
@@ -37,9 +46,19 @@ export class ProductService {
     return res;
   }
 
-  getProductReviewById(id: number): ProductReviewModel[] | undefined {
-    // return this.reviews.filter((review) => review.productId === id);
-    return undefined;
+  getProductReviewById(id: number): Observable<Review[] | undefined> {
+    const res = this.http
+      .get<FetchReviewResponseModel>(APIConstants.fetchReviewsUrl)
+      .pipe(
+        map((res) => {
+          const reviews =
+            res.data.filter((p) => p.attributes.product.data.id == id) ||
+            ({} as ReviewResponseModel);
+          console.log('rererererere', reviews, res.data);
+          return reviews.map((rev) => rev.attributes);
+        })
+      );
+    return res;
   }
 
   fetchProductById() {

@@ -1,5 +1,6 @@
 import { Component, Input, ViewEncapsulation } from '@angular/core';
 import { ProductCardComponentModel } from './product-card.component.model';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'owe-product-card',
@@ -9,6 +10,11 @@ import { ProductCardComponentModel } from './product-card.component.model';
   encapsulation: ViewEncapsulation.None,
 })
 export class ProductCardComponent {
+  constructor(private router: Router) {}
   @Input() productCard: ProductCardComponentModel =
     {} as ProductCardComponentModel;
+
+  gotoLink() {
+    this.router.navigate(this.productCard.link || []);
+  }
 }

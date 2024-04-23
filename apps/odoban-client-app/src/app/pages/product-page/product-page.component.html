@@ -3,7 +3,7 @@
   <div class="product-detail-container flex">
     <div class="product-image-container flex">
       <div class="flex product-background">
-        <owe-image [image]="selectedScent.productImage" />
+        <owe-image [image]="selectedFrag.pageBackgroundArt" />
       </div>
       <div class="flex product-image">
         <owe-image
@@ -70,6 +70,7 @@
   [productImageURL]="selectedScent?.productImage?.data?.attributes?.url || ''"
   [reviewTitle]="productPage.reviewTitle"
   [addReviewButtonLabel]="productPage.addReviewButtonLabel"
+  [reviews]="reviews"
 ></odoban-web-experience-product-reviews>
 <!--<odoban-web-experience-helpful-tips-and-tricks [cardData]='{imageUrl: "assets/odo-bandits-feature.png"}'></odoban-web-experience-helpful-tips-and-tricks>-->
 <odoban-web-experience-footer></odoban-web-experience-footer>

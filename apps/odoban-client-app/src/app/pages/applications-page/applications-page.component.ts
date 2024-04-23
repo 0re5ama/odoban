@@ -111,7 +111,9 @@ export class ApplicationsPageComponent {
       title: prod.attributes.title,
       actionButtonLabel: this.applicationPage.productLinkButtonLabel,
       bgColor: scent?.color,
+      link: ['products', prod.id],
     }));
+    console.log('opopopop', this.productOptions);
 
     this.scentProductCard = {
       title: scent?.name || '',
@@ -125,8 +127,8 @@ export class ApplicationsPageComponent {
   }
 
   ngOnInit(): void {
-    combineLatest([this.route.params, this.applications$]).subscribe(
-      ([params, application]) => {
+    combineLatest([this.route.params, this.applicationPage$]).subscribe(
+      ([params, applicationPage]) => {
         const appId: number = params['id'];
         this.loadApplication(appId);
       }

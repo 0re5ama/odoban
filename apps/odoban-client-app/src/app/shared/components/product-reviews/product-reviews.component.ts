@@ -2,6 +2,7 @@ import { Component, Input, OnInit, ViewEncapsulation } from '@angular/core';
 import { ProductReviewModel } from '../../models/product-review-model';
 import { ProductService } from '../../../services/product.service';
 import { Product } from '../../../model/product.model';
+import { Review } from '../../../model/review.model';
 
 @Component({
   selector: 'odoban-web-experience-product-reviews',
@@ -12,8 +13,8 @@ import { Product } from '../../../model/product.model';
 export class ProductReviewsComponent implements OnInit {
   @Input() productId?: number;
   @Input() productImageURL!: string;
-  reviews: ProductReviewModel[] = [];
-  displayedReviews: ProductReviewModel[] = [];
+  @Input() reviews: Review[] = [];
+  displayedReviews: Review[] = [];
   averageRating = 0;
   hasReviews = false;
   private readonly reviewPageSize: number = 2;
@@ -30,11 +31,8 @@ export class ProductReviewsComponent implements OnInit {
 
   loadReviews(): void {
     if (this.productId) {
-      const productReviews =
-        this.productService.getProductReviewById(this.productId) || [];
-      this.reviews = productReviews;
-      this.hasReviews = productReviews.length > 0;
-      this.displayedReviews = productReviews.slice(0, this.reviewPageSize);
+      this.hasReviews = this.reviews.length > 0;
+      this.displayedReviews = this.reviews.slice(0, this.reviewPageSize);
       if (this.hasReviews) {
         this.calculateAverageRating();
       }

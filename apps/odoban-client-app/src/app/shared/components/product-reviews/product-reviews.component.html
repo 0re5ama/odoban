@@ -43,15 +43,15 @@
         *ngFor="let review of displayedReviews"
       >
         <div class="flex align-items-center gap-3">
-          <p class="reviewer">{{ review.reviewer }}</p>
+          <p class="reviewer">{{ review.name }}</p>
           <owe-rating
             [value]="review.rating"
             [readonly]="true"
             [styleClass]="'product-review'"
           ></owe-rating>
         </div>
-        <b>Scent: {{ review.scent | titlecase }}</b>
-        <p>{{ review.comment }}</p>
+        <b>Scent: {{ review.title }}</b>
+        <p>{{ review.description }}</p>
       </div>
       <owe-button
         *ngIf="canViewMore()"

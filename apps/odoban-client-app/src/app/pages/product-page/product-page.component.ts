@@ -15,6 +15,8 @@ import { Category } from '../../model/category.model';
 import { Product } from '../../model/product.model';
 import { Fragrance } from '../../model/fragrance.model';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
+import { FragranceState } from '../../store/fragrance/fragrance.state';
+import { Review } from '../../model/review.model';
 
 @Component({
   selector: 'odoban-web-experience-product-page',
@@ -26,7 +28,9 @@ export class ProductPageComponent implements OnInit {
   product = {} as Product | undefined;
   scents = [] as Fragrance[];
   selectedScent = {} as Product;
+  selectedFrag = {} as Fragrance;
   rating = 0;
+  reviews = [] as Review[];
 
   readonly ImageSize = ImageSize;
 
@@ -39,6 +43,8 @@ export class ProductPageComponent implements OnInit {
   @Select(ProductPageState.productPage) productPage$: Observable<ProductPage>;
   // @ts-ignore
   @Select(CategoryState.categories) categories$: Observable<Category[]>;
+  // @ts-ignore
+  @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
 
   productPage = {} as ProductPage;
 
@@ -98,22 +104,15 @@ export class ProductPageComponent implements OnInit {
   loadProduct(productId: number, scentLabel?: string): void {
     this.productService.getProductById(productId).subscribe((product) => {
       this.product = product;
-      /*
-      if (this.product) {
-        this.selectedScent =
-          this.product.scents.find((scent) => scent.label === scentLabel) ||
-          this.product.scents[0];
-      }
-      */
+      this.productService
+        .getProductReviewById(productId)
+        .subscribe((reviews) => {
+          this.reviews = reviews || [];
+        });
     });
   }
 
-  selectScent(scent: Product): void {
-    this.selectedScent = scent;
-    this.router.navigate([], {
-      relativeTo: this.route,
-      queryParams: { scent: scent.title },
-      queryParamsHandling: 'merge',
-    });
+  selectScent(prod: Product): void {
+    this.router.navigate(['products', prod.productId]);
   }
 }
