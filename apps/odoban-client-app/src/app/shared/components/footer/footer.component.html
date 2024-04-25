@@ -1,88 +1,99 @@
 <div class="card flex justify-content-center">
-  <p-dialog [(visible)]="visible" [modal]="true" [style]="{ width: '80vw' }" [draggable]="false" [resizable]="false">
+  <p-dialog
+    [(visible)]="visible"
+    [modal]="true"
+    [style]="{ width: '80vw' }"
+    [draggable]="false"
+    [resizable]="false"
+  >
     <owe-form-wizard></owe-form-wizard>
   </p-dialog>
 </div>
 <div id="footer-images" class="flex md:gap-3 flex-grow-1 align-items-center">
-  <div *ngFor="let footerLogo of footer.footerLogos" class="flex footer-image-container">
+  <div
+    *ngFor="let footerLogo of footer.footerLogos"
+    class="flex footer-image-container"
+  >
     <a [href]="footerLogo.menuSubItemURL">
-      <owe-image *ngIf="footerLogo.menuSubItemIcon" [image]="footerLogo.menuSubItemIcon"
-        [imageSize]="ImageSize.thumbnail" className="footer-image" />
-
-
-
-
+      <owe-image
+        *ngIf="footerLogo.menuSubItemIcon"
+        [image]="footerLogo.menuSubItemIcon"
+        [imageSize]="ImageSize.thumbnail"
+        className="footer-image"
+      />
     </a>
   </div>
 </div>
 <div id="footer">
   <div class="flex footer-main-section">
     <div class="flex footer-menu">
-      <div class="flex flex-column footer-menu-group" *ngFor="let menu of footer.menuItems">
-
-
-
+      <div
+        class="flex flex-column footer-menu-group"
+        *ngFor="let menu of footer.menuItems"
+      >
         <div class="flex flex-column">
-          <span><b>{{ menu.menuItemLabel }}</b></span>
-
+          <span
+            ><b>{{ menu.menuItemLabel }}</b></span
+          >
 
           <div *ngFor="let item of menu.menuSubItems" class="py-1">
             <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
               item.menuSubItemLabel
-              }}</a>
+            }}</a>
           </div>
         </div>
       </div>
     </div>
     <div id="footer-media-group" class="flex">
       <div class="flex footer-newsletter">
-        <span><b>{{ footer.newsletterTitle }}</b></span>
-
+        <span
+          ><b>{{ footer.newsletterTitle }}</b></span
+        >
 
         <p>{{ footer.newsletterDescription }}</p>
-        <owe-button (click)="showDialog()" [label]="footer.newsletterButtonLabel"
-          styleClass="footer-button-newsletter"></owe-button>
-
-
+        <owe-button
+          (click)="showDialog()"
+          [label]="footer.newsletterButtonLabel"
+          styleClass="footer-button-newsletter"
+        ></owe-button>
       </div>
       <div class="flex footer-social-media">
         <div class="flex social-media-icons">
-          <i class="pi pi-facebook social-media-icon"></i>
-          <i class="pi pi-discord social-media-icon"></i>
-          <i class="pi pi-instagram social-media-icon"></i>
-          <i class="pi pi-youtube social-media-icon"></i>
-          <i class="pi pi-reddit social-media-icon"></i>
-          <i class="pi pi-twitter social-media-icon"></i>
-          <i class="pi pi-linkedin social-media-icon"></i>
+          <a *ngFor="let link of socialLinks" [routerLink]="link.url"
+            ><owe-image
+              [image]="link.alternateImage"
+              className="social-media-icon"
+          /></a>
         </div>
-        <owe-button [label]="footer.contactButtonLabel" styleClass="footer-button-contact"></owe-button>
-
-
-
+        <owe-button
+          [label]="footer.contactButtonLabel"
+          styleClass="footer-button-contact"
+          routerLink="/contact-us"
+        ></owe-button>
       </div>
     </div>
   </div>
   <div id="footer-bottom-section" class="flex">
     <div class="flex footer-logo-section">
       <div class="flex footer-logo-container">
-        <owe-image [image]="footer.footerMainLogo" [imageSize]="ImageSize.thumbnail" />
-
-
-
+        <owe-image
+          [image]="footer.footerMainLogo"
+          [imageSize]="ImageSize.thumbnail"
+        />
       </div>
       <div class="text-sm pt-2">
         <span>{{ footer.copyrightDescription }}</span>
       </div>
     </div>
     <div class="flex footer-sub-menu">
-      <span class="text-xs pb-2" *ngFor="let item of footer.otherLinks" class="py-1">
-
-
-
-
+      <span
+        class="text-xs pb-2"
+        *ngFor="let item of footer.otherLinks"
+        class="py-1"
+      >
         <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
           item.menuSubItemLabel
-          }}</a>
+        }}</a>
       </span>
     </div>
   </div>
@@ -100,46 +111,54 @@
       <i class="pi pi-twitter social-media-icon"></i>
       <i class="pi pi-linkedin social-media-icon"></i>
     </div>
-    <owe-button label="Contact Us" [styleClass]="'secondary-button'"></owe-button>
-
-
-
+    <owe-button
+      label="Contact Us"
+      [styleClass]="'secondary-button'"
+    ></owe-button>
   </div>
   <div class="flex flex-row footer-menu">
-    <div class="flex flex-column footer-menu-group" *ngFor="let menu of footer.menuItems">
-
-
-
+    <div
+      class="flex flex-column footer-menu-group"
+      *ngFor="let menu of footer.menuItems"
+    >
       <div class="flex flex-column">
-        <span><b>{{ menu.menuItemLabel }}</b></span>
-
+        <span
+          ><b>{{ menu.menuItemLabel }}</b></span
+        >
 
         <div *ngFor="let item of menu.menuSubItems" class="py-1">
           <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
             item.menuSubItemLabel
-            }}</a>
+          }}</a>
         </div>
       </div>
     </div>
     <div class="flex footer-sub-menu">
-      <span class="text-xs pb-2" *ngFor="let item of footer.otherLinks" class="py-1">
+      <span
+        class="text-xs pb-2"
+        *ngFor="let item of footer.otherLinks"
+        class="py-1"
+      >
         <a [routerLink]="item.menuSubItemURL" class="footer-link text-xs">{{
           item.menuSubItemLabel
-          }}</a>
+        }}</a>
       </span>
     </div>
   </div>
   <div class="flex footer-newsletter">
     <h3>{{ footer.newsletterTitle }}</h3>
     <p>{{ footer.newsletterDescription }}</p>
-    <owe-button (click)="showDialog()" [label]="footer.newsletterButtonLabel"></owe-button>
+    <owe-button
+      (click)="showDialog()"
+      [label]="footer.newsletterButtonLabel"
+    ></owe-button>
   </div>
   <div class="flex footer-logo-section">
     <div class="flex footer-logo-container">
-      <owe-image [image]="footer.footerMainLogo" [imageSize]="ImageSize.thumbnail" />
-
-
-
+      <owe-image
+        [image]="footer.footerMainLogo"
+        [imageSize]="ImageSize.thumbnail"
+      />
     </div>
     <div class="text-xs pt-2">
       <p>{{ footer.copyrightDescription }}</p>

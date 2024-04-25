@@ -8,6 +8,8 @@ import { CategoryState } from '../../../store/category/category.state';
 import { Category } from '../../../model/category.model';
 import { Observable, combineLatest } from 'rxjs';
 import { MenuItemModel } from '../../../model/menu-item.model';
+import { SocialLink } from '../../../model/social-link.model';
+import { SocialLinkState } from '../../../store/social-link/social-link.state';
 
 @Component({
   selector: 'odoban-web-experience-footer',
@@ -19,12 +21,16 @@ export class FooterComponent {
   // @ts-ignore
   @Select(FooterState.footer) footer$: Observable<Footer>;
   // @ts-ignore
+  @Select(SocialLinkState.socialLinks) socialLinks$: Observable<SocialLink[]>;
+  // @ts-ignore
   @Select(CategoryState.categories) categories$: Observable<Category[]>;
   footer = {} as Footer;
   productLinks = [] as MenuItemModel[];
+  socialLinks = [] as SocialLink[];
   readonly ImageSize = ImageSize;
   constructor(private store: Store) {
     this.initData();
+    this.setData();
   }
 
   visible = false;
@@ -35,6 +41,12 @@ export class FooterComponent {
 
   initData() {
     this.store.dispatch(new FooterActions.FetchAll());
+  }
+
+  setData() {
+    this.socialLinks$.subscribe((links) => {
+      this.socialLinks = links;
+    });
   }
 
   ngOnInit(): void {

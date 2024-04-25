@@ -77,6 +77,7 @@ import { BlogState } from './store/blog/blog.state';
 import { BlogPageState } from './store/blog-page/blog-page.state';
 import { FaqState } from './store/faq/faq.state';
 import { ProductPageState } from './store/product-page/product-page.state';
+import { SocialLinkState } from './store/social-link/social-link.state';
 
 @NgModule({
   declarations: [
@@ -154,6 +155,7 @@ import { ProductPageState } from './store/product-page/product-page.state';
         HomeState,
         BlogState,
         FaqState,
+        SocialLinkState,
       ],
       {
         developmentMode: !environment.production,
