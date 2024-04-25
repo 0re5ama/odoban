@@ -1,18 +1,22 @@
 <div class="filter-sidebar">
-    <div class="filter-sidebar__box" [ngClass]="{'visible': dropdownVisible}">
-        <div class="filter-accordion">
-            <p-accordion [multiple]="true" [activeIndex]="activeGroups">
-                <div *ngFor='let group of filterGroups' class='accordion-tab'>
-                    <p-accordionTab header="{{group.title}}">
-                        <div class="filter" *ngFor="let filter of group.filters">
-                            <label>
-                                <input type="checkbox" />
-                                {{filter.title}}
-                            </label>
-                        </div>
-                    </p-accordionTab>
-                </div>
-            </p-accordion>
+  <div class="filter-sidebar__box" [ngClass]="{ visible: dropdownVisible }">
+    <div class="filter-accordion">
+      <p-accordion [multiple]="true" [activeIndex]="activeGroups">
+        <div *ngFor="let group of filterGroups" class="accordion-tab">
+          <p-accordionTab header="{{ group.title }}">
+            <div class="filter" *ngFor="let filter of group.filters">
+              <label>
+                <input
+                  type="checkbox"
+                  [(ngModel)]="filter.selected"
+                  (change)="changeFilter()"
+                />
+                {{ filter.title }}
+              </label>
+            </div>
+          </p-accordionTab>
         </div>
+      </p-accordion>
     </div>
+  </div>
 </div>

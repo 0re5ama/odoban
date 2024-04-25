@@ -32,7 +32,6 @@ export class SocialLinkState {
   fetchAll(ctx: StateContext<SocialLinkStateModel>) {
     return this.socialLinkService.fetchSocialLinks().pipe(
       tap((result) => {
-        console.log('linklinklink', result);
         const state = ctx.getState();
         ctx.setState({
           ...state,

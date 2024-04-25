@@ -9,3 +9,12 @@ export interface FilterModel {
   id: number;
   selected: boolean;
 }
+
+export interface SelectedFilters {
+  labels: number[];
+  cats: number[];
+  scents: number[];
+  applications: number[];
+  types: number[];
+  benefits: number[];
+}

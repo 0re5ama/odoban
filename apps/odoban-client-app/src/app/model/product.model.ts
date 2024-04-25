@@ -1,5 +1,6 @@
 import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { BaseResponseModel, ListResponseModel } from './response.model';
+import { ProductCardComponentModel } from '@odoban-web-experience/odoban-ui-library';
 
 export interface FetchProductResponseModel {
   id: number;
@@ -29,7 +30,7 @@ export interface Product {
   productBenefits: ListResponseModel<CommonDetail>;
   types: ListResponseModel<CommonDetail>;
   whereSold: ListResponseModel<CommonDetail>;
-  mainCategories: BaseResponseModel<ProductCategory>;
+  mainCategories: ListResponseModel<ProductCategory>;
   safetyDataSheet: ImageModel;
   ingredients: ImageModel;
   availableOptions: ListResponseModel<Product>;
@@ -75,4 +76,15 @@ export interface ProductAvailableOption {
   webBullets: string;
   webCopy: string;
   familyCode: string;
+}
+
+export function MapProductToCard(prod: Product): ProductCardComponentModel {
+  return {
+    imageUrl: prod.productImage?.data?.attributes?.formats?.thumbnail?.url,
+    title: prod.title,
+    description: prod.productDetails,
+    actionButtonLabel: 'Learn More',
+    bgColor: 'green',
+    link: ['/products', prod.productId],
+  };
 }
