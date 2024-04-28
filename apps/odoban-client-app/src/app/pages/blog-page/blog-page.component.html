@@ -21,9 +21,9 @@
   <div class="px-0 md:px-4 mt-3 md:mt-0 flex justify-content-center">
     <p-paginator
       (onPageChange)="(onPageChange)"
-      [first]="first"
-      [rows]="rows"
-      [totalRecords]="120"
+      [first]="pagination.first"
+      [rows]="pagination.rows"
+      [totalRecords]="pagination.totalRows"
       [rowsPerPageOptions]="[10, 20, 30]"
       [showFirstLastIcon]="false"
     ></p-paginator>

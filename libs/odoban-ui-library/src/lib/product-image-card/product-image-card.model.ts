@@ -1,4 +1,5 @@
-import { ImageModel } from "../image/image.model";
+import { ListResponseModel } from '../helpful-tips-and-tricks/helpful-tips-and-tricks.component.model';
+import { ImageModel } from '../image/image.model';
 
 export interface ProductImageCard {
   familyCode: string;
@@ -12,6 +13,7 @@ export interface CardProduct {
   updatedAt: string;
   directions: string;
   faqs: string;
+  applications: ListResponseModel<{ name: string }>;
   productDetails: string;
   webBullets: string;
   webCopy: string;

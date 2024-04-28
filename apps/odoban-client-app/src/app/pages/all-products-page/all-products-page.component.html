@@ -35,17 +35,17 @@
     <div class="w-12">
       <div class="product-list">
         <owe-product-card
-          *ngFor="let product of productOptions"
+          *ngFor="let product of paginatedProductOptions"
           [productCard]="product"
         ></owe-product-card>
       </div>
       <div class="px-0 md:px-4 mt-3 md:mt-0 flex justify-content-start">
         <p-paginator
-          (onPageChange)="(onPageChange)"
-          [first]="first"
-          [rows]="rows"
-          [totalRecords]="120"
-          [rowsPerPageOptions]="[10, 20, 30]"
+          (onPageChange)="onPageChange($event)"
+          [first]="pagination.first"
+          [rows]="pagination.rows"
+          [totalRecords]="pagination.totalRows"
+          [rowsPerPageOptions]="[8, 12, 16]"
           [showFirstLastIcon]="false"
         ></p-paginator>
       </div>

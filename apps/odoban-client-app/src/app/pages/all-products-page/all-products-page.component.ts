@@ -13,13 +13,7 @@ import {
   SelectedFilters,
 } from 'libs/odoban-ui-library/src/lib/filter-sidebar/filter-sidebar.component.model';
 import { AllProductPageState } from '../../store/all-product-page/all-product-page.state';
-
-interface PageEvent {
-  first: number;
-  rows: number;
-  page: number;
-  pageCount: number;
-}
+import { PaginatorState } from 'primeng/paginator';
 
 @Component({
   selector: 'odoban-web-experience-all-products-page',
@@ -55,18 +49,40 @@ export class AllProductsPageComponent {
   ngOnInit() {
     combineLatest([this.selectedFilters$, this.products$]).subscribe(
       ([selectedFilters, products]) => {
-        console.log('changed', selectedFilters);
         this.productOptions = products
           .filter((prod) => {
             return (
-              (selectedFilters.labels.length == 0 || prod.labels.data.some((l) => selectedFilters.labels.includes(l.id)))
-                && (selectedFilters.cats.length == 0 || prod.mainCategories.data.some((l) => selectedFilters.cats.includes(l.id)))
-                && (selectedFilters.scents.length == 0 || selectedFilters.scents.includes(prod.fragrance.data.id))
-                && (selectedFilters.applications.length == 0 || prod.applications.data.some((l) => selectedFilters.applications.includes(l.id)))
-                && (selectedFilters.types.length == 0) || prod.types.data.some((l) => selectedFilters.types.includes(l.id)))
-                && (selectedFilters.benefits.length == 0) || prod.productBenefits.data.some((l) => selectedFilters.benefits.includes(l.id));
+              ((((selectedFilters.labels.length == 0 ||
+                prod.labels.data.some((l) =>
+                  selectedFilters.labels.includes(l.id)
+                )) &&
+                (selectedFilters.cats.length == 0 ||
+                  prod.mainCategories.data.some((l) =>
+                    selectedFilters.cats.includes(l.id)
+                  )) &&
+                (selectedFilters.scents.length == 0 ||
+                  selectedFilters.scents.includes(prod.fragrance.data.id)) &&
+                (selectedFilters.applications.length == 0 ||
+                  prod.applications.data.some((l) =>
+                    selectedFilters.applications.includes(l.id)
+                  )) &&
+                selectedFilters.types.length == 0) ||
+                prod.types.data.some((l) =>
+                  selectedFilters.types.includes(l.id)
+                )) &&
+                selectedFilters.benefits.length == 0) ||
+              prod.productBenefits.data.some((l) =>
+                selectedFilters.benefits.includes(l.id)
+              )
+            );
           })
           .map(MapProductToCard);
+        this.pagination.totalRows = this.productOptions.length;
+        this.pagination.first = 0;
+        this.paginatedProductOptions = this.productOptions.slice(
+          this.pagination.first,
+          this.pagination.first + this.pagination.rows
+        );
       }
     );
   }
@@ -75,6 +91,12 @@ export class AllProductsPageComponent {
     this.products$.subscribe((products: Product[]) => {
       this.products = products;
       this.productOptions = products.map(MapProductToCard);
+      this.pagination.totalRows = this.productOptions.length;
+      this.pagination.first = 0;
+      this.paginatedProductOptions = this.productOptions.slice(
+        this.pagination.first,
+        this.pagination.first + this.pagination.rows
+      );
     });
   }
 
@@ -116,13 +138,19 @@ export class AllProductsPageComponent {
   };
 
   productOptions: ProductCardComponentModel[] = [];
+  paginatedProductOptions: ProductCardComponentModel[] = [];
 
-  first = 0;
+  pagination = {
+    first: 0,
+    rows: 8,
+    totalRows: 0,
+  };
 
-  rows = 10;
-
-  onPageChange(event: PageEvent) {
-    this.first = event.first;
-    this.rows = event.rows;
+  onPageChange(event: PaginatorState) {
+    if (event) this.pagination = { ...this.pagination, ...event };
+    this.paginatedProductOptions = this.productOptions.slice(
+      this.pagination.first,
+      this.pagination.first + this.pagination.rows
+    );
   }
 }

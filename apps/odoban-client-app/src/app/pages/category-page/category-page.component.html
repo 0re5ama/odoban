@@ -2,7 +2,10 @@
 <odoban-web-experience-header-banner
   [image]="categoryPage.headerBannerImage"
 ></odoban-web-experience-header-banner>
-<owe-filter-hero [applications]="applications"></owe-filter-hero>
+<owe-filter-hero
+  [applications]="applications"
+  [filter]="filter"
+></owe-filter-hero>
 <div class="owe-container">
   <div class="product-list">
     <owe-product-image-card

@@ -16,6 +16,7 @@ import { CategoryPageState } from '../../store/category-page/category-page.state
 import { Category } from '../../model/category.model';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProductImageCard } from 'libs/odoban-ui-library/src/lib/product-image-card/product-image-card.model';
+import { HeroFilter } from 'libs/odoban-ui-library/src/lib/filter-hero/filter-hero.component.model';
 
 @Component({
   selector: 'odoban-web-experience-category-page',
@@ -36,11 +37,25 @@ export class CategoryPageComponent {
   // @ts-ignore
   categoryPage$: Observable<CategoryPage>;
 
-  applications = [] as string[];
+  applications = [] as HeroFilter[];
   categories = [] as Category[];
   category = {} as Category;
   categoryPage = {} as CategoryPage;
   families = [] as ProductImageCard[];
+  dispFamilies = [] as ProductImageCard[];
+
+  filter = () => {
+    this.dispFamilies = this.families.map((fam) => ({
+      ...fam,
+      selectedIndex: 0,
+      products: fam.products.filter((p) =>
+        p.applications?.data?.some((app) =>
+          this.applications.map((a) => a.id).includes(app.id)
+        )
+      ),
+    }));
+    console.log('asdfasdfasdf', this.dispFamilies);
+  };
 
   constructor(
     private route: ActivatedRoute,
@@ -63,7 +78,11 @@ export class CategoryPageComponent {
     this.applications$.subscribe((applications: Application[]) => {
       this.applications = applications
         .filter((x) => x.icon.data && x.products.data.length > 0)
-        .map((app) => app.name);
+        .map((app) => ({
+          id: app.applicationId,
+          label: app.name,
+          selected: false,
+        }));
     });
   }
 

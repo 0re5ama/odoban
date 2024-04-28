@@ -2,11 +2,12 @@
   <div class="owe-container lg:w-6">
     <div class="filter-hero__check flex flex-wrap justify-content-center">
       <label *ngFor="let application of applications">
-        <input type="checkbox" /> {{ application }}
+        <input type="checkbox" [(ngModel)]="application.selected" />
+        {{ application.label }}
       </label>
     </div>
     <div class="flex justify-content-center filter-hero__button mt-2">
-      <owe-button [label]="'Filter'"></owe-button>
+      <owe-button [label]="'Filter'" (click)="filter()"></owe-button>
       <owe-button [label]="'Clear'"></owe-button>
     </div>
   </div>

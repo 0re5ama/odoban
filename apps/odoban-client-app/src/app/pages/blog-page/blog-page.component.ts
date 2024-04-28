@@ -8,13 +8,7 @@ import * as BlogActions from '../../store/blog/blog.actions';
 import * as BlogPageActions from '../../store/blog-page/blog-page.actions';
 import { BlogPageState } from '../../store/blog-page/blog-page.state';
 import { BlogPage } from '../../model/blog-page.model';
-
-interface PageEvent {
-  first: number;
-  rows: number;
-  page: number;
-  pageCount: number;
-}
+import { PaginatorState } from 'primeng/paginator';
 
 @Component({
   selector: 'odoban-web-experience-blog-page',
@@ -46,17 +40,28 @@ export class BlogPageComponent {
 
     this.posts$.subscribe((posts: Post[]) => {
       this.posts = posts;
+      this.pagination.totalRows = posts.length;
+      this.paginatedPosts = this.posts.slice(
+        this.pagination.first,
+        this.pagination.first + this.pagination.rows
+      );
     });
   }
 
   posts = [] as Post[];
+  paginatedPosts = [] as Post[];
 
-  first = 0;
+  pagination = {
+    first: 0,
+    rows: 8,
+    totalRows: 0,
+  };
 
-  rows = 10;
-
-  onPageChange(event: PageEvent) {
-    this.first = event.first;
-    this.rows = event.rows;
+  onPageChange(event: PaginatorState) {
+    if (event) this.pagination = { ...this.pagination, ...event };
+    this.paginatedPosts = this.posts.slice(
+      this.pagination.first,
+      this.pagination.first + this.pagination.rows
+    );
   }
 }

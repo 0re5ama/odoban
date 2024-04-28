@@ -1,5 +1,5 @@
 import { Component, Input, ViewEncapsulation } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { HeroFilter } from './filter-hero.component.model';
 
 @Component({
   selector: 'owe-filter-hero',
@@ -8,5 +8,7 @@ import { CommonModule } from '@angular/common';
   encapsulation: ViewEncapsulation.None,
 })
 export class FilterHeroComponent {
-  @Input() applications: string[] = [];
+  @Input() applications: HeroFilter[] = [];
+
+  @Input() filter = () => {};
 }
