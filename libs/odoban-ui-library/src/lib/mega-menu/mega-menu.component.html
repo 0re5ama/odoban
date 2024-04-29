@@ -1,27 +1,13 @@
-<div
-  class="flex flex-wrap flex-column md:flex-row justify-content-center main-navigation"
->
-  <div
-    class="flex flex-wrap main-navigation__wrap"
-    [ngClass]="{ 'has-sub-menu': item.items && (item.items.length || 0) > 0 }"
-    *ngFor="let item of items"
-  >
+<div class="flex flex-wrap flex-column md:flex-row justify-content-center main-navigation">
+  <div class="flex flex-wrap main-navigation__wrap"
+    [ngClass]="{ 'has-sub-menu': item.items && (item.items.length || 0) > 0 }" *ngFor="let item of items">
     <a class="main-navigation__link" [href]="item.url || '#'">{{
-        item.label
+      item.label
       }}</a>
-    <div
-      class="sub-menu w-12"
-      *ngIf="item.items && (item.items.length || 0) > 0"
-    >
+    <div class="sub-menu w-12" *ngIf="item.items && (item.items.length || 0) > 0">
       <div class="sub-menu-wrap">
-        <div
-          class="owe-container justify-content-start md:justify-content-center flex"
-        >
-          <a
-            [routerLink]="subItem.url"
-            class="md:pt-3 sub-menu__link"
-            *ngFor="let subItem of item.items"
-          >
+        <div class="owe-container justify-content-start md:justify-content-center flex">
+          <a [routerLink]="subItem.url" class="md:pt-3 sub-menu__link" *ngFor="let subItem of item.items">
             <img [src]="subItem.img" alt="{{ subItem.label }}" />
             <h4 class="mt-0 mb-3">{{ subItem.label }}</h4>
           </a>
@@ -29,19 +15,32 @@
       </div>
     </div>
     <div class="owe-container md:hidden">
-      <a
-        [href]="item.url || '#'"
-        class="flex justify-content-end flex-grow-1 see-more-btn"
-      >See More</a
-      >
+      <a [href]="item.url || '#'" class="flex justify-content-end flex-grow-1 see-more-btn">See More</a>
     </div>
   </div>
 </div>
-<div
-  class="px-5 owe-container flex justify-content-between mobile-menu-footer mt-3 md:hidden"
->
-  <a [routerLink]="'/blog'" class="justify-content-center text-center">Learn</a>
-  <a [routerLink]="'/where-to-buy'" class="justify-content-center text-center"
-  >Where to Buy</a
-  >
+<div class="px-5 owe-container flex justify-content-between mobile-menu-footer mt-3 md:hidden">
+  <a class="justify-content-center text-center" (click)="showMore(true)">Learn</a>
+  <a [routerLink]="'/where-to-buy'" class="justify-content-center text-center">Where to Buy</a>
+</div>
+<div [ngClass]="{active: learnMoreActive}" class="learn-mobile main-navigation ">
+  <a class="go-back" (click)="showMore(false)">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path
+        d="M0.478226 9.61357L9.25578 17.2318C9.32315 17.2899 9.40912 17.3224 9.49973 17.3224L11.5559 17.3224C11.7278 17.3224 11.8068 17.1086 11.6767 16.9971L3.54038 9.93419L17.1365 9.93419C17.2387 9.93419 17.3224 9.85055 17.3224 9.74832L17.3224 8.35432C17.3224 8.2521 17.2387 8.16846 17.1365 8.16846L3.5427 8.16845L11.679 1.10552C11.8091 0.991682 11.7301 0.780258 11.5582 0.780258L9.43235 0.780257C9.38821 0.780257 9.34406 0.796521 9.31154 0.826724L0.478226 8.48907C0.397795 8.55902 0.333306 8.6454 0.289113 8.74239C0.24492 8.83939 0.222052 8.94473 0.222052 9.05132C0.222052 9.15791 0.24492 9.26326 0.289113 9.36025C0.333306 9.45724 0.397795 9.54363 0.478226 9.61357Z"
+        fill="#E6E6E6" />
+    </svg>
+  </a>
+  <div class="flex flex-wrap main-navigation__wrap has-sub-menu">
+    <div class="sub-menu w-12" *ngIf="learnMenu.items && (learnMenu.items.length || 0) > 0">
+      <div class="sub-menu-wrap">
+        <div class="owe-container justify-content-start md:justify-content-center flex">
+          <a [routerLink]="subItem.url" class="md:pt-3 sub-menu__link" *ngFor="let subItem of learnMenu.items">
+            <img [src]="subItem.img" alt="{{ subItem.label }}" />
+            <h4 class="mt-0 mb-3">{{ subItem.label }}</h4>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
 </div>

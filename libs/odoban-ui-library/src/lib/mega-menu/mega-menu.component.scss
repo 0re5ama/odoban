@@ -70,6 +70,41 @@
       }
     }
   }
+  &.learn-mobile {
+    position: absolute;
+    padding-top: 60px;
+    top: 0;
+    z-index: 999;
+    background-color: #fff;
+    width: 100%;
+    height: 100vh;
+    left: -100%;
+    transition: 400px ease;
+    &.active {
+      left: 0;
+    }
+    @media (min-width: 768px) {
+      display: none;
+    }
+    .go-back {
+      position: absolute;
+      left: 10px;
+      top: 10px;
+      display: flex;
+      width: 37px;
+      height: 37px;
+      border-radius: 50%;
+      background-color: var(--brand);
+      justify-content: center;
+      align-items: center;
+    }
+    .owe-container {
+      flex-wrap: wrap;
+    }
+    .has-sub-menu {
+      display: block !important;
+    }
+  }
   &__link {
     padding: 15px 20px;
     color: var(--brand);

@@ -8,5 +8,15 @@ import { MegaMenuItem } from './mega-menu.component.model';
   encapsulation: ViewEncapsulation.None,
 })
 export class MegaMenuComponent {
+  learnMoreActive = false;
   @Input() items: MegaMenuItem[] = [];
+  learnMenu = {} as MegaMenuItem;
+  showMore(flag: boolean) {
+    this.learnMoreActive = flag;
+  }
+
+  ngOnChanges() {
+    this.learnMenu =
+      this.items.find((x) => x.label == 'Learn') || ({} as MegaMenuItem);
+  }
 }
