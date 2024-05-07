@@ -19,6 +19,7 @@ import { BlogPageComponent } from './pages/blog-page/blog-page.component';
 import { BlogDetailComponent } from './pages/blog-detail/blog-detail.component';
 import { ContactUsComponent } from './pages/contact-us/contact-us.component';
 import { ApplicationsPageComponent } from './pages/applications-page/applications-page.component';
+import { SearchResultsComponent } from './pages/search-results/search-results.component';
 
 const routes: Routes = [
   { path: '', redirectTo: '/home', pathMatch: 'full' },
@@ -43,6 +44,8 @@ const routes: Routes = [
   { path: 'blog', component: BlogPageComponent },
   { path: 'blog-detail/:slug', component: BlogDetailComponent },
   { path: 'contact-us', component: ContactUsComponent },
+  { path: 'search-results', component: SearchResultsComponent },
+
   { path: '**', component: PageNotFoundComponent },
 ];
 

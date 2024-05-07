@@ -33,6 +33,8 @@ export class HeaderComponent implements OnInit {
 
   header = {} as Header;
 
+  searchText!: string;
+
   constructor(private router: Router, private store: Store) {
     this.initData();
   }
@@ -92,5 +94,10 @@ export class HeaderComponent implements OnInit {
     this.menuTheme = this.isHomePage
       ? 'primary-button'
       : 'secondary-inverse-button';
+  }
+
+  onSearchTextEntered(searchValue: string) {
+    this.searchText = searchValue;
+    console.log("hello" + this.searchText)
   }
 }

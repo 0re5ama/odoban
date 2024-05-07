@@ -79,6 +79,7 @@ import { FaqState } from './store/faq/faq.state';
 import { ProductPageState } from './store/product-page/product-page.state';
 import { SocialLinkState } from './store/social-link/social-link.state';
 import { AllProductPageState } from './store/all-product-page/all-product-page.state';
+import { SearchResultsComponent } from './pages/search-results/search-results.component';
 
 @NgModule({
   declarations: [
@@ -115,6 +116,7 @@ import { AllProductPageState } from './store/all-product-page/all-product-page.s
     ContactUsComponent,
     ReviewFormComponent,
     NewsletterComponent,
+    SearchResultsComponent
   ],
   imports: [
     BrowserModule,

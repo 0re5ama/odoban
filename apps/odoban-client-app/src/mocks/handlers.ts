@@ -222,6 +222,12 @@ export const handlers = [
     );
     return HttpResponse.json(data);
   }),
+  http.get('*/api/fuzzy-search', async () => {
+    const data = await fetch(`mocks/data/fetch-fuzzy-search.json`).then(
+      (response) => response.json()
+    );
+    return HttpResponse.json(data);
+  }),
 ];
 
 const determineContentType = (imageName: string) => {

@@ -34,7 +34,7 @@
           </p-sidebar>
         </div>
         <div class="flex px-0 md:px-5 lg:px-8 header__search flex-grow-1">
-          <owe-search-bar
+          <owe-search-bar (searchTextChanged)="onSearchTextEntered($event)"
             class="w-full"
             [placeholder]="header.searchBarLabel"
           ></owe-search-bar>

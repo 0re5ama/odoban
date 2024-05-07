@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, Output, EventEmitter } from '@angular/core';
 
 @Component({
   selector: 'owe-search-bar',
@@ -7,4 +7,13 @@ import { Component, Input } from '@angular/core';
 })
 export class SearchBarComponent {
   @Input() placeholder: string = "Search";
+
+  enteredSearchValue: string ='';
+
+  @Output()
+  searchTextChanged: EventEmitter<string> = new EventEmitter<string>();
+
+  onSearchTextChanged() {
+    this.searchTextChanged.emit(this.enteredSearchValue);
+  }
 }
