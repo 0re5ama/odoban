@@ -14,6 +14,7 @@ export interface CardProduct {
   directions: string;
   faqs: string;
   applications: ListResponseModel<{ name: string }>;
+  productId: number;
   productDetails: string;
   webBullets: string;
   webCopy: string;

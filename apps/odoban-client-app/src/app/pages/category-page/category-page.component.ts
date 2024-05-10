@@ -54,7 +54,6 @@ export class CategoryPageComponent {
         )
       ),
     }));
-    console.log('asdfasdfasdf', this.dispFamilies);
   };
 
   constructor(
@@ -113,14 +112,16 @@ export class CategoryPageComponent {
         ...new Set(
           this.category.products?.data.map((y) => y.attributes.familyCode)
         ),
-      ].map((fam) => ({
-        familyCode: fam,
-        selectedIndex: 0,
-        products: this.category.products?.data
-          ?.filter((prod) => prod.attributes.familyCode === fam)
-          .map((prod) => prod.attributes)
-          .slice(0, 4),
-      })),
+      ]
+        .filter((x) => x)
+        .map((fam) => ({
+          familyCode: fam,
+          selectedIndex: 0,
+          products: this.category.products?.data
+            ?.filter((prod) => prod.attributes.familyCode === fam)
+            .map((prod) => ({ ...prod.attributes, productId: prod.id }))
+            .slice(0, 4),
+        })),
       ...this.category.products?.data
         .filter((prod) => !prod.attributes.familyCode)
         .map((p) => ({

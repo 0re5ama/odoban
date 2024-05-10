@@ -30,9 +30,17 @@ export class SliderMenuCardComponent {
   readonly SliderFooter = SliderFooter;
   @Input() sliderFooter?: SliderFooter;
 
-  @Input() gotoLink = (id: number): void => {
-    console.log('asdfasdfasdfasdf');
-  };
+  @Input() gotoLink = (id: number): void => {};
+
+  navigate = (id: number) => () => {};
+
+  ngOnChanges() {
+    this.navigate = (id: number) => {
+      return () => {
+        this.gotoLink(id);
+      };
+    };
+  }
 
   @Input() set sliderMenuCardModel(
     _sliderMenuCardModel: SliderMenuCardComponentModel

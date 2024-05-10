@@ -171,7 +171,6 @@ export class ProductHomePageComponent {
   }
 
   gotoScent(id: number): void {
-    console.log('fakking id', id);
     this.router.navigate(['scents', id]);
   }
 }
