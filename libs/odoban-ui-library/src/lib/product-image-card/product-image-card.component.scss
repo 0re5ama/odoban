@@ -24,6 +24,10 @@
         color: var(--brand);
         font-weight: 600;
         text-align: left;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
         @media (max-width: 767px) {
           font-size: 0.75rem;
         }

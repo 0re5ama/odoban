@@ -53,6 +53,7 @@ const routes: Routes = [
   imports: [
     RouterModule.forRoot(routes, {
       useHash: false,
+      scrollPositionRestoration: 'top',
     }),
   ],
   exports: [RouterModule],

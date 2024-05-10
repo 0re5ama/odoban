@@ -1,18 +1,10 @@
-<p-card header="Ready-to-Use Spray" class="owe-product-card product-card-image">
+<p-card class="owe-product-card product-card-image">
   <ng-template pTemplate="header">
-    <div
-      class="product-card-image__image-thumb flex flex-column"
-      *ngIf="card.products.length > 1"
-    >
-      <owe-image
-        *ngFor="let prod of card?.products; let i = index"
-        [image]="prod.productImage"
-        [imageSize]="ImageSize.thumbnail"
-        (click)="selectProduct(i)"
-        [className]="
+    <div class="product-card-image__image-thumb flex flex-column" *ngIf="card.products.length > 1">
+      <owe-image *ngFor="let prod of card?.products; let i = index" [image]="prod.productImage"
+        [imageSize]="ImageSize.thumbnail" (click)="selectProduct(i)" [className]="
           'product-card__image' + (i === selectedIndex ? ' active' : '')
-        "
-      />
+        " />
     </div>
     <div class="text-center product-card-image__image-container flex-grow-1">
       <owe-image [image]="image" [imageSize]="ImageSize.thumbnail" />
