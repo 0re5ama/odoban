@@ -2,12 +2,19 @@
   position: relative;
   .p-carousel-content {
     .p-carousel-prev {
-      width: 62px;
-      height: 107px;
+      width: 42px;
+      height: 67px;
       position: absolute;
-      left: -38px;
+      left: -20px;
       z-index: 999;
       background-image: url('/assets/nav-left.svg');
+      background-size: contain;
+      @media (min-width: 768px) {
+        width: 62px;
+        height: 107px;
+        left: -38px;
+        background-size: cover;
+      }
 
       .p-icon {
         display: none;
@@ -17,12 +24,20 @@
       }
     }
     .p-carousel-next {
-      width: 62px;
-      height: 107px;
+      width: 42px;
+      height: 67px;
       position: absolute;
-      right: -38px;
+      right: -20px;
       z-index: 999;
       background-image: url('/assets/nav-right.svg');
+      background-size: contain;
+      @media (min-width: 768px) {
+        width: 62px;
+        height: 107px;
+        right: -38px;
+        z-index: 999;
+        background-size: cover;
+      }
       .p-icon {
         display: none;
       }
