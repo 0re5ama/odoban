@@ -30,6 +30,10 @@ export class SliderMenuCardComponent {
   readonly SliderFooter = SliderFooter;
   @Input() sliderFooter?: SliderFooter;
 
+  @Input() gotoLink = (id: number): void => {
+    console.log('asdfasdfasdfasdf');
+  };
+
   @Input() set sliderMenuCardModel(
     _sliderMenuCardModel: SliderMenuCardComponentModel
   ) {

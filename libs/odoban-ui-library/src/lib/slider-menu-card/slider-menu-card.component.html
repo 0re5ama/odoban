@@ -1,35 +1,59 @@
 <div class="owe-slider-menu-card">
   <div>
     <div class="card tab-menu-container" *ngIf="items.length > 0">
-      <p-tabMenu [scrollable]="true" [model]="items" [activeItem]="activeItem"
-        (activeItemChange)="menuItemChanged($event)">
+      <p-tabMenu
+        [scrollable]="true"
+        [model]="items"
+        [activeItem]="activeItem"
+        (activeItemChange)="menuItemChanged($event)"
+      >
       </p-tabMenu>
     </div>
     <div class="tab-menu__content-container p-5">
       <div class="flex flex-column">
-        <div class="flex flex-row flex-wrap pb-5 justify-content-center md:justify-content-start relative">
-          <div class="flex align-items-center justify-content-center tab-menu__content-description-container">
-            <div class="tab-menu__content-description" *ngIf="activeSlideMenuItem.description">
+        <div
+          class="flex flex-row flex-wrap pb-5 justify-content-center md:justify-content-start relative"
+        >
+          <div
+            class="flex align-items-center justify-content-center tab-menu__content-description-container"
+          >
+            <span>asdfasdfasdfasdfasdf</span>
+            <div
+              class="tab-menu__content-description"
+              *ngIf="activeSlideMenuItem.description"
+            >
               <span [innerHTML]="activeSlideMenuItem.description"></span>
             </div>
           </div>
-          <owe-image [image]="activeSlideMenuItem.bannerPicture" [imageSize]="ImageSize.small"
-            className="menu-card-image" />
+          <owe-image
+            [image]="activeSlideMenuItem.bannerPicture"
+            [imageSize]="ImageSize.small"
+            className="menu-card-image"
+          />
         </div>
         <div *ngIf="sliderFooter == SliderFooter.Link" class="flex pb-5">
-          <owe-button label="Learn More" class="button-link" />
+          <owe-button
+            label="Learn More"
+            class="button-link"
+            (onClick)="gotoLink(1)"
+          />
         </div>
         <div class="flex flex-row slide-menu-categories-container-row">
-          <div *ngIf="sliderFooter == SliderFooter.Products"
-            class="flex flex-column align-items-center justify-content-center slide-menu-categories-container">
+          <div
+            *ngIf="sliderFooter == SliderFooter.Products"
+            class="flex flex-column align-items-center justify-content-center slide-menu-categories-container"
+          >
             <div class="flex">
               <p class="text-4xl categories-tile">
                 {{ _sliderMenuCardModel.productListTitle }}
               </p>
             </div>
             <div class="flex">
-              <div class="flex flex-row align-items-center ">
-                <div class="circular-div" *ngFor="let product of activeSlideMenuItem.products">
+              <div class="flex flex-row align-items-center">
+                <div
+                  class="circular-div"
+                  *ngFor="let product of activeSlideMenuItem.products"
+                >
                   <a [routerLink]="'/products/' + product.productId">
                     <img [src]="product.productImage" alt="Product Image" />
                   </a>
