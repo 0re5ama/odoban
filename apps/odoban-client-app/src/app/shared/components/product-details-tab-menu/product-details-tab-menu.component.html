@@ -15,7 +15,7 @@
     </div>
     <div *ngSwitchCase="'SDS & Ingredients'">
       <a
-        [routerLink]="product?.ingredients?.data?.attributes?.url || ''"
+        [href]="product?.ingredients?.data?.attributes?.url || ''"
         [download]="true"
         >Download</a
       >

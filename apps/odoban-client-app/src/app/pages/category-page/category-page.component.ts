@@ -50,7 +50,10 @@ export class CategoryPageComponent {
       selectedIndex: 0,
       products: fam.products.filter((p) =>
         p.applications?.data?.some((app) =>
-          this.applications.map((a) => a.id).includes(app.id)
+          this.applications
+            .filter((x) => x.selected)
+            .map((a) => a.id)
+            .includes(app.id)
         )
       ),
     }));
@@ -130,6 +133,7 @@ export class CategoryPageComponent {
           products: [p.attributes],
         })),
     ];
+    this.dispFamilies = this.families;
   }
 
   infoBannerContent = {} as InfoBannerModel;

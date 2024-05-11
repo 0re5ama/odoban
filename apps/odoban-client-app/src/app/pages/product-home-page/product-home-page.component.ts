@@ -20,8 +20,9 @@ import { ApplicationState } from '../../store/application/application.state';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
-import { BlogModel } from '../../model/blog.model';
+import { BlogModel, Post } from '../../model/blog.model';
 import { Router } from '@angular/router';
+import { BlogState } from '../../store/blog/blog.state';
 
 @Component({
   selector: 'odoban-web-experience-product-home-page',
@@ -38,9 +39,12 @@ export class ProductHomePageComponent {
   @Select(ApplicationState.applications) applications$: Observable<
     Application[]
   >;
+  // @ts-ignore
+  @Select(BlogState.posts) posts$: Observable<Post[]>;
 
   productHomePage = { blog: {} as BlogModel } as ProductHomePage;
   applications = [] as Application[];
+  posts = [] as Post[];
 
   readonly ImageSize = ImageSize;
 
@@ -99,6 +103,10 @@ export class ProductHomePageComponent {
       this.productHomePage = productHomePage;
     });
 
+    this.posts$.subscribe((posts: Post[]) => {
+      this.posts = posts.slice(0, 4);
+    });
+
     this.applications$.subscribe((applications: Application[]) => {
       this.applications = applications
         .filter((x) => x.icon.data && x.products.data.length > 0)
@@ -125,6 +133,7 @@ export class ProductHomePageComponent {
               productTitle: product.attributes.title,
             };
           }),
+          link: ['/scents', fragrance.fragranceId],
         };
         return sliderMenuItem;
       }

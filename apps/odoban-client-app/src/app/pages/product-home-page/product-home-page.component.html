@@ -70,11 +70,8 @@
     <h1>{{ productHomePage.blog ? productHomePage.blog.sectionLabel : '' }}</h1>
     <div class="card-list pt-3">
       <owe-helpful-tips-and-tricks
-        *ngFor="
-          let post of productHomePage.blog
-            ? productHomePage.blog.postCategories.data
-            : []
-        "
+        *ngFor="let post of posts"
+        [post]="post"
       ></owe-helpful-tips-and-tricks>
     </div>
   </div>

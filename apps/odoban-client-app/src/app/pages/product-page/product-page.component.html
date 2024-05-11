@@ -60,6 +60,10 @@
   <odoban-web-experience-product-details-tab-menu
     [product]="product"
   ></odoban-web-experience-product-details-tab-menu>
+  <owe-helpful-tips-and-tricks
+    *ngFor="let post of posts"
+    [post]="post"
+  ></owe-helpful-tips-and-tricks>
   <h3 class="pt-4">Suggested Products</h3>
   <div class="pt-1 pb-3 mx-4 md:mx-8">
     <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>

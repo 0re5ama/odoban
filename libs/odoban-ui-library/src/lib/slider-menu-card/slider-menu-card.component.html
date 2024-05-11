@@ -17,7 +17,6 @@
           <div
             class="flex align-items-center justify-content-center tab-menu__content-description-container"
           >
-            <span>{{ activeSlideMenuItem.id }}</span>
             <div
               class="tab-menu__content-description"
               *ngIf="activeSlideMenuItem.description"
@@ -32,11 +31,9 @@
           />
         </div>
         <div *ngIf="sliderFooter == SliderFooter.Link" class="flex pb-5">
-          <owe-button
-            label="Learn More"
-            class="button-link"
-            [onClick]="navigate(activeSlideMenuItem.id)"
-          />
+          <a [routerLink]="activeSlideMenuItem.link"
+            ><owe-button label="Learn More" class="button-link"
+          /></a>
         </div>
         <div class="flex flex-row slide-menu-categories-container-row">
           <div

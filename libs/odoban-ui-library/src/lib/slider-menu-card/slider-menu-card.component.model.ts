@@ -11,6 +11,7 @@ export interface SliderMenuItem {
   label: string;
   description: SafeHtml;
   products: { productId: number; productImage: string; productTitle: string }[];
+  link?: any[];
   /**
    * This image needs to be transparent.
    */

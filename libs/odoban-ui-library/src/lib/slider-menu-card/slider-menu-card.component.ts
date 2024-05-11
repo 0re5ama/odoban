@@ -32,16 +32,6 @@ export class SliderMenuCardComponent {
 
   @Input() gotoLink = (id: number): void => {};
 
-  navigate = (id: number) => () => {};
-
-  ngOnChanges() {
-    this.navigate = (id: number) => {
-      return () => {
-        this.gotoLink(id);
-      };
-    };
-  }
-
   @Input() set sliderMenuCardModel(
     _sliderMenuCardModel: SliderMenuCardComponentModel
   ) {

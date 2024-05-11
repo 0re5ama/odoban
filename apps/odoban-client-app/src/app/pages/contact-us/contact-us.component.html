@@ -14,7 +14,7 @@
         ></span>
       </div>
       <div class="form-group">
-        <label for="fullName">Full Name</label>
+        <label for="fullName">{{ contact.nameLabel }}</label>
         <owe-input-text
           id="fullName"
           formControlName="fullName"
@@ -24,7 +24,7 @@
         ></owe-input-text>
       </div>
       <div class="form-group">
-        <label for="email">Email Address</label>
+        <label for="email">{{ contact.emailAddressLabel }}</label>
         <owe-input-text
           id="email"
           formControlName="email"
@@ -34,7 +34,7 @@
         ></owe-input-text>
       </div>
       <div class="form-group">
-        <label for="phone">Phone Number</label>
+        <label for="phone">{{ contact.phoneNumberLabel }}</label>
         <owe-input-text
           id="phone"
           formControlName="phone"
@@ -44,7 +44,7 @@
         ></owe-input-text>
       </div>
       <div class="form-group">
-        <label for="message">Message</label>
+        <label for="message">{{ contact.messagesLabel }}</label>
         <owe-input-text-area
           id="message"
           formControlName="message"
@@ -55,13 +55,16 @@
       </div>
     </div>
     <div class="form-button">
-      <owe-button (click)="onSubmit()" label="Send Message"></owe-button>
+      <owe-button
+        (click)="onSubmit()"
+        [label]="contact.buttonLabel"
+      ></owe-button>
     </div>
   </form>
   <div class="social-media-container">
-    <h3>Follow Us On</h3>
+    <h3>{{ contact.socialLinksLabel }}</h3>
     <div class="flex social-media-icons">
-      <a *ngFor="let link of socialLinks" [routerLink]="link.url"
+      <a *ngFor="let link of socialLinks" [href]="link.url"
         ><owe-image [image]="link.standardImage" className="social-media-icon"
       /></a>
     </div>

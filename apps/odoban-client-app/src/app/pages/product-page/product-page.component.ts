@@ -18,6 +18,8 @@ import { Fragrance } from '../../model/fragrance.model';
 import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { FragranceState } from '../../store/fragrance/fragrance.state';
 import { Review } from '../../model/review.model';
+import { BlogState } from '../../store/blog/blog.state';
+import { Post } from '../../model/blog.model';
 
 @Component({
   selector: 'odoban-web-experience-product-page',
@@ -46,8 +48,11 @@ export class ProductPageComponent implements OnInit {
   @Select(CategoryState.categories) categories$: Observable<Category[]>;
   // @ts-ignore
   @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
+  // @ts-ignore
+  @Select(BlogState.posts) posts$: Observable<Post[]>;
 
   productPage = {} as ProductPage;
+  posts = [] as Post[];
 
   constructor(
     private productService: ProductService,
@@ -66,6 +71,10 @@ export class ProductPageComponent implements OnInit {
   setData() {
     this.productPage$.subscribe((productPage: ProductPage) => {
       this.productPage = productPage;
+    });
+
+    this.posts$.subscribe((posts: Post[]) => {
+      this.posts = posts.slice(0, 4);
     });
   }
 

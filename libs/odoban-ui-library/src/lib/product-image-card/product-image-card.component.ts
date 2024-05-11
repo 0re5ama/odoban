@@ -41,7 +41,6 @@ export class ProductImageCardComponent {
   }
 
   gotoLink() {
-    console.log('prodprod', this.card.products, this.selectedIndex);
     this.router.navigate([
       'products',
       this.card.products[this.selectedIndex].productId,
