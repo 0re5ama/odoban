@@ -17,7 +17,8 @@ import { ApplicationPageState } from '../../store/application-page/application-p
 import { ApplicationPage } from '../../model/application-page.model';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
-import { PostCategory } from '../../model/blog.model';
+import { Post, PostCategory } from '../../model/blog.model';
+import { BlogState } from '../../store/blog/blog.state';
 
 @Component({
   selector: 'odoban-web-experience-applications-page',
@@ -35,6 +36,9 @@ export class ApplicationsPageComponent {
   @Select(ApplicationState.applications) applications$: Observable<
     Application[]
   >;
+  // @ts-ignore
+  @Select(BlogState.posts) posts$: Observable<Post[]>;
+
   applicationPage = {} as ApplicationPage;
   applications = [] as Application[];
   applicationId: number = 0;
@@ -55,9 +59,10 @@ export class ApplicationsPageComponent {
       if (!applicationPage.blog) return;
       this.applicationPage = applicationPage;
       this.sidebar.title = applicationPage.sideMenuLabel;
-      this.cardDataList = applicationPage.blog.postCategories.data.map(
-        (x) => x.attributes
-      );
+    });
+
+    this.posts$.subscribe((posts) => {
+      this.posts = posts;
     });
 
     this.applications$.subscribe((applications: Application[]) => {
@@ -168,5 +173,5 @@ export class ApplicationsPageComponent {
     this.router.navigate(['applications', id]);
   };
 
-  cardDataList = [] as PostCategory[];
+  posts = [] as Post[];
 }

@@ -108,7 +108,14 @@
   @media (min-width: 1600px) {
     grid-template-columns: 1fr 1fr 1fr 1fr;
   }
+  img {
+    max-width: 100%;
+  }
+  p {
+    min-height: 64px;
+  }
 }
+
 .helpful-tips {
   margin: 0 0 5rem 0;
 }

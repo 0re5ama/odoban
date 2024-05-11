@@ -189,3 +189,26 @@ h3 {
     }
   }
 }
+
+.card-list {
+  width: 100%;
+  display: grid;
+  gap: 15px;
+  grid-template-columns: 1fr 1fr;
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  @media (min-width: 992px) {
+    gap: 30px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  @media (min-width: 1600px) {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  img {
+    max-width: 100%;
+  }
+  p {
+    min-height: 64px;
+  }
+}
