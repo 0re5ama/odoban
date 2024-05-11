@@ -52,7 +52,7 @@
     display: grid;
     padding: 0 15px;
     gap: 15px;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     @media (min-width: 768px) {
       grid-template-columns: 1fr 1fr;
       gap: 10px;
