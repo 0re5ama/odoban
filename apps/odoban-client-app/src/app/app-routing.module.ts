@@ -35,6 +35,7 @@ const routes: Routes = [
   { path: 'product-home', component: ProductHomePageComponent },
   { path: 'faq', component: FaqPageComponent },
   { path: 'scents', component: ScentPageComponent },
+  { path: 'search/:q', component: SearchResultsComponent },
   { path: 'scents/:id', component: ScentPageComponent },
   { path: 'scent-landing', component: ScentLandingPageComponent },
   { path: 'application-landing', component: ApplicationLandingComponent },

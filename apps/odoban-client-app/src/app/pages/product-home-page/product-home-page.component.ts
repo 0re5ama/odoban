@@ -21,6 +21,7 @@ import { ImageSize } from 'libs/odoban-ui-library/src/lib/image/image.model';
 import { CategoryState } from '../../store/category/category.state';
 import { Category } from '../../model/category.model';
 import { BlogModel } from '../../model/blog.model';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'odoban-web-experience-product-home-page',
@@ -76,7 +77,11 @@ export class ProductHomePageComponent {
     menuItems: [],
   };
 
-  constructor(private store: Store, private sanitizer: DomSanitizer) {
+  constructor(
+    private store: Store,
+    private sanitizer: DomSanitizer,
+    private router: Router
+  ) {
     this.initData();
     this.setData();
   }
@@ -163,5 +168,9 @@ export class ProductHomePageComponent {
         this.carouselOptions.cards = cards;
       }
     );
+  }
+
+  gotoScent(id: number): void {
+    this.router.navigate(['scents', id]);
   }
 }

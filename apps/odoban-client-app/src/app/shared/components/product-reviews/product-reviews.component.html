@@ -51,7 +51,7 @@
           ></owe-rating>
         </div>
         <b>Scent: {{ review.title }}</b>
-        <p>{{ review.description }}</p>
+        <div [innerHTML]="review.description"></div>
       </div>
       <owe-button
         *ngIf="canViewMore()"

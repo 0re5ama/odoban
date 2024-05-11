@@ -1,7 +1,7 @@
 import { Component, Input, ViewEncapsulation } from '@angular/core';
-import { CommonModule } from '@angular/common';
 import { CardProduct, ProductImageCard } from './product-image-card.model';
 import { ImageModel, ImageSize } from '../image/image.model';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'owe-product-image-card',
@@ -13,6 +13,8 @@ export class ProductImageCardComponent {
   selectedIndex: number = 0;
   image = {} as ImageModel;
   desc = '';
+
+  constructor(private router: Router) {}
 
   @Input() card: ProductImageCard = {
     familyCode: '',
@@ -36,5 +38,13 @@ export class ProductImageCardComponent {
     this.selectedIndex = this.card.selectedIndex;
     this.image = this.card.products[0].productImage;
     this.desc = this.card.products[0].webCopy;
+  }
+
+  gotoLink() {
+    console.log('prodprod', this.card.products, this.selectedIndex);
+    this.router.navigate([
+      'products',
+      this.card.products[this.selectedIndex].productId,
+    ]);
   }
 }

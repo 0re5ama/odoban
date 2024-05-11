@@ -69,13 +69,13 @@
   <div class="owe-container my-3 md:my-8">
     <h1>{{ productHomePage.blog ? productHomePage.blog.sectionLabel : '' }}</h1>
     <div class="card-list pt-3">
-      <odoban-web-experience-helpful-tips
+      <owe-helpful-tips-and-tricks
         *ngFor="
           let post of productHomePage.blog
             ? productHomePage.blog.postCategories.data
             : []
         "
-      ></odoban-web-experience-helpful-tips>
+      ></owe-helpful-tips-and-tricks>
     </div>
   </div>
   <div class="pt-6">

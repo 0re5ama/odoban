@@ -56,6 +56,10 @@ export class TabCardComponent implements OnChanges {
 
   menuItemChanged(item: MenuItem) {
     this.activeItem = item;
+    this.activeIndex = this.items.findIndex((x) => x.label == item.label);
+    this.cards = this.postCategories[this.activeIndex].posts.data.map(
+      (x) => x.attributes
+    );
   }
 
   get activeSlideMenuItem(): TabItem {

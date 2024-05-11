@@ -6,7 +6,10 @@
         <img src="/assets/products/product-detail-background.png" />
       </div>
       <div class="flex product-image">
-        <owe-image [image]="product?.productImage" [imageSize]="ImageSize.medium" />
+        <owe-image
+          [image]="product?.productImage"
+          [imageSize]="ImageSize.medium"
+        />
       </div>
     </div>
     <div class="product-detail-body flex flex-column">
@@ -14,39 +17,61 @@
         <h2>{{ product?.title }}</h2>
       </div>
       <div class="product-rating">
-        <owe-rating [value]="rating" [readonly]="true" [styleClass]="'product-detail'">
+        <owe-rating
+          [value]="rating"
+          [readonly]="true"
+          [styleClass]="'product-detail'"
+        >
         </owe-rating>
       </div>
       <div class="product-description flex flex-column">
         <div [innerHTML]="product?.webCopy || ''"></div>
         <div [innerHTML]="product?.webBullets || ''"></div>
       </div>
-      <div *ngIf="product?.availableOptions?.data?.length || 0 > 1" class="available-scents flex flex-column mt-5 mb-3">
+      <div
+        *ngIf="product?.availableOptions?.data?.length || 0 > 1"
+        class="available-scents flex flex-column mt-5 mb-3"
+      >
         <h3>{{ productPage.availableOptionsLabel }}</h3>
         <div class="scent-options">
-          <div *ngFor="let option of product?.availableOptions?.data" class="scent-option" [ngClass]="{
+          <div
+            *ngFor="let option of product?.availableOptions?.data"
+            class="scent-option"
+            [ngClass]="{
               selected: option.id == productId
-            }" [ngStyle]="{
+            }"
+            [ngStyle]="{
               'background-color':
                 option.id == productId
                   ? option.attributes.fragrance.data.attributes.color
                   : '#D9D9D9'
-            }" (click)="selectScent(option.attributes)">
-            <owe-image [image]="option.attributes?.productImage" [imageSize]="ImageSize.thumbnail" />
+            }"
+            (click)="selectScent(option.attributes)"
+          >
+            <owe-image
+              [image]="option.attributes?.productImage"
+              [imageSize]="ImageSize.thumbnail"
+            />
           </div>
         </div>
       </div>
     </div>
   </div>
-  <odoban-web-experience-product-details-tab-menu [product]="product"></odoban-web-experience-product-details-tab-menu>
+  <odoban-web-experience-product-details-tab-menu
+    [product]="product"
+  ></odoban-web-experience-product-details-tab-menu>
   <h3 class="pt-4">Suggested Products</h3>
   <div class="pt-1 pb-3 mx-4 md:mx-8">
     <owe-carousel [carouselOptions]="carouselOptions"></owe-carousel>
   </div>
 </div>
-<odoban-web-experience-product-reviews [productId]="product?.productId"
-  [productImageURL]="product?.productImage?.data?.attributes?.url || ''" [reviewTitle]="productPage.reviewTitle"
-  [addReviewButtonLabel]="productPage.addReviewButtonLabel" [reviews]="reviews"></odoban-web-experience-product-reviews>
+<odoban-web-experience-product-reviews
+  [productId]="product?.productId"
+  [productImageURL]="product?.productImage?.data?.attributes?.url || ''"
+  [reviewTitle]="productPage.reviewTitle"
+  [addReviewButtonLabel]="productPage.addReviewButtonLabel"
+  [reviews]="reviews"
+></odoban-web-experience-product-reviews>
 <!--<odoban-web-experience-helpful-tips-and-tricks [cardData]='{imageUrl: "assets/odo-bandits-feature.png"}'></odoban-web-experience-helpful-tips-and-tricks>-->
 
 <div class="pt-6">
