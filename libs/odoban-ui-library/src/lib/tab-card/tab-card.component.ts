@@ -48,7 +48,7 @@ export class TabCardComponent implements OnChanges {
   }
 
   ngOnChanges() {
-    if (!this.postCategories) return;
+    if (!(this.postCategories?.length > 0)) return;
     this.cards = this.postCategories[this.activeIndex].posts.data.map(
       (x) => x.attributes
     );

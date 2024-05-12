@@ -10,7 +10,9 @@ export class SocialLinkService {
   constructor(private http: HttpClient) {}
 
   fetchSocialLinks() {
-    const params = new HttpParams().set('populate[standardImage]', '*');
+    const params = new HttpParams()
+      .set('populate[alternateImage]', '*')
+      .set('populate[standardImage]', '*');
     return this.http.get<FetchSocialLinksResponseModel>(
       APIConstants.fetchSocialLinksUrl,
       { params }

@@ -158,7 +158,7 @@ export class HomePageComponent {
             return {
               productId: product.id,
               productImage:
-                product.attributes.productImage.data.attributes.formats
+                product.attributes.productImage.data?.attributes.formats
                   .thumbnail.url,
               productTitle: product.attributes.title,
             };
