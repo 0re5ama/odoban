@@ -63,9 +63,14 @@
   .circular-div {
     width: 70px;
     height: 70px;
+    padding: 5px;
     border-radius: 50%;
     overflow: hidden;
     border: 2px solid #ccc;
+    background-color: #ccc;
+    &:hover {
+      background-color: #348b42;
+    }
     @media (min-width: 500px) {
       width: 100px;
       height: 100px;
@@ -108,7 +113,12 @@
     top: 0;
     max-width: 30%;
   }
-  @media (min-width: 1024px) {
-    max-width: 25%;
+}
+
+.home-slider-image {
+  owe-image {
+    @media (max-width: 767px) {
+      text-align: center;
+    }
   }
 }

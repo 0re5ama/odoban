@@ -58,10 +58,15 @@
   @media (max-width: 767px) {
     font-size: 35px;
     width: 100%;
-    line-height: 0;
-    padding: 84px 232px 20px 68px;
+    line-height: 3rem;
+    padding: 40px 60px 0;
+    position: relative;
   }
   a {
+    @media (max-width: 767px) {
+      position: absolute;
+      bottom: 0;
+    }
     svg {
       width: 80px;
       position: relative;
