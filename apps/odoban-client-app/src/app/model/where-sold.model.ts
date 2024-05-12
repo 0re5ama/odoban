@@ -15,4 +15,5 @@ export interface WhereSold {
   name: string;
   logo: ImageModel;
   whereSoldId: number;
+  url: string;
 }

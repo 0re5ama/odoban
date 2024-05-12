@@ -21,6 +21,14 @@ export class WhereToBuyComponent implements OnInit {
   whereToBuy = {} as WhereToBuy;
   whereSolds = [] as WhereSold[];
   readonly ImageSize = ImageSize;
+
+  headerBannerImageDefault = {
+    data: {
+      attributes: {
+        url: 'assets/header-banner.png'
+      }
+    }
+  } as unknown;
   constructor(private store: Store) {
     this.initData();
     this.setData();
@@ -30,15 +38,16 @@ export class WhereToBuyComponent implements OnInit {
   }
 
   setData() {
-    this.whereToBuy$.subscribe((whereToBuy: WhereToBuy) => {
-      this.whereToBuy = whereToBuy;
-    });
-    this.whereSolds$.subscribe((whereSolds: WhereSold[]) => {
-      this.whereSolds = whereSolds.filter((x) => x.logo.data);
-    });
+    //
   }
 
   ngOnInit() {
     // You can perform additional initialization here if needed
+    this.whereToBuy$.pipe().subscribe((whereToBuy: WhereToBuy) => {
+      this.whereToBuy = whereToBuy;
+    });
+    this.whereSolds$.pipe().subscribe((whereSolds: WhereSold[]) => {
+      this.whereSolds = whereSolds.filter((x) => x.logo.data);
+    });
   }
 }

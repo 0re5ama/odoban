@@ -14,6 +14,8 @@ export class CategoryService {
       .set('populate[categoryImage]', '*')
       .set('populate[products][populate]', 'productImage')
       .set('populate[products][availableOptions][populate]', '*')
+      .set('populate[products][populate]', 'applications')
+
     return this.http.get<FetchCategoriesResponseModel>(
       APIConstants.fetchMainCategoriesUrl, {params}
     );

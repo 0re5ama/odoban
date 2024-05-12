@@ -36,7 +36,7 @@
         <div class="flex px-0 md:px-5 lg:px-8 header__search flex-grow-1">
           <owe-search-bar (searchTextChanged)="onSearchTextEntered($event)"
             class="w-full"
-            [placeholder]="header.searchBarLabel"
+            [placeholder]="header.searchBarLabel || 'Search for Products/Scents'"
           ></owe-search-bar>
         </div>
       </div>

@@ -1,12 +1,13 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 <odoban-web-experience-secondary-banner
-  [backgroundImage]="whereToBuy.headerBannerImage.data.attributes.url"
-  overlayText="Where To Buy?"
+  [image]="whereToBuy.headerBannerImage || headerBannerImageDefault"
+  [overlayText]="whereToBuy.headerBannerText || 'Where To Buy?'"
 ></odoban-web-experience-secondary-banner>
 <div class="green-bg">
   <div class="owe-container">
     <div id="imageGrid">
-      <a href="#" *ngFor="let whereSold of whereSolds">
+      <a *ngFor="let whereSold of whereSolds"
+         [attr.href]="whereSold.url ? whereSold.url : null">
         <owe-image
           [image]="whereSold.logo"
           [imageSize]="ImageSize.thumbnail"
@@ -17,7 +18,7 @@
   </div>
   <div class="green-background">
     <h2 class="text-content">
-      {{ whereToBuy.footerBannerText }}
+      {{ whereToBuy.footerBannerText || 'Learn More About Our Products'}}
       <a [routerLink]="'/all-products'" class="inline-block ml-3">
         <svg
           width="99"

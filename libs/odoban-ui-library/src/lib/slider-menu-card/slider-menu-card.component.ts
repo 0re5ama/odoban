@@ -32,6 +32,12 @@ export class SliderMenuCardComponent {
 
   @Input() gotoLink = (id: number): void => {};
 
+  navigate = (id: number) => {
+    return () => {
+      this.gotoLink(this.activeSlideMenuItem.id);
+    };
+  };
+
   @Input() set sliderMenuCardModel(
     _sliderMenuCardModel: SliderMenuCardComponentModel
   ) {

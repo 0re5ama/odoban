@@ -81,6 +81,12 @@
   @media (max-width: 767px) {
     flex-direction: column;
   }
+  .pagination {
+    justify-content: flex-start;
+    @media (max-width: 767px) {
+      justify-content: center !important;
+    }
+  }
 }
 .filter-button {
   position: relative;

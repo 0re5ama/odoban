@@ -22,14 +22,6 @@ import { MenuItemModel } from '../../../model/menu-item.model';
 export class HeaderComponent implements OnInit {
   // @ts-ignore
   @Select(HeaderState.header) header$: Observable<Header>;
-  // @ts-ignore
-  @Select(FragranceState.fragrances) fragrances$: Observable<Fragrance[]>;
-  // @ts-ignore
-  @Select(ApplicationState.applications) applications$: Observable<
-    Application[]
-  >;
-  // @ts-ignore
-  @Select(CategoryState.categories) categories$: Observable<Category[]>;
 
   header = {} as Header;
 
@@ -45,6 +37,36 @@ export class HeaderComponent implements OnInit {
 
   sidebarVisible = false;
   megaMenu: MegaMenuItem[] = [];
+
+  megaMenuDefault = [
+    {
+      menuItemLabel: 'Products',
+      menuSubItems: [{
+        menuSubItemLabel: 'All Products'
+      }],
+    },
+    {
+      menuItemLabel: 'Applications',
+      menuSubItems: [{
+        menuSubItemLabel: 'Pet'
+      }],
+    },
+    {
+      menuItemLabel: 'Scents',
+      menuSubItems: [{
+        menuSubItemLabel: 'Eucalyptus'
+      }],
+    },
+    {
+      menuItemLabel: 'Learn',
+      menuSubItems: [{
+        menuSubItemLabel: 'Tips & Tricks'
+      }],
+    },
+    {
+      menuItemLabel: 'Where to Buy?',
+    }
+  ] as unknown;
 
   isHomePage = true;
 
@@ -69,14 +91,9 @@ export class HeaderComponent implements OnInit {
       }
     });
 
-    combineLatest([
-      this.header$,
-      this.categories$,
-      this.applications$,
-      this.fragrances$,
-    ]).subscribe(([header, categories, applications, fragrances]) => {
+    this.header$.subscribe((header) => {
       this.header = header;
-      this.megaMenu = (header.menuItems|| []).map((x) => ({
+      this.megaMenu = (header.menuItems|| this.megaMenuDefault).map((x) => ({
         label: x.menuItemLabel,
         url: x.menuItemURL,
         img: x.menuItemIcon?.data?.attributes?.formats?.thumbnail?.url,

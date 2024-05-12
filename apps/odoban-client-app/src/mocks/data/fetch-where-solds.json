@@ -6,6 +6,7 @@
         "name": "Amazon.com",
         "createdAt": "2024-03-21T01:18:07.390Z",
         "updatedAt": "2024-03-21T02:37:40.029Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -16,7 +17,8 @@
       "attributes": {
         "name": "Sam's Club",
         "createdAt": "2024-03-21T01:18:07.497Z",
-        "updatedAt": "2024-03-31T18:18:20.200Z",
+        "updatedAt": "2024-05-10T22:31:37.547Z",
+        "url": "https://www.samsclub.com/b/cleaning-supplies/1564?rootDimension=pcs_availability%3AOnlinepipsymbBrand%3AOdoBan",
         "logo": {
           "data": {
             "id": 305,
@@ -48,7 +50,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:18:14.899Z",
-              "updatedAt": "2024-03-31T18:18:14.899Z"
+              "updatedAt": "2024-03-31T18:18:14.899Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -60,6 +63,7 @@
         "name": "Samsclub.com",
         "createdAt": "2024-03-21T01:18:07.500Z",
         "updatedAt": "2024-03-21T02:37:40.155Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -71,6 +75,7 @@
         "name": "Walmart",
         "createdAt": "2024-03-21T01:18:07.527Z",
         "updatedAt": "2024-03-31T18:20:22.039Z",
+        "url": null,
         "logo": {
           "data": {
             "id": 308,
@@ -102,7 +107,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:20:18.877Z",
-              "updatedAt": "2024-03-31T18:20:18.877Z"
+              "updatedAt": "2024-03-31T18:20:18.877Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -114,6 +120,7 @@
         "name": "Walmart.com",
         "createdAt": "2024-03-21T01:18:07.531Z",
         "updatedAt": "2024-03-21T02:37:40.186Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -125,6 +132,7 @@
         "name": "Ace Hardware",
         "createdAt": "2024-03-21T01:18:07.360Z",
         "updatedAt": "2024-03-31T18:15:43.334Z",
+        "url": null,
         "logo": {
           "data": {
             "id": 301,
@@ -156,7 +164,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:15:34.968Z",
-              "updatedAt": "2024-03-31T18:15:34.968Z"
+              "updatedAt": "2024-03-31T18:15:34.968Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -168,6 +177,7 @@
         "name": "Acehardware.com",
         "createdAt": "2024-03-21T01:18:07.376Z",
         "updatedAt": "2024-03-21T02:37:40.019Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -179,6 +189,7 @@
         "name": "The Home Depot",
         "createdAt": "2024-03-21T01:18:07.513Z",
         "updatedAt": "2024-03-31T18:20:04.566Z",
+        "url": null,
         "logo": {
           "data": {
             "id": 307,
@@ -210,7 +221,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:20:00.147Z",
-              "updatedAt": "2024-03-31T18:20:00.147Z"
+              "updatedAt": "2024-03-31T18:20:00.147Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -222,6 +234,7 @@
         "name": "Homedepot.com",
         "createdAt": "2024-03-21T01:18:07.462Z",
         "updatedAt": "2024-03-21T02:37:40.112Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -233,6 +246,7 @@
         "name": "Chewy.com",
         "createdAt": "2024-03-21T01:18:07.414Z",
         "updatedAt": "2024-03-31T18:16:40.935Z",
+        "url": null,
         "logo": {
           "data": {
             "id": 303,
@@ -264,7 +278,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:16:38.874Z",
-              "updatedAt": "2024-03-31T18:16:38.874Z"
+              "updatedAt": "2024-03-31T18:16:38.874Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -276,6 +291,7 @@
         "name": "Do it Best",
         "createdAt": "2024-03-21T01:18:07.421Z",
         "updatedAt": "2024-03-21T02:37:40.059Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -287,6 +303,7 @@
         "name": "House-Hasson",
         "createdAt": "2024-03-21T01:18:07.467Z",
         "updatedAt": "2024-03-21T02:37:40.116Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -298,6 +315,7 @@
         "name": "Ingles",
         "createdAt": "2024-03-21T01:18:07.471Z",
         "updatedAt": "2024-03-31T18:17:58.610Z",
+        "url": null,
         "logo": {
           "data": {
             "id": 304,
@@ -329,7 +347,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:17:56.352Z",
-              "updatedAt": "2024-03-31T18:17:56.352Z"
+              "updatedAt": "2024-03-31T18:17:56.352Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -341,6 +360,7 @@
         "name": "Dollar General",
         "createdAt": "2024-03-21T01:18:07.426Z",
         "updatedAt": "2024-03-31T18:19:22.826Z",
+        "url": null,
         "logo": {
           "data": {
             "id": 306,
@@ -372,7 +392,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:19:15.496Z",
-              "updatedAt": "2024-03-31T18:19:15.496Z"
+              "updatedAt": "2024-03-31T18:19:15.496Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -384,6 +405,7 @@
         "name": "True Value",
         "createdAt": "2024-03-21T01:18:07.516Z",
         "updatedAt": "2024-03-21T02:37:40.171Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -395,6 +417,7 @@
         "name": "Spartan Nash",
         "createdAt": "2024-03-21T01:18:07.503Z",
         "updatedAt": "2024-03-21T02:37:40.160Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -406,6 +429,7 @@
         "name": "Food City",
         "createdAt": "2024-03-21T01:18:07.441Z",
         "updatedAt": "2024-03-21T02:37:40.085Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -417,6 +441,7 @@
         "name": "Certco Inc",
         "createdAt": "2024-03-21T01:18:07.411Z",
         "updatedAt": "2024-03-21T02:37:40.043Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -428,6 +453,7 @@
         "name": "Bomgaars",
         "createdAt": "2024-03-21T01:18:07.397Z",
         "updatedAt": "2024-03-31T18:16:11.468Z",
+        "url": null,
         "logo": {
           "data": {
             "id": 302,
@@ -459,7 +485,8 @@
               "provider": "local",
               "provider_metadata": null,
               "createdAt": "2024-03-31T18:16:08.272Z",
-              "updatedAt": "2024-03-31T18:16:08.272Z"
+              "updatedAt": "2024-03-31T18:16:08.272Z",
+              "isUrlSigned": false
             }
           }
         }
@@ -471,6 +498,7 @@
         "name": "Valley Fresh Market",
         "createdAt": "2024-03-21T01:18:07.524Z",
         "updatedAt": "2024-03-21T02:37:40.179Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -482,6 +510,7 @@
         "name": "Orgill",
         "createdAt": "2024-03-21T01:18:07.479Z",
         "updatedAt": "2024-03-21T02:37:40.129Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -493,6 +522,7 @@
         "name": "Webstaurant.com",
         "createdAt": "2024-03-21T01:18:07.534Z",
         "updatedAt": "2024-03-21T02:37:40.190Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -504,6 +534,7 @@
         "name": "Pet SuperMarket",
         "createdAt": "2024-03-21T01:18:07.483Z",
         "updatedAt": "2024-03-21T02:37:40.132Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -515,6 +546,7 @@
         "name": "Essendant",
         "createdAt": "2024-03-21T01:18:07.433Z",
         "updatedAt": "2024-03-21T02:37:40.075Z",
+        "url": null,
         "logo": {
           "data": null
         }
@@ -526,6 +558,7 @@
         "name": "Grainger",
         "createdAt": "2024-03-21T01:18:07.444Z",
         "updatedAt": "2024-03-21T02:37:40.090Z",
+        "url": null,
         "logo": {
           "data": null
         }

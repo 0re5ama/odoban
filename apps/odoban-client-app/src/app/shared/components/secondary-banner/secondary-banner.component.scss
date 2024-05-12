@@ -1,10 +1,16 @@
 
 .banner {
   position: relative;
-  height: 200px;
+  //height: 200px;
+  width: 100%;
   background-size: cover;
   background-position: center;
   margin-bottom: 2em;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
 }
 
 .overlay {
@@ -21,7 +27,7 @@
 }
 
 h1 {
-  font-size: 3em;
+  font-size: 5em;
   margin: 0;
   color: green;
 }

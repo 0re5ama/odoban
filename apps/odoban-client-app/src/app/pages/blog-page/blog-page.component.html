@@ -1,15 +1,15 @@
 <odoban-web-experience-header></odoban-web-experience-header>
 
 <odoban-web-experience-header-banner
-  [image]="blogPage.headerBannerImage"
+  [image]="blogPage.headerBannerImage || headerBannerImageDefault"
 ></odoban-web-experience-header-banner>
 
 <div class="owe-container">
   <div class="blog-heading-wrap mt-3 md:mt-6">
     <h2 class="text-center blog-title">
-      {{ blogPage.title }}
+      {{ blogPage.title || 'Get OdoBan® Tips, Updates and Cleaning Hacks'}}
     </h2>
-    <owe-search-bar [placeholder]="blogPage.searchBarLabel"></owe-search-bar>
+    <owe-search-bar [placeholder]="blogPage.searchBarLabel || 'Search for tips & tricks'"></owe-search-bar>
   </div>
   <div class="blog-list py-4 md:py-7">
     <owe-helpful-tips-and-tricks

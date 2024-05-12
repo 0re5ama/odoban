@@ -1,4 +1,5 @@
 import {Component, Input} from '@angular/core';
+import { ImageModel } from '../../../../../../../libs/odoban-ui-library/src/lib/image/image.model';
 
 @Component({
   selector: 'odoban-web-experience-secondary-banner',
@@ -6,7 +7,6 @@ import {Component, Input} from '@angular/core';
   styleUrls: ['./secondary-banner.component.scss'],
 })
 export class SecondaryBannerComponent {
-  @Input() backgroundImage: string = '';
-  @Input() overlayText: string = '';
-
+  @Input() image: ImageModel = {} as ImageModel;
+  @Input() overlayText = '';
 }

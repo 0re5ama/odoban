@@ -9,6 +9,7 @@ import * as BlogPageActions from '../../store/blog-page/blog-page.actions';
 import { BlogPageState } from '../../store/blog-page/blog-page.state';
 import { BlogPage } from '../../model/blog-page.model';
 import { PaginatorState } from 'primeng/paginator';
+import { ImageModel } from '../../../../../../libs/odoban-ui-library/src/lib/image/image.model';
 
 @Component({
   selector: 'odoban-web-experience-blog-page',
@@ -23,6 +24,15 @@ export class BlogPageComponent {
   @Select(BlogState.posts) posts$: Observable<Post[]>;
 
   blogPage = {} as BlogPage;
+
+  headerBannerImageDefault = {
+    data: {
+      attributes: {
+        url: 'assets/header-banner.png'
+      }
+    }
+  } as unknown;
+
   constructor(private store: Store) {
     this.initData();
     this.setData();

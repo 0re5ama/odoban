@@ -7,6 +7,6 @@ import { ImageModel } from 'libs/odoban-ui-library/src/lib/image/image.model';
   styleUrls: ['./header-banner.component.scss'],
 })
 export class HeaderBannerComponent {
-  @Input() src: string = 'assets/header-banner.png';
+  @Input() src = 'assets/header-banner.png';
   @Input() image: ImageModel = {} as ImageModel;
 }

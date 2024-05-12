@@ -3,9 +3,9 @@
     "id": 1,
     "attributes": {
       "headerBannerText": "Where To Buy?",
-      "footerBannerText": "Learn More  About Our Products",
+      "footerBannerText": "Learn More About Our Products",
       "createdAt": "2024-03-24T16:41:21.196Z",
-      "updatedAt": "2024-03-24T16:41:22.978Z",
+      "updatedAt": "2024-05-11T19:56:22.886Z",
       "publishedAt": "2024-03-24T16:41:22.974Z",
       "headerBannerImage": {
         "data": {
@@ -71,7 +71,8 @@
             "provider": "local",
             "provider_metadata": null,
             "createdAt": "2024-03-14T03:17:58.628Z",
-            "updatedAt": "2024-03-23T20:56:50.524Z"
+            "updatedAt": "2024-03-23T20:56:50.524Z",
+            "isUrlSigned": false
           }
         }
       },
@@ -139,7 +140,8 @@
             "provider": "local",
             "provider_metadata": null,
             "createdAt": "2024-03-24T16:39:34.424Z",
-            "updatedAt": "2024-03-24T16:39:34.424Z"
+            "updatedAt": "2024-03-24T16:39:34.424Z",
+            "isUrlSigned": false
           }
         }
       }

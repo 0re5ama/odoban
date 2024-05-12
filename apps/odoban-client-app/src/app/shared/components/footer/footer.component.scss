@@ -22,9 +22,13 @@
       text-align: center;
       display: flex;
       align-items: center;
+      width: 50%;
+      @media (max-width: 767px) {
+        width: 62%;
+      }
     }
     .footer-image {
-      width: 35%;
+      max-width: 70%;
       height: auto;
     }
   }

@@ -23,6 +23,9 @@
   font-size: 34px;
   padding-left: 70px;
   margin-bottom: 10px;
+  @media (min-width: 767px) {
+    margin-top: -8rem;
+  }
 }
 
 .left-content {
@@ -35,7 +38,7 @@
 .right-content {
   width: 100%;
   @media (min-width: 768px) {
-    padding: 3rem 0 0 5rem;
+    padding: 0 0 0 2rem;
     text-align: right;
     width: 50%;
   }

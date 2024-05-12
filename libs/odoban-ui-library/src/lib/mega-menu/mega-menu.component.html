@@ -1,7 +1,8 @@
 <div class="flex flex-wrap flex-column md:flex-row justify-content-center main-navigation">
   <div class="flex flex-wrap main-navigation__wrap"
     [ngClass]="{ 'has-sub-menu': item.items && (item.items.length || 0) > 0 }" *ngFor="let item of items">
-    <a class="main-navigation__link" [href]="item.url || '#'">{{
+    <a class="main-navigation__link"
+       [attr.href]="item.url ? item.url : null">{{
       item.label
       }}</a>
     <div class="sub-menu w-12" *ngIf="item.items && (item.items.length || 0) > 0">
