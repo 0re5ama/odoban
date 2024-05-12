@@ -41,5 +41,7 @@ export class ImageComponent implements OnChanges {
       default:
         this.src = this.image.data.attributes.url;
     }
+
+    this.src = this.src || '/assets/odoban-logo-web.png';
   }
 }
