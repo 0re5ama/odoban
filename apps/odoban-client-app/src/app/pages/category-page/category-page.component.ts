@@ -45,18 +45,23 @@ export class CategoryPageComponent {
   dispFamilies = [] as ProductImageCard[];
 
   filter = () => {
-    this.dispFamilies = this.families.map((fam) => ({
-      ...fam,
-      selectedIndex: 0,
-      products: fam.products.filter((p) =>
-        p.applications?.data?.some((app) =>
-          this.applications
-            .filter((x) => x.selected)
-            .map((a) => a.id)
-            .includes(app.id)
-        )
-      ),
-    }));
+    if (this.applications.filter((x) => x.selected).length == 0)
+      this.dispFamilies = this.families;
+    else
+      this.dispFamilies = this.families
+        .map((fam) => ({
+          ...fam,
+          selectedIndex: 0,
+          products: fam.products.filter((p) =>
+            p.applications?.data?.some((app) =>
+              this.applications
+                .filter((x) => x.selected)
+                .map((a) => a.id)
+                .includes(app.id)
+            )
+          ),
+        }))
+        .filter((x) => x.products.length);
   };
 
   constructor(

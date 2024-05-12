@@ -11,4 +11,11 @@ export class FilterHeroComponent {
   @Input() applications: HeroFilter[] = [];
 
   @Input() filter = () => {};
+
+  clear = () => {
+    this.applications.forEach((x) => {
+      x.selected = false;
+    });
+    this.filter();
+  };
 }
